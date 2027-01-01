@@ -55,7 +55,7 @@ GABINETE DO PREFEITO
 LEI Nº 820 DE 08 DE JANEIRO DE 2026
 INSTITUI NO CALENDÁRIO OFICIAL DE
 EVENTOS DO MUNICÍPIO DE MORENO A
-CAMPANHA „‟MAIO LARANJA‟‟, DEDICADA À
+CAMPANHA ‘’MAIO LARANJA’’, DEDICADA À
 PREVENÇÃO E AO COMBATE AO ABUSO E À
 EXPLORAÇÃO SEXUAL DE CRIANÇA E
 ADOLESCENTE
@@ -68,7 +68,7 @@ Pernambuco, no uso de suas atribuições legais, faço saber que a
 Câmara Municipal de Vereadores aprovou e eu sanciono a seguinte
 Lei:
 Art. 1º Fica instituído, no âmbito do Município de Moreno, a
-Campanha „'Maio Laranja", a ser reali ada anualmente durante o mês
+Campanha ‘'Maio Laranja", a ser reali ada anualmente durante o mês
 de maio, com o objetivo de mobilizar a sociedade para a prevenção
 conscientização e combate ao abuso e a exploração sexual de crianças
 e adolescente.

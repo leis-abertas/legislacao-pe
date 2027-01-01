@@ -27,8 +27,8 @@ Pernambuco, no uso de suas atribuições legais, faço saber que a
 Câmara Municipal de Vereadores aprovou e eu sanciono a seguinte
 Lei:
 Art. 1º Fica o Poder Executivo Municipal autorizado a instituir o
-Programa de Apoio à Habilitação Gratuita – „‟CNH Cidadã
-Municipal‟‟, com o o jetivo de su sidiar total ou parcialmente os
+Programa de Apoio à Habilitação Gratuita – ‘’CNH Cidadã
+Municipal’’, com o o jetivo de su sidiar total ou parcialmente os
 custos relacionados à obtenção da primeira Carteira Nacional de
 Habilitação (CNH) por pessoas de baixa renda residentes no
 Município de Moreno.
