@@ -466,7 +466,7 @@ Art. 33. Não poderão ser anuladas, total ou parcialmente, dotações
 constantes na proposta orçamentária destinadas a investimentos
 referentes a obras em andamento, para servir de recursos para
 emendas destinadas a novos investimentos e as destinadas às despesas
-de que tratam as alíneas ―a‖ a ―c‖ do inciso II, do § 3º, do art. 166 da
+de que tratam as alíneas “a” a “c” do inciso II, do § 3º, do art. 166 da
 Constituição Federal.
 Art. 34. Na apreciação pelo Poder Legislativo do projeto de Lei
 Orçamentária Anual, as emendas somente poderão ser aprovadas
@@ -590,7 +590,7 @@ Parágrafo único. A despesa total com pessoal será apurada somandose a realiza
 imediatamente anteriores, adotando-se o regime de competência.
 Art. 49. Os contratos de terceirização de mão-de-obra que se referem
 à substituição de servidores e empregados públicos serão
-contabilizados como ―Outras Despesas de Pessoal‖.
+contabilizados como “Outras Despesas de Pessoal”.
 Parágrafo único. Não se considera como substituição de servidores e
 empregados públicos, para efeito do caput, os contratos de
 terceirização relativos à execução indireta de atividade que,
@@ -975,8 +975,8 @@ empenho e movimentação financeira para atingir as metas fiscais
 previstas.
 § 1º - A limitação que trata o caput será feita de forma proporcional
 ao montante dos recursos alocados para o atendimento das despesas
-em ―outras despesas correntes‖, ―investimentos‖ e ―inversões
-financeiras‖ de cada Poder.
+em “outras despesas correntes”, “investimentos” e “inversões
+financeiras” de cada Poder.
 § 2º - Não estarão sujeitos à limitação de empenho as seguintes
 despesas:
 Pessoal e encargos;
@@ -990,7 +990,7 @@ Art. 75. A Lei Orçamentária Anual para o exercício de 2027 conterá
 Reserva de Contingência, no montante correspondente de até 5,0%
 (cinco por cento) da Receita Corrente Líquida, apurada nos termos do
 inciso IV do art. 2º da LC nº. 101, de 04/05/2000, destinada a atender
-as finalidades descritas na alínea ―b‖, do inciso III, do art. 5º, da LC
+as finalidades descritas na alínea “b”, do inciso III, do art. 5º, da LC
 acima mencionada.
 Art. 76. A alocação dos recursos na Lei Orçamentária de 2027 e em
 seus créditos adicionais, bem como a respectiva execução, serão feitas

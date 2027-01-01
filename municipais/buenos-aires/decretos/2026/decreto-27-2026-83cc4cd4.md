@@ -85,7 +85,7 @@ coordenadas -7°42'51,928" S e -35°19'43,769" W de altitude
 LOTEAMENTO SANTA CATARINA, com azimute 88°24'46"
 por uma distância de 127,09m até o vértice GAA-P-31001, ponto
 inicial da descrição deste perímetro de 775,44 m, dá outras
-providências, nos termos do art.5º, alínea ―m‖ do Decreto-lei nº 3.365,
+providências, nos termos do art.5º, alínea “m” do Decreto-lei nº 3.365,
 de 21 de junho de 1941.
 O PREFEITO CONSTITUCIONAL DO MUNICÍPIO DE
 BUENOS AIRES, NO ESTADO DE PERNAMBUCO, NO USO
@@ -164,7 +164,7 @@ de altitude 120,72 m; deste segue confrontando com a propriedade de
 LOTEAMENTO SANTA CATARINA, com azimute 88°24'46" por
 uma distância de 127,09m até o vértice GAA-P-31001, ponto inicial
 da descrição deste perímetro de 775,44 m, dá outras providências, nos
-termos do art.5º, alínea ―m‖ do Decreto-lei nº 3.365, de 21 de junho
+termos do art.5º, alínea “m” do Decreto-lei nº 3.365, de 21 de junho
 de 1941.
 ART.2º- Fica desapropriado em decorrência da declaração de
 utilidade pública prevista no artigo 1º deste decreto, nos termos da
@@ -226,9 +226,9 @@ distância de 79,58m até o vértice GAA-P-31014, de coordenadas 7°42'51,928" S
 confrontando com a propriedade de LOTEAMENTO SANTA
 CATARINA, com azimute 88°24'46" por uma distância de 127,09m
 até o vértice GAA-P-31001, ponto inicial da descrição deste perímetro
-de 775,44 m, dá outras providências, nos termos do art.5º, alínea ―m‖
+de 775,44 m, dá outras providências, nos termos do art.5º, alínea “m”
 do Decreto-lei nº 3.365, de 21 de junho de 1941. dá outras
-providências, nos termos do art.5º, alínea ―m‖ do Decreto-lei nº 3.365,
+providências, nos termos do art.5º, alínea “m” do Decreto-lei nº 3.365,
 de 21 de junho de 1941.
 ART.3º- Na área total desapropriada, constante do art.2º desde
 decreto expropriatório, serão construídas CASAS POPULARES,

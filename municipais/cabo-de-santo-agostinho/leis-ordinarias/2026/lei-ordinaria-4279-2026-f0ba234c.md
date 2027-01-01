@@ -40,6 +40,6 @@ FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
 Lei decorrente do Projeto de Lei – PLS nº 109/2026, de autoria da
 Vereadora Laura Karoline Monteiro da Silva (Karol) do Município
-Cabo de Santo Agostinho‖.
+Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

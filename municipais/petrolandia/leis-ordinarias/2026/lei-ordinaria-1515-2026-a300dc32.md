@@ -435,7 +435,7 @@ institucional, funcional e programática, detalhando os programas
 segundo projetos, atividades e operações especiais, e especificando as
 dotações por grupo de natureza da despesa, modalidade de aplicação,
 elemento de despesa e fonte de recursos.
-Art. 27. Em cumprimento ao disposto no caput n lín ― ‖
+Art. 27. Em cumprimento ao disposto no caput n lín “ ”
 inciso I do art. 4º da Lei Complementar Federal nº 101/2000, a
 alocação dos recursos na lei orçamentária será feita de forma a
 propiciar o controle de custos das ações e a avaliação dos resultados
@@ -1134,7 +1134,7 @@ Da Geração e do Contingenciamento de Despesa
 Art. 85. O Demonstrativo da Estimativa do Impacto Orçamentário e
 Financeiro relativo à geração de despesa nova, para atendimento dos
 artigos 15 e 16 da Lei Complementar nº 101/2000, deverá ser
-elaborado e publicado da forma definida na lín ― ‖ in is ―I‖
+elaborado e publicado da forma definida na lín “ ” in is “I”
 art. 97 da Constituição do Estado de Pernambuco.
 
 Art. 86. P r
@@ -1179,7 +1179,7 @@ dar-se-á de forma proporcional às reduções efetivadas.
 s
 rrên i
 pr visã
-nti n ― put‖ st
+nti n “ put” st
 artigo, fica o Poder Executivo autorizado a contingenciar o
 orçamento.§ 5.º Serão consideradas legais as despesas com multas e
 juros pelo eventual atraso no pagamento de compromissos assumidos,
@@ -1340,7 +1340,7 @@ dispuserem a contribuir com as ações desenvolvidas pela
 Administração Municipal.
 
 Parágrafo único. Para atender às disposições do art. 38, inciso IV,
-lín ― ‖ L i
+lín “ ” L i
 pl
 nt r nº 101 2000 fi v
 r liz çã

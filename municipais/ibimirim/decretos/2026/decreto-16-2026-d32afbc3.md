@@ -340,7 +340,7 @@ www.diariomunicipal.com.br/amupe
 A identificação da ocorrência poderá ocorrer por relato da pessoa atingida pela prática racista, de testemunhas, de familiares, de professores, de
 servidores da escola ou por observação direta da equipe escolar. Independentemente da forma como a situação for identificada, a escola deverá tratar
 o relato com seriedade, evitando minimizar, relativizar ou naturalizar o ocorrido.
-Expressões como ―foi apenas brincadeira‖, ―isso sempre aconteceu‖, ―não foi por mal‖ ou ―é melhor deixar para lá‖ devem ser evitadas, pois
+Expressões como “foi apenas brincadeira”, “isso sempre aconteceu”, “não foi por mal” ou “é melhor deixar para lá” devem ser evitadas, pois
 contribuem para a revitimização e para a manutenção de práticas racistas no cotidiano escolar. A primeira postura institucional deve ser de
 acolhimento, escuta e reconhecimento da gravidade da situação.
 3.2 Acolhimento imediato da pessoa atingida pela prática racista
@@ -805,11 +805,11 @@ Perguntas orientadoras
 • Há alguma informação que você considera importante registrar?
 Cuidados necessários
 Durante a escuta, não utilizar expressões como:
-• ―Você tem certeza?‖
-• ―Mas foi só uma brincadeira.‖
-• ―Talvez você tenha entendido errado.‖
-• ―É melhor esquecer isso.‖
-• ―Não vamos aumentar o problema.‖
+• “Você tem certeza?”
+• “Mas foi só uma brincadeira.”
+• “Talvez você tenha entendido errado.”
+• “É melhor esquecer isso.”
+• “Não vamos aumentar o problema.”
 Essas expressões podem reforçar o sofrimento da pessoa atingida e gerar descrédito em relação à atuação da escola.
 5. ESCUTA DA PESSOA APONTADA COMO AUTORA DA PRÁTICA RACISTA
 A escuta da pessoa apontada como autora da prática racista deve possibilitar compreensão do fato, responsabilização pedagógica e reflexão crítica. O
@@ -824,7 +824,7 @@ Perguntas orientadoras
 • Como você pode reparar, de forma respeitosa, o dano causado?
 • Que compromisso você pode assumir para que isso não se repita?
 Cuidados necessários
-A escuta não deve estimular justificativas que naturalizem o racismo, como ―era brincadeira‖, ―todo mundo fala assim‖ ou ―não foi minha intenção‖.
+A escuta não deve estimular justificativas que naturalizem o racismo, como “era brincadeira”, “todo mundo fala assim” ou “não foi minha intenção”.
 A intenção pode ser considerada no processo educativo, mas não anula o impacto da prática racista sobre a pessoa atingida.
 6. ESCUTA DE TESTEMUNHAS
 A escuta de testemunhas deve ser objetiva, evitando induzir respostas ou expor desnecessariamente os envolvidos.

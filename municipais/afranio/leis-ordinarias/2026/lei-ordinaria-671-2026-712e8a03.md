@@ -22,8 +22,8 @@ PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.
 O PREFEITO DO MUNICÍPIO DE AFRÂNIO ESTADO DE
 PERNAMBUCO faz saber que a Câmara Municipal de Vereadores
 aprovou e ele sanciona a seguinte Lei:
-Art. 1º - Fica denominado como ―ESCOLA MUNICIPAL
-MANOEL BERNARDINO COELHO‖, a unidade Escolar do
+Art. 1º - Fica denominado como “ESCOLA MUNICIPAL
+MANOEL BERNARDINO COELHO”, a unidade Escolar do
 Distrito de Arizona, situado na Zona Rural deste Município de
 Afrânio-PE.
 Parágrafo Único – Fica autorizado o Chefe do Poder Executivo

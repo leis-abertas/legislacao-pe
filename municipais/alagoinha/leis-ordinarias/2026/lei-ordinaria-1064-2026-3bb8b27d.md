@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 1.064/2026
 Institui o Referencial Curricular Municipal de
-Computação – Tema Transversal ―Pensamento
-Computacional e Competências Digitais‖, estabelece
+Computação – Tema Transversal “Pensamento
+Computacional e Competências Digitais”, estabelece
 diretrizes para a implementação da Educação
 Computacional na Rede Municipal de Ensino de
 Alagoinha e dá outras providências.
@@ -38,8 +38,8 @@ www.diariomunicipal.com.br/amupe
 Pernambuco , 01 de Setembro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
 Art. 1º - Fica instituído, no âmbito da Rede Municipal de Ensino de
 Alagoinha, o Referencial Curricular Municipal de Computação –
-Tema Transversal ―Pensamento Computacional e Competências
-Digitais‖.
+Tema Transversal “Pensamento Computacional e Competências
+Digitais”.
 § 1º O Referencial Curricular Municipal de Computação constitui
 documento normativo, orientador e integrante da política curricular da
 Rede Municipal de Ensino de Alagoinha.

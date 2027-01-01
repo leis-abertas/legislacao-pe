@@ -195,8 +195,8 @@ creditícios para empresas inovadoras, observada a legislação vigente.
 §1º - Os incentivos poderão incluir:
 I – redução de ISS e IPTU;
 II – prioridade em editais e compras públicas;
-III – certificação de ―Startup Reconhecida de Vitória de Santo
-Antão‖;
+III – certificação de “Startup Reconhecida de Vitória de Santo
+Antão”;
 IV – programas de retenção e formação de talentos;
 V – acesso preferencial a espaços públicos de inovação.
 CAPÍTULO VIII

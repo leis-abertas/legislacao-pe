@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.569, DE 26 DE JUNHO DE 2026.
 
 LEI MUNICIPAL Nº 1.569, DE 26 DE JUNHO DE 2026.
-EMENTA: ―Institui a Política Municipal de
+EMENTA: “Institui a Política Municipal de
 Assistência Social no Município de Glória do Goitá,
 dispõe sobre a organização e funcionamento do
 Sistema Único de Assistência Social – SUAS em

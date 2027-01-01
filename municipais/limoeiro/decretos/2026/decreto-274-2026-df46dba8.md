@@ -17,12 +17,12 @@ baixado_em: 2026-10-15
 # DECRETO Nº 274 DE 01 DE MAIO DE 2026
 
 DECRETO Nº 274 DE 01 DE MAIO DE 2026
-EMENTA:―Declara situação de emergência no
+EMENTA:“Declara situação de emergência no
 Município de Limoeiro, Estado de Pernambuco, em
 razão dos efeitos decorrentes das fortes e intensas
 chuvas — COBRADE 1.3.2.1.4 —, institui o Comitê
 Municipal de Gestão de Crise e dá outras
-providências.‖.
+providências.”.
 O PREFEITO DO MUNICÍPIO DE LIMOEIRO, Estado de
 Pernambuco, no uso das atribuições que lhe são conferidas pela Lei
 Orgânica do Município, e

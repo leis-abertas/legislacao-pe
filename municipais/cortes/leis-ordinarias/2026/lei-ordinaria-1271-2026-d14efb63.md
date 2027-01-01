@@ -27,14 +27,14 @@ CORTÊS, Estado de Pernambuco, no uso de suas atribuições
 conferidas no artigo 66, inciso IV, da Lei Orgânica Municipal: Faço
 saber que a Câmara de Vereadores de Cortês aprovou e eu sanciono a
 seguinte Lei:
-Art. 1º Fica denominada de ―Creche Municipal Sonho de Criança
-Maria de Lourdes da Silva Fraga‖, a Creche Municipal localizada na
+Art. 1º Fica denominada de “Creche Municipal Sonho de Criança
+Maria de Lourdes da Silva Fraga”, a Creche Municipal localizada na
 Agrovila Barra de Jangada, Zona Rural do Município de Cortês,
 Estado de Pernambuco.
 
 Art. 2º A partir da entrada em vigor desta lei, fica vedada a
 substituição do nome do homenageado pelo nome de qualquer outra
-pessoa falecida, nos termos do ―caput‖ do art. 239, da Constituição do
+pessoa falecida, nos termos do “caput” do art. 239, da Constituição do
 Estado de Pernambuco.
 Art. 3º O Poder Executivo Municipal adotará as providências
 necessárias para a instalação de placas indicativas da denominação de

@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI Nº 660/2026
 
 LEI Nº 660/2026
-―Altera os valores dos cargos do Plano de Cargos, Carreira e Remuneração, dos servidores públicos Agentes Comunitários de Saúde - ACS e Agentes de Combate às Endemias - ACE, do Município
-de Capoeiras - PE regido pela Lei nº 623, de 13 de fevereiro de 2025 e dá outras providências‖.
+“Altera os valores dos cargos do Plano de Cargos, Carreira e Remuneração, dos servidores públicos Agentes Comunitários de Saúde - ACS e Agentes de Combate às Endemias - ACE, do Município
+de Capoeiras - PE regido pela Lei nº 623, de 13 de fevereiro de 2025 e dá outras providências”.
 O Prefeito do Município de Capoeiras, Estado de Pernambuco, no uso de suas atribuições legais, definidas na Lei Orgânica Municipal, combinado o inciso X, do art. 37, da Constituição Federal, faço saber que a
 Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:
 Art. 1º Esta Lei concede revisão salarial dos Servidores de Cargos Efetivos dos Agentes Comunitários de Saúde - ACS e Agentes de Combate às Endemias - ACE, do Município de Capoeiras – PE, regidos pela Lei

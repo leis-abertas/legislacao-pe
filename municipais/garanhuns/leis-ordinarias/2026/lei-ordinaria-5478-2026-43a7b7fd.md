@@ -35,7 +35,7 @@ GABINETE DO PREFEITO
 LEI Nº 5.479/2026
 
 Art. 2º O reconhecimento de que trata esta Lei considera a relevante
-contribuição do Colégio Santa Joana D‘Arc para a formação
+contribuição do Colégio Santa Joana D’Arc para a formação
 educacional, cultural e cidadã de diversas gerações, constituindo-se
 como importante referência na história da educação do Município de
 Garanhuns.

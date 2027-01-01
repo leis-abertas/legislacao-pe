@@ -149,7 +149,7 @@ CORTÊS - FMAS
 RESOLUÇÃO CMI Nº 003/2026
 Dispõe sobre a composição da Diretoria do Conselho
 Municipal da Pessoa Idosa - CMPI para o mandato de
-gestão 2026 - 2028‖
+gestão 2026 - 2028”
 O Conselho Municipal do Idoso - CMPI, no âmbito de suas
 atribuições legais e conforme a sua Lei de criação nº. 869/2005 – Em
 Cerimônia de Posse realizada em 16 de junho de 2026.

@@ -29,7 +29,7 @@ Art. 1º Fica o Poder Executivo autorizado a abrir, ao Orçamento de
 2026, aprovado pela Lei nº 1.491 de 01 de dezembro de 2025, um
 Crédito Adicional Especial até o limite de R$ 280.000,00 (Duzentos e
 oitenta mil reais), destinado ao custeio do Programa Municipal
-―Avançar e Transformar‖, que tem por finalidade a promoção da
+“Avançar e Transformar”, que tem por finalidade a promoção da
 permanência, frequência e conclusão da educação de jovens e adultos
 – EJA, mediante a concessão de bolsa educacional,
 Conforme dotação orçamentária discriminadas abaixo.

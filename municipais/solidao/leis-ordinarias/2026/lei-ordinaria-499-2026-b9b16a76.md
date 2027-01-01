@@ -25,7 +25,7 @@ Pernambuco, no uso de suas atribuições legais conferidas pela
 Constituição Federal, pela Constituição do Estado e pela Lei Orgânica
 Municipal, faz saber que a Câmara Municipal dos Vereadores
 APROVOU, e ele SANCIONA a seguinte Lei:
-Art. 1º - Fica denominado ―Ponto de Apoio Odilon Mendes da Silva‖
+Art. 1º - Fica denominado “Ponto de Apoio Odilon Mendes da Silva”
 o Ponto de Apoio localizado no Sítio Fabrício, neste município.
 
 www.diariomunicipal.com.br/amupe

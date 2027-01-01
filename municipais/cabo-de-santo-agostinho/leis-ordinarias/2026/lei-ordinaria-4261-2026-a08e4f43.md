@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 LEI Nº 4.261, DE 27 DE JULHO DE 2026
 INSTITUI, NO ÂMBITO DO MUNICÍPIO DO
 CABO DE SANTO AGOSTINHO, A AÇÃO
-DENOMINADA ―RONDA MARIA DA PENHA‖,
+DENOMINADA “RONDA MARIA DA PENHA”,
 VOLTADA À PROTEÇÃO, PREVENÇÃO E
 APOIO ÀS MULHERES EM SITUAÇÃO DE
 VIOLÊNCIA, E DÁ OUTRAS PROVIDÊNCIAS
@@ -43,8 +43,8 @@ familiar.
 
 FLÁVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei - PLS nº 73/2026 de autoria do
+“Lei decorrente do Projeto de Lei - PLS nº 73/2026 de autoria do
 Vereador Mário Anderson da Silva Barreto (Anderson Bocão), do
-Município do Cabo de Santo Agostinho‖.
+Município do Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

@@ -17,10 +17,10 @@ baixado_em: 2026-10-15
 # DECRETO Nº 283, DE 25 DE JUNHO DE 2026.
 
 DECRETO Nº 283, DE 25 DE JUNHO DE 2026.
-EMENTA: ― eclara situação de emergência nas
+EMENTA: “ eclara situação de emergência nas
 áreas do Município de Limoeiro afetadas por
 estiagem, COBRADE 1.4.1.1.0, e dá outras
-providências‖.
+providências”.
 O PREFEITO DO MUNICÍPIO DE LIMOEIRO, Estado de
 Pernambuco, no uso das atribuições que lhe são conferidas pelo art.
 93, inciso IX, da Lei Orgânica Municipal, com fundamento na Lei

@@ -22,8 +22,8 @@ VIDA (CONVIVE), QUE SERÁ INSTALADO NO
 CABO DE SANTO AGOSTINHO EM 2025
 ATRAVÉS DE RECURSOS FEDERAIS, O NOME
 
-―Lei decorrente do Projeto de Lei nº 238/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 238/2025, de autoria do vereador
 Bruno Freitas Vilar (Bruno Villar), do Município Cabo de Santo
-Agostinho‖.
+Agostinho”.
 Publicado por:
 Ester Martins da Silva

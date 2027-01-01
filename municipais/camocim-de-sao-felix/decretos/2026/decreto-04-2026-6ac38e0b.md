@@ -49,7 +49,7 @@ Art. 3º - Fica estabelecido ponto facultativo as seguintes datas:
 I. 16 de fevereiro (segunda-feira), véspera de carnaval;
 II.18 de fevereiro (quarta-feira de cinzas), até as 12 horas;
 III. 02 de abril (quinta-feira Santa), véspera da Paixão de Cristo;
-IV. Primeira segunda-feira após a tradicional festa de ―João Pedro‖;
+IV. Primeira segunda-feira após a tradicional festa de “João Pedro”;
 Art. 4º - Este Decreto entra em vigor na data de sua publicação.
 Registre-se, Publique-se e Cumpra-se.
 Camocim de São Félix, 02 de janeiro de 2026.

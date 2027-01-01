@@ -106,14 +106,14 @@ vínculo entre os servidores da Administração Pública de cada Poder
 do Estado.
 Diante tal circunstância, o Chefe do Poder Executivo Municipal,
 editou o Decreto Municipal n° 022/2020, cujo teor declarou situação
-anormal, caracterizada como ―Estado de Calamidade Pública‖, no
+anormal, caracterizada como “Estado de Calamidade Pública”, no
 âmbito do Município de Garanhuns, em virtude da pandemia da
 COVID-19, sendo posteriormente reconhecida pela Assembléia
 Legislativa do Estado de Pernambuco (ALEPE) através do Decreto
 Legislativo n° 140, de 08.04.2020.
 Mais adiante, em 01.01.2021, foi editado o Decreto Municipal n°
 001/2021 que, no bojo do art. 1°, manteve a situação anormal,
-caracterizada como ―ESTADO DE CALAMIDADE PÚBLICA‖, no
+caracterizada como “ESTADO DE CALAMIDADE PÚBLICA”, no
 âmbito do Município de Garanhuns, em virtude da emergência de
 saúde pública de importância internacional decorrente do Coronavírus
 – COVID-19, reconhecida pelo Decreto Legislativo n° 196, art. 1°,
@@ -121,7 +121,7 @@ inciso CXXIV, de 14 de janeiro de 2021, da Assembleia Legislativa
 do Estado de Pernambuco.
 Posteriormente, em 07.07.2021, foi editado o Decreto Municipal n°
 069/2021 que, no art. 1° declarou a manutenção da situação anormal,
-caracterizada como ―ESTADO DE CALAMIDADE PÚBLICA‖, em
+caracterizada como “ESTADO DE CALAMIDADE PÚBLICA”, em
 
 www.diariomunicipal.com.br/amupe
 
@@ -136,8 +136,8 @@ Pública, de que trata o Decreto Municipal n° 01, de 05 de janeiro de
 Legislativo n° 200, de 26 de agosto de 2021 (D.O.E 27.08.2021).
 Logo mais, (D.O.M 28.09.2021), foi editado o Decreto Municipal n°
 089/2021 que, em seu art. 1°, declarou a manutenção da situação
-anormal, caracterizada como ―ESTADO DE CALAMIDADE
-PÚBLICA‖, no âmbito do Município de Garanhuns, por um período
+anormal, caracterizada como “ESTADO DE CALAMIDADE
+PÚBLICA”, no âmbito do Município de Garanhuns, por um período
 de 90 (noventa) dias, em razão do Desastre de Doenças Infecciosas
 Virais (COBRADE 1.5.1.1.0), em virtude da Emergência de Saúde
 Pública, de que trata o Decreto Municipal n° 01, de 05 de janeiro de
@@ -145,16 +145,16 @@ Pública, de que trata o Decreto Municipal n° 01, de 05 de janeiro de
 Decreto Legislativo n° 203, de 04 de novembro de 2021.
 Já em 24 de dezembro de 2021, foi editado o Decreto Municipal nº
 120/2021 (D.O.M. 28.12.2021), que prorrogou – por mais 90
-(noventa) dias – a situação anormal, caracterizada com ―Estado de
-Calamidade Pública‖ no âmbito do Município de Garanhuns-PE, em
+(noventa) dias – a situação anormal, caracterizada com “Estado de
+Calamidade Pública” no âmbito do Município de Garanhuns-PE, em
 virtude da Emergência de Saúde Pública de importância internacional
 decorrente do Coronavírus (COVID-19), e dá outras providências.
 Frise-se, ademais, que o Congresso Nacional decretou e o Presidente
 da República sancionou a Lei Complementar n° 173, de 27 de maio de
-2020 (D.O.U 28.05.2020), que ―Estabelece o Programa Federativo de
+2020 (D.O.U 28.05.2020), que “Estabelece o Programa Federativo de
 Enfrentamento ao Coronavírus SARS-Cov-2 (Covid-19), altera a Lei
 Complementar n° 101, de 4 de maio de 2000, e dá outras
-providências‖.
+providências”.
 Neste sentido, eis o que disciplina o art. 8°, caput, inc. IX, da Lei
 Complementar n° 173/2020, cujo teor transcrevo, ipsis litteris:
 Art. 8º Na hipótese de que trata oart. 65 da Lei Complementar nº 101,
@@ -343,14 +343,14 @@ Pleno, julgado em 15/03/2021, PROCESSO ELETRÔNICO DJe-055
 DIVULG 22-03-2021 PUBLIC 23-03-2021)
 E ainda, o Recurso Extraordinário n° 1.311.742, que fixou a tese do
 Tema 1.137, com conhecida repercussão geral, no qual foi fixado o
-seguinte enunciado: ―É constitucional o artigo 8° da Lei
+seguinte enunciado: “É constitucional o artigo 8° da Lei
 Complementar 173/2020, editado no âmbito do Programa
-Federativo de Enfretamento ao Coronavírus SARS-CoV-2 (Covid19).‖
+Federativo de Enfretamento ao Coronavírus SARS-CoV-2 (Covid19).”
 Contudo, superveniente foi editada a Lei Complementar n° 191, de 08
-de março de 2022, (D.O.U 09.03.2022), que ―Altera aLei
+de março de 2022, (D.O.U 09.03.2022), que “Altera aLei
 Complementar nº 173, de 27 de maio de 2020, que estabelece o
 Programa Federativo de Enfrentamento ao Coronavírus SARS-CoV-2
-(Covid-19).‖ Tal legislação dispõe que as restrições de contagem
+(Covid-19).” Tal legislação dispõe que as restrições de contagem
 de tempo para aquisição de direitos como anuênios, triênios,
 quinquênios, licença-prêmio e demais mecanismos que aumentem
 a despesa com pessoal (em decorrência da aquisição de
@@ -364,7 +364,7 @@ direitos relacionados ao tempo de serviço.
 
 Art. 2º O art. 8º daLei Complementar nº 173, de 27 de maio de 2020,
 passa a vigorar com as seguintes alterações:
-―Art. 8º. ................
+“Art. 8º. ................
 .....................
 § 8ºO disposto no inciso IX docaputdeste artigo não se aplica aos
 servidores públicos civis e militares da área de saúde e da
@@ -383,7 +383,7 @@ período especificado;
 III - não haverá prejuízo no cômputo do período aquisitivo dos
 direitos previstos no inciso I deste parágrafo;
 IV - o pagamento a que se refere o inciso I deste parágrafo retornará
-em 1º de janeiro de 2022.‖ (NR)
+em 1º de janeiro de 2022.” (NR)
 Art. 3º Esta Lei Complementar entra em vigor na data de sua
 publicação.
 Portanto, mediante o texto da Lei Complementar n° 191/22, à exceção
@@ -395,12 +395,12 @@ habitual foi retomado desde 01.01.2022.
 Ocorre que, em 13 de janeiro de 2026, entrou em vigor a Lei
 Complementar n° 226, de 12 de janeiro de 2026 (D.O.U
 13.01.2026), que trouxe substancial modificação ao cenário
-normativo aplicável a espécie, cujo teor ―Altera a Lei Complementar
+normativo aplicável a espécie, cujo teor “Altera a Lei Complementar
 n° 173, de 27 de maio de 2020, para prever a autorização de
 pagamentos retroativos de anuênios, triênio, quinquênio, sexta-parte,
 licença prêmio e demais mecanismos equivalentes ao quadro de
 pessoal de entes federativos que decretaram estado de calamidade
-pública decorrente da pandemia da covid-19.‖ Senão vejamos:
+pública decorrente da pandemia da covid-19.” Senão vejamos:
 Art. 1ºEsta Lei Complementar altera aLei Complementar nº 173, de
 27 de maio de 2020, para prever a autorização de pagamentos
 retroativos de anuênio, triênio, quinquênio, sexta-parte, licençaprêmio e demais mecanismos equivalentes ao quadro de pessoal de
@@ -435,9 +435,9 @@ Art. 4º Esta Lei Complementar entra em vigor na data de sua
 publicação.
 
 Na célebre lição de Hely Lopes Meirelles, apoiado em Guido
-Zanobini: ―Enquanto na administração particular é lícito fazer tudo o
+Zanobini: “Enquanto na administração particular é lícito fazer tudo o
 que a lei não proíbe, na Administração Pública só é permitido fazer o
-que a lei autoriza‖.
+que a lei autoriza”.
 Eixo fundamental da condução dos atos da administração pública, o
 princípio da legalidade, na doutrina da vinculação positiva, torna nulo
 qualquer ato praticado ante uma ausência de lei autorizativa.

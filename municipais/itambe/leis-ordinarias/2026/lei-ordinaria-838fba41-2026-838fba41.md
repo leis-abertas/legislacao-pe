@@ -124,8 +124,8 @@ Municipal de Itapetim / PE – CONTRATADA – Pereira & Correia
 Lima – Advogados Associados. Base legal: O presente Termo Aditivo
 ao Contrato tem por fundamentação as disposições contidas nos
 artigos 105, 106, 107 e 124 na Lei n.º. 14.133/2021, vinculado ao
-Processo Administrativo n.º. 0001/2025 - ―Inexigibilidade
-0001/2025‖: Pelo presente e na melhor forma de direito o presente
+Processo Administrativo n.º. 0001/2025 - “Inexigibilidade
+0001/2025”: Pelo presente e na melhor forma de direito o presente
 Termo Aditivo tem como objeto a prorrogação do prazo de vigência
 do contrato n.º. IN0001/2025 por mais 12 (doze) meses, bem como a
 renovação de valores em decorrência de sua prorrogação. Vigência: de

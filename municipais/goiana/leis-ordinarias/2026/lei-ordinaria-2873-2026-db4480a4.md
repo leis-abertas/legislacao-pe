@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI Nº 2.873/2026
 
 LEI Nº 2.873/2026
-INSTITUI O ―PROJETO LILÁS: PROTEÇÃO QUE
+INSTITUI O “PROJETO LILÁS: PROTEÇÃO QUE
 ACOLHE, FORÇA QUE LIBERTA, NO ÂMBITO
 DO MUNICÍPIO DE GOIANA/PE, COMO AÇÃO
 PERMANENTE
@@ -34,8 +34,8 @@ atuar em parceria com os demais órgãos da Administração Pública
 Municipal, instituições públicas, entidades privadas e organizações da
 sociedade civil.
 Art. 6º O Poder Executivo Municipal poderá desenvolver ações
-educativas relacionadas ao ―Projeto Lilás: Proteção que Acolhe, Força
-que Liberta‖, especialmente, durante o mês de agosto, em referência à
+educativas relacionadas ao “Projeto Lilás: Proteção que Acolhe, Força
+que Liberta”, especialmente, durante o mês de agosto, em referência à
 campanha Agosto Lilás, sem prejuízo da realização de atividades ao
 longo de todo o ano.
 Art. 7º A execução desta Lei observará a disponibilidade orçamentária

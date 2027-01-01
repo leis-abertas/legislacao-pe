@@ -51,7 +51,7 @@ de dolo ou erro grosseiro;
 DECRETA:
 Art. 1º O artigo 4º do Decreto Municipal nº 2.090, de 26 de dezembro
 de 2023, passa a vigorar da seguinte forma:
-―Art. 4º (...)
+“Art. 4º (...)
 §1º O Controle Interno poderá estabelecer, no âmbito de suas
 competências, orientações e modelos de controle destinados à
 formalização e à instrução dos processos de contratação, sem prejuízo
@@ -73,10 +73,10 @@ elaboração, formalização, conferência e responsabilidade pelas
 informações e pelos atos praticados, sem que a disponibilização ou
 análise de modelos pelo Controle Interno implique responsabilidade
 pela autorização, realização ou execução da contratação ou do
-pagamento.‖
+pagamento.”
 Art. 2º O Parágrafo único do art. 10º do Decreto Municipal nº 2.090,
 de 26 de dezembro de 2023, passa a vigorar da seguinte forma:
-―Art. 10º (...)
+“Art. 10º (...)
 Parágrafo único. O Estudo Técnico Preliminar – ETP deverá
 observar modelo padronizado disponibilizado pelo Controle Interno,
 
@@ -84,10 +84,10 @@ quando existente, cabendo à unidade requisitante e à equipe
 responsável pelo planejamento da contratação a elaboração, o
 preenchimento, a fundamentação e a responsabilidade pelo conteúdo e
 pelas informações nele consignadas, sem prejuízo das competências
-dos demais agentes e setores envolvidos.‖
+dos demais agentes e setores envolvidos.”
 Art. 3º O Capítulo XXIV do Decreto Municipal nº 2.090, de 26 de
 dezembro de 2023, passa a vigorar acrescido do seguinte artigo:
-―Art. 93-A. A atuação do Controle Interno nas contratações públicas
+“Art. 93-A. A atuação do Controle Interno nas contratações públicas
 observará o modelo de linhas de defesa previsto na Lei Federal nº
 14.133/2021, devendo ser exercida de forma proporcional ao risco, à
 materialidade, à relevância e à criticidade da contratação.
@@ -115,10 +115,10 @@ conveniência, oportunidade, escolha da solução técnica, quantitativos,
 especificações do objeto, vantajosidade econômica, pesquisa de
 preços, julgamento da licitação ou execução contratual, salvo quando
 houver apontamento formal e objetivo de falha manifesta dentro de
-sua competência.‖
+sua competência.”
 Art. 4º O artigo 99 do Decreto Municipal nº 2.090, de 26 de
 dezembro de 2023, passa a vigorar com a seguinte redação:
-―Art. 99. A submissão dos processos de contratação à Procuradoria do
+“Art. 99. A submissão dos processos de contratação à Procuradoria do
 Município e/ou Assessoria Jurídica observará o disposto na Lei
 Federal nº 14.133/2021, neste Decreto e em ato normativo próprio do
 órgão jurídico municipal.
@@ -139,10 +139,10 @@ instrução, motivação, execução, fiscalização e controle dos atos
 praticados no processo de contratação.
 §4º O Controle Interno poderá realizar análise posterior, por
 amostragem, auditoria, inspeção, monitoramento ou avaliação baseada
-em risco, independentemente de manifestação prévia no processo.‖
+em risco, independentemente de manifestação prévia no processo.”
 Art. 5º O artigo 101 do Decreto Municipal nº 2.090, de 26 de
 dezembro de 2023, passa a vigorar com a seguinte redação:
-―Art. 101. O encaminhamento de processo de contratação ao Controle
+“Art. 101. O encaminhamento de processo de contratação ao Controle
 Interno para emissão de parecer ou manifestação prévia ocorrerá de
 forma seletiva, proporcional e baseada em risco, não constituindo
 condição obrigatória para a homologação, adjudicação, ratificação ou
@@ -194,10 +194,10 @@ recomendação, assumindo a responsabilidade pela decisão.
 competente, salvo nos casos em que houver determinação legal
 expressa, nem transfere ao Controle Interno a responsabilidade pela
 decisão administrativa, pela homologação, pela adjudicação, pela
-ratificação, pela assinatura do contrato ou pela execução contratual.‖
+ratificação, pela assinatura do contrato ou pela execução contratual.”
 Art. 6º O artigo 102 do Decreto Municipal nº 2.090, de 26 de
 dezembro de 2023, passa a vigorar com a seguinte redação:
-―Art. 102. Quando a manifestação do Controle Interno ou do órgão de
+“Art. 102. Quando a manifestação do Controle Interno ou do órgão de
 assessoramento jurídico necessitar abordar questões de natureza
 técnica, deverá fazê-lo de forma fundamentada e, preferencialmente,
 mediante remissão a pareceres, notas técnicas, informações, laudos,
@@ -217,10 +217,10 @@ esclarecimento, complementação ou ratificação da informação
 técnica.
 §4º O parecer ou manifestação do Controle Interno deverá conter,
 sempre que possível, indicação expressa de seu escopo, limites da
-análise realizada e documentos examinados.‖
+análise realizada e documentos examinados.”
 Art. 7º O Decreto Municipal nº 2.090, de 26 de dezembro de 2023,
 passa a vigorar acrescido do seguinte artigo:
-―Art. 102-A. Para fins de delimitação de responsabilidade, as
+“Art. 102-A. Para fins de delimitação de responsabilidade, as
 manifestações do Controle Interno deverão observar as seguintes
 diretrizes:
 I — terão natureza opinativa, preventiva e orientativa;
@@ -241,14 +241,14 @@ por seus próprios atos, decisões ou manifestações, nos termos da
 legislação aplicável.
 Parágrafo único. Recomenda-se que as manifestações do Controle
 Interno contenham cláusula de delimitação de escopo, com redação
-semelhante à seguinte: ―A presente manifestação limita-se à análise
+semelhante à seguinte: “A presente manifestação limita-se à análise
 dos aspectos formais e de controle preventivo constantes dos autos,
 com base nos documentos apresentados, não abrangendo juízo de
 mérito administrativo, conveniência, oportunidade, escolha da solução
 técnica, especificações do objeto, quantitativos, pesquisa de preços,
 vantajosidade econômica, julgamento da licitação, execução
 contratual ou conteúdo técnico das manifestações produzidas pelos
-setores competentes.‖
+setores competentes.”
 Art. 8º O Controle Interno poderá editar ato normativo próprio para
 disciplinar:
 I — matriz de risco das contratações;

@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI N.º 1.097 DE 30 DE ABRIL DE 2026.
 Ementa: Desafeta área pública (institucional), com
-10.806,76m², situada no Loteamento ―Jardins de São
-José‖, e a inclui na categoria de bens dominicais do
+10.806,76m², situada no Loteamento “Jardins de São
+José”, e a inclui na categoria de bens dominicais do
 Município de São José da Coroa Grande/PE.
 
 I – Contribuição Patronal, Custo Normal, de 14,50%;
@@ -28,7 +28,7 @@ III – Taxa de Administração, de 2,00%
 Art. 4°. As contribuições correspondentes às alíquotas relacionadas
 nos Artigos 1º, 2º e 3º, serão exigidas a partir do primeiro dia do mês
 seguinte ao decurso do período de 90 dias da publicação da presente
-Lei, atendendo ao Artigo 150, III, ―b‖ e ―c‖, § 1º, e Artigo 195,
+Lei, atendendo ao Artigo 150, III, “b” e “c”, § 1º, e Artigo 195,
 parágrafo 6º, da CRFB/88.
 Art. 5º. Esta Lei entrará em vigor na data de sua publicação, ficando
 revogadas as disposições em contrário.

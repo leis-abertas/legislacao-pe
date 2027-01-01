@@ -28,7 +28,7 @@ No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
 Art. 1º Os arts. 1º; 3º; 4º e 5º, da Lei Municipal nº 2.846/2026, que
-―dispõe sobre a concessão de Auxílio Emergencial às famílias
+“dispõe sobre a concessão de Auxílio Emergencial às famílias
 atingidas pelas enchentes e alagamentos decorrentes das fortes chuvas
 ocorridas no Município de Goiana nos meses de abril e maio de 2026,
 
@@ -37,7 +37,7 @@ www.diariomunicipal.com.br/amupe
 73
 
 Pernambuco , 15 de Outubro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4203
-e dá outras providências‖, passam a vigorar com as seguintes
+e dá outras providências”, passam a vigorar com as seguintes
 redações:
 
 artigo, vedada sua utilização como causa de indeferimento do

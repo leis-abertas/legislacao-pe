@@ -47,9 +47,9 @@ Criança e do Adolescente de Barra de Guabiraba - PE, a realizar-se no
 dia 17 de junho de 2026, no horário das 08 às 17h, no Auditório da
 Escola Maria Judith.
 Art. 2º A conferência terá como tema central:
-―FORTALECENDO O SISTEMA DE GARANTIA DE DIREITOS
+“FORTALECENDO O SISTEMA DE GARANTIA DE DIREITOS
 DA CRIANÇA E DO ADOLESCENTE (SGDCA) E A
-DEMOCRACIA PARTICIPATIVA‖.
+DEMOCRACIA PARTICIPATIVA”.
 Art. 3º A Conferência Municipal constitui-se em instância de
 participação social, avaliação e proposição para o fortalecimento das
 políticas públicas voltadas à garantia dos direitos das crianças e

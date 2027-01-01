@@ -1045,7 +1045,7 @@ de
 Informações complementares;
 •
 Dados consolidados do Orçamento da Criança e do Adolescente.
-§3º - Em cumprimento ao disposto no caput e na alínea ―e‖ do inciso
+§3º - Em cumprimento ao disposto no caput e na alínea “e” do inciso
 I, do artigo 4o da Lei Complementar Federal no 101 de 2000, a
 alocação na Lei Orçamentária será feita de forma a propiciar o
 controle de custos das ações e a avaliação dos resultados dos
@@ -1294,8 +1294,8 @@ Das Limitações Orçamentárias e Financeiras
 Art. 26 – No caso do comprometimento das metas de resultado
 primário e nominal, estabelecidas no Anexo de Metas Fiscais da
 presente lei, por uma insuficiente realização da receita, os Poderes
-Legislativo e Executivo, nos termos do artigo 4o, inciso I, alíneas ―a‖
-e ―b‖, e do artigo 9o da Lei Complementar Federal no 101, de 04 de
+Legislativo e Executivo, nos termos do artigo 4o, inciso I, alíneas “a”
+e “b”, e do artigo 9o da Lei Complementar Federal no 101, de 04 de
 maio de 2000, promoverão limitações ao empenhamento da despesa e
 movimentação financeira, por atos próprios e nos montantes
 necessários.
@@ -1431,8 +1431,8 @@ CAPÍTULO VI
 DAS DESPESAS COM PESSOAL E ENCARGOS SOCIAIS E
 BENEFÍCIOS
 Art. 33 – A política de pessoal, abrangendo servidores ativos e
-inativos do município, será objeto de negociação com ―as entidades
-classistas e sindicais‖, formalizada por atos e instrumentos normativos
+inativos do município, será objeto de negociação com “as entidades
+classistas e sindicais”, formalizada por atos e instrumentos normativos
 próprios, submetidos à deliberação da Câmara Municipal de Gravatá,
 nos termos da legislação vigente.
 §1º - A negociação de que trata o caput dar-se-á por meio de mesa

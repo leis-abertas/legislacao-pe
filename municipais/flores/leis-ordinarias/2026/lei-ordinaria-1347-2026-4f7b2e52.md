@@ -34,9 +34,9 @@ de Valorização dos Profissionais da Educação – Fundeb.
 § 3ºO percentual de atualização do piso, calculado na forma prevista no § 2º, não poderá ser:
 I - inferior ao valor do INPC relativo ao ano anterior ao da atualização; e
 II - superior à variação percentual da receita nominal do Fundeb ocorrida entre os dois anos anteriores ao da atualização, compreendidas no cálculo
-daquela variação as complementações da União.‖ (NR)
+daquela variação as complementações da União.” (NR)
 Art. 2º. Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 1º de janeiro de 2026, revogadas as disposições em contrário.
-Palácio Municipal ―Manoel de Sousa Santana‖, Gabinete do Prefeito.
+Palácio Municipal “Manoel de Sousa Santana”, Gabinete do Prefeito.
 CICERO GILBERTO CAVALCANTI RIBEIRO
 Prefeito
 ANEXO I

@@ -26,8 +26,8 @@ Lei Orgânica do Município de Brejinho, Estado do Pernambuco,
 DECRETA:
 Art. 1º - Fica convocada a XIª Conferência Municipal de Saúde, a
 realizar-se no dia 02de julho de 2026, em Brejinho/PE, com o tema:
-―Saúde, Democracia, Soberania e SUS: cuidar do povo é cuidar do
-Pernambuco‖.
+“Saúde, Democracia, Soberania e SUS: cuidar do povo é cuidar do
+Pernambuco”.
 Art. 2º - Caberá ao Conselho Municipal de Saúde os atos
 complementares e
 necessários ao cumprimento desta convocação (local, estrutura e

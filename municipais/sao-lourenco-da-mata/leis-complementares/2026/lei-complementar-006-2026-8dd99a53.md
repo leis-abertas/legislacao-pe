@@ -36,11 +36,11 @@ deslocamento, condições das vias, disponibilidade de transporte
 público e fatores sazonais; ou
 f) à dificuldade comprovada de provimento ou permanência de
 profissionais na unidade escolar.
-.............................................‖
+.............................................”
 Art. 2º: O § 2º do art. 16 da Lei Complementar Municipal nº 001, de
 3 de abril de 2024, passa a vigorar com a seguinte redação, ficando o
 artigo acrescido dos §§ 3º a 10:
-―Art. 16. .................................................
+“Art. 16. .................................................
 § 2º As unidades de ensino qualificadas como Escolas Desafiadoras
 serão classificadas nos níveis D1, D2 ou D3 por decreto do Poder
 Executivo, precedido de avaliação técnica fundamentada da Secretaria

@@ -175,7 +175,7 @@ LOCAL DE REALIZAÇÃO DA SESSÃO: Os trabalhos serão
 conduzidos por Servidor Público designado através de ato interno,
 denominado Agente de contratação, mediante a inserção e
 monitoramento de dados gerados ou transferidos para o aplicativo
-―PORTAL BR CONECTADO‖, coordenadora do sistema
+“PORTAL BR CONECTADO”, coordenadora do sistema
 (https://www.licitacaoaguasbelas-pe.com.br/)
 O início para acolhimento das propostas será dia: 22/09/2026 às
 10:00; O limite para acolhimento das propostas será dia: 05/10/2026

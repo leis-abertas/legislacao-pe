@@ -27,7 +27,7 @@ Lei, submete a essa Egrégia Casa Legislativa, o presente projeto de lei
 para apreciação e votação:
 Art. 1º A Escola Municipal da Comunidade Quilombola de Santa
 Rosa, localizada no Sítio Santa Rosa, neste município, passa a
-denominar-se ―Escola Municipal João José da Silva‖.
+denominar-se “Escola Municipal João José da Silva”.
 Art. 2º O Executivo Municipal afixará em local apropriado, placa
 indicativa com a referida denominação.
 Art. 3º As despesas decorrentes desta Lei correrão por conta das

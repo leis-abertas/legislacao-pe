@@ -92,13 +92,13 @@ proferido na data de 10 de agosto de 2026, pela JULGADORA DO
 CONTENCIOSO ADMINISTRATIVO FISCAL, matrícula nº
 66.629-7, no PROCESSO ADMINISTRATIVO nº 2026.006189-6, de
 RESTITUIÇÃO DE IPTU/TRSD (Convertida em Compensação),
-contendo a seguinte EMENTA: ―Restituição do IPTU e da TRSD
+contendo a seguinte EMENTA: “Restituição do IPTU e da TRSD
 convertida em Compensação. Recolhimento de parcela de tributo em
 duplicidade. Contribuinte com débito em aberto. Hipótese de
 enquadramento nas previsões normativas dos arts. 280, e 283-A, da
 Lei Complementar Municipal nº 03/97 - Código Tributário do
 Município de Olinda - CTMO. Pedido CONHECIDO e julgado
-PROCEDENTE‖. O prazo para interposição de RECURSO contra a
+PROCEDENTE”. O prazo para interposição de RECURSO contra a
 decisão citada é de 30 (trinta) dias, contados a partir da publicação
 deste edital, conforme determinação do art. 272, da Lei Complementar
 Municipal nº 03/97, com alteração da Lei Complementar Municipal nº

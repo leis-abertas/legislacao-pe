@@ -77,8 +77,8 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 LUIZ CABRAL DE OLIVEIRA FILHO
 - Prefeito -
 
-―Lei decorrente do Projeto de Lei – PLS nº 120/2026, de autoria do
+“Lei decorrente do Projeto de Lei – PLS nº 120/2026, de autoria do
 Vereador Mário Anderson da Silva Barreto (Anderson Bocão) do
-Município Cabo de Santo Agostinho‖.
+Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

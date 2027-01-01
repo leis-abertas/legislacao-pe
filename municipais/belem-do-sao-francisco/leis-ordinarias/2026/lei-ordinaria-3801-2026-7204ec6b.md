@@ -27,7 +27,7 @@ reconhece o evento como Patrimônio Cultural
 Imaterial do Município e dá outras providências.
 
 1.1.O presente Termo de Parceria tem por objeto a oferta, aos
-servidores públicos municipais (‗Servidores‘), no âmbito da
+servidores públicos municipais (‘Servidores’), no âmbito da
 Administração Direta, Autarquias e Fundações Municipais, do
 Município de Sapé – Paraíba, o produto Cartão de Todos,
 comercializado pela CARTÃO DE TODOS BELO JARDIM.
@@ -63,8 +63,8 @@ hipótese terá qualquer custo financeiro no bojo desta Parceria.
 proceder com o desconto das mensalidades do produto Cartão de
 Todos diretamente da folha de pagamento dos Servidores que
 contratarem com a CARTÃO DE TODOS BELO JARDIM, e assim
-autorizarem, por meio da assinatura do ‗Termo de Autorização de
-Desconto em Folha‘, anexo a este Termo.
+autorizarem, por meio da assinatura do ‘Termo de Autorização de
+Desconto em Folha’, anexo a este Termo.
 1.1.3.Após o desconto das mensalidades dos Servidores Contratantes
 em folha de pagamento, a ADMINISTRAÇÃO fará o repasse à
 CARTÃO DE TODOS BELO JARDIM, mensalmente, até o dia 10

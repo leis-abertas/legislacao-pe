@@ -37,8 +37,8 @@ seguinte Lei:
 
 Art. 4º Esta lei entra em vigor na data de sua publicação.
 
-Art. 1º Fica denominada de ―Portal da Alvorada Padroeiro São
-Francisco de Assis‖, o portal de entrada da cidade de Cortês,
+Art. 1º Fica denominada de “Portal da Alvorada Padroeiro São
+Francisco de Assis”, o portal de entrada da cidade de Cortês,
 localizado às margens da Rodovia Estadual PE-85.
 
 Cortês-PE, 08 de maio de 2026, 72º de Emancipação Política.

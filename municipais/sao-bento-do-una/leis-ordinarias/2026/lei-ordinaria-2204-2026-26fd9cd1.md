@@ -73,7 +73,7 @@ seus pares, com mandato de 1 (um) ano, permitida uma recondução.
 §7º Deve-se observar, a cada mandato, a alternância entre
 representantes da sociedade civil e do governo na presidência e vicepresidência.
 §8º O CMAS contará com uma Secretaria-Executiva, cuja estrutura
-será definida em ato do Poder Executivo.‖
+será definida em ato do Poder Executivo.”
 Art. 2º O artigo 20 da referida Lei passa a vigorar com a seguinte
 redação:
 “Art. 20. O mandato de conselheiro(a) será de dois anos, permitida
@@ -85,12 +85,12 @@ novamente, desde que substitua o representante anterior, de modo a
 evitar vacância e garantir a paridade.
 §2º Fica ressalvada a possibilidade de recondução das representações
 governamentais, devendo o gestor público justificar a razão ao Pleno
-do respectivo Conselho.‖
+do respectivo Conselho.”
 Art. 3º O artigo 21 passa a vigorar com a seguinte redação:
 “Art. 21. A participação de representantes do Poder Legislativo, do
 Poder Judiciário e do Ministério Público na composição dos
 Conselhos de Assistência Social é incompatível com o regime jurídico
-destes Poderes e com o desempenho do controle social.‖
+destes Poderes e com o desempenho do controle social.”
 Art. 4º O artigo 22 passa a vigorar com a seguinte redação:
 “Art. 22. Fica impedido de representar o segmento dos trabalhadores
 na composição dos Conselhos e no processo de conferências o
@@ -98,19 +98,19 @@ profissional que estiver no exercício de cargo de direção, função de
 confiança, cargo em comissão ou de chefia na gestão da Rede
 Socioassistencial Pública ou de Organizações da Sociedade Civil.
 Parágrafo único. É vedado ao trabalhador ocupar vaga destinada ao
-segmento de usuário.‖
+segmento de usuário.”
 
 ANO XVII | Nº 4052
 
 Art. 5º O artigo 23 passa a vigorar com a seguinte redação:
 “Art. 23. O Secretário(a) de Assistência Social, se for conselheiro(a),
 deverá abster-se em votações que envolvam aprovação de contas e,
-preferencialmente, não deverá ocupar a presidência ou a vicepresidência do CMAS.‖
+preferencialmente, não deverá ocupar a presidência ou a vicepresidência do CMAS.”
 Art. 6º O artigo 24 passa a vigorar com a seguinte redação:
 “Art. 24. O(a) conselheiro(a) candidato(a) a cargo eletivo do Poder
 Executivo ou Legislativo deve afastar-se de suas funções no Conselho
 até a decisão do pleito e, se eleito(a), não poderá continuar ocupando a
-função, devendo o suplente assumir.‖
+função, devendo o suplente assumir.”
 Art. 7º O artigo 25 passa a vigorar com a seguinte redação:
 “Art. 25. O CMAS reunir-se-á ordinariamente uma vez ao mês e,
 extraordinariamente, sempre que necessário. As reuniões deverão ser
@@ -118,17 +118,17 @@ abertas ao público, com pauta e data previamente divulgadas, e
 funcionarão de acordo com o Regimento Interno.
 Parágrafo único. O Regimento Interno definirá o quórum mínimo para
 caráter deliberativo, bem como regras para suplência e perda de
-mandato por faltas.‖
+mandato por faltas.”
 Art. 8º O artigo 26 passa a vigorar com a seguinte redação:
 “Art. 26. A função de conselheiro(a) será considerada de relevante
 interesse público, não sendo remunerada, mas garantindo-se o
 ressarcimento das despesas indispensáveis ao exercício do mandato,
-mediante diárias e ajuda de custo.‖
+mediante diárias e ajuda de custo.”
 Art. 9º O artigo 27 passa a vigorar com a seguinte redação:
 “Art. 27. O controle social do SUAS no Município será exercido por
 intermédio do Conselho Municipal de Assistência Social – CMAS e
 das Conferências Municipais de Assistência Social, sem prejuízo de
-outros fóruns de discussão da sociedade civil.‖
+outros fóruns de discussão da sociedade civil.”
 Art. 10. O artigo 28 passa a vigorar com a seguinte redação:
 “Art. 28. Compete ao Conselho Municipal de Assistência Social:
 I – elaborar, aprovar e publicar seu Regimento Interno;
@@ -147,20 +147,20 @@ IX – aprovar critérios para benefícios eventuais;
 X – registrar em ata e divulgar todas as decisões em meio oficial.
 Parágrafo único. Compete ainda ao CMAS assegurar a participação
 popular, o controle social e a articulação com outros conselhos de
-políticas públicas.‖
+políticas públicas.”
 Art. 11. O artigo 29 passa a vigorar com a seguinte redação:
 “Art. 29. O CMAS deverá planejar suas ações de forma a garantir a
 efetividade e transparência de suas atividades.
 Parágrafo único. O planejamento das ações do Conselho deverá
 orientar a construção do orçamento da gestão da assistência social,
-assegurando apoio técnico e financeiro ao seu funcionamento.‖
+assegurando apoio técnico e financeiro ao seu funcionamento.”
 Art. 12. O artigo 30 passa a vigorar com a seguinte redação:
 “Art. 30. Fica assegurada a destinação de, no mínimo, 3% (três por
 cento) dos recursos provenientes do Índice de Gestão Descentralizada
 do Programa Bolsa Família – IGD-PBF e do Índice de Gestão
 Descentralizada do Sistema Único de Assistência Social – IGDSUAS, transferidos pela União ao Município, para custear despesas de
 funcionamento, manutenção e fortalecimento do Conselho Municipal
-de Assistência Social – CMAS.‖
+de Assistência Social – CMAS.”
 Art. 13. Esta Lei entra em vigor na data de sua publicação.
 PALÁCIO MUNICIPAL OSVALDO CELSO MACIEL, São Bento
 do Una, 12 de março de 2026.

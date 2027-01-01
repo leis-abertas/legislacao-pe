@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # DECRETO Nº: 027/2026
 
 DECRETO Nº: 027/2026
-―I
+“I
 P
 M
 x
@@ -25,7 +25,7 @@ Matrículas da Educação Infantil do Município de
 S
 z B x V
 ê
-‖
+”
 O município de Santa Cruz da Baixa Verde, Prefeito Municipal de
 Santa Cruz da Baixa Verde, Pernambuco (PE), no uso de suas
 atribuições legais, e nos termos da Lei Orgânica do Município de

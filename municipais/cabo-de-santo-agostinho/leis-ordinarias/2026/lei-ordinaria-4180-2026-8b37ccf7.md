@@ -40,8 +40,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 273/2025, de autoria da
+“Lei decorrente do Projeto de Lei nº 273/2025, de autoria da
 vereadora Bruna Gabriela Jerônimo dos Santos (Gabi Jerônimo), do
-Município Cabo de Santo Agostinho‖.
+Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

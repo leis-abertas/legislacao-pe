@@ -35,7 +35,7 @@ orçamento vigente.
 O PREFEITO DO MUNICÍPIO DE CACHOEIRINHA, Estado de
 Pernambuco, no uso das atribuições constitucionais de seu cargo e nos
 termos da Lei Municipal n.º 1.423 de 11 de novembro de 2024.
-CONSIDERANDO a autorização contida na alínea ―a‖, do inciso I,
+CONSIDERANDO a autorização contida na alínea “a”, do inciso I,
 do art. 8º, da Lei n.º 1.423/2024 e por ser necessário que os créditos
 adicionais sejam abertos por Decreto do Poder Executivo, consoante
 estabelece o artigo 42, da Lei Federal n. 4.320/64,

@@ -32,8 +32,8 @@ www.diariomunicipal.com.br/amupe
 
 Pernambuco , 10 de Agosto de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
 CONSIDERANDO o profundo pesar pelo falecimento do Senhor
-Wagner Xavier de Lima, carinhosamente conhecido como ―Val de
-Zeca‖, cidadão que prestou relevantes serviços ao Município como
+Wagner Xavier de Lima, carinhosamente conhecido como “Val de
+Zeca”, cidadão que prestou relevantes serviços ao Município como
 Agente de Endemias;
 CONSIDERANDO que o falecido era filho de Zeca Chaveiro e Irene
 Costureira, membros de uma família tradicional e amplamente

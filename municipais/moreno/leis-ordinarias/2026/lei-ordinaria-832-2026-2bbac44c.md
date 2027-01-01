@@ -27,8 +27,8 @@ O PREFEITO DO MUNICÍPIO DE MORENO, Estado de
 Pernambuco, no uso de suas atribuições legais, faço saber que a
 Câmara Municipal de Vereadores aprovou e eu sanciono a seguinte
 Lei:
-Art. 1º O campo de Esportes conhecido popularmente como ‗‘Campo
-Nego Dura‘‘ localizado no Bairro João Paulo II, passa a ser
+Art. 1º O campo de Esportes conhecido popularmente como ‘’Campo
+Nego Dura’’ localizado no Bairro João Paulo II, passa a ser
 oficialmente denominada Arena João Paulo.
 Art. 2º O Poder Executivo deverá, em até sessenta dias, a contar da
 sanção e publicação desta Lei, providenciar a instalação da respectiva

@@ -91,7 +91,7 @@ Art. 4º Os encargos financeiros decorrentes da aplicação desta Lei
 serão suportados pelas dotações orçamentárias próprias consignadas
 no orçamento vigente, observados, em qualquer hipótese, os limites de
 despesa com pessoal previstos nos arts. 19, inciso III, e 20, inciso III,
-alínea ―b‖, da Lei Complementar nº 101, de 4 de maio de 2000.
+alínea “b”, da Lei Complementar nº 101, de 4 de maio de 2000.
 Art. 5º Esta Lei entrará em vigor na data de sua publicação, com
 efeitos retroativos a partir de 1º de janeiro de 2026.
 Art. 6º Registre-se, publique-se e cumpra-se.

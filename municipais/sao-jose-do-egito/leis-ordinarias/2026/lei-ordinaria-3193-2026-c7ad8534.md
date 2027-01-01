@@ -27,8 +27,8 @@ _________________________________
 CNPJ nº 58.592.509/0001-50
 
 LEI Nº 3.193/2026
-Ementa: Denomina ―Comunidade Deputado Miguel
-Labanca (Miguel Archanjo Labanca Filho)‖ o núcleo
+Ementa: Denomina “Comunidade Deputado Miguel
+Labanca (Miguel Archanjo Labanca Filho)” o núcleo
 urbano correspondente ao Loteamento Sinal Verde,
 situado em Aldeia, no Município de São Lourenço da
 Mata, e dá outras providências.

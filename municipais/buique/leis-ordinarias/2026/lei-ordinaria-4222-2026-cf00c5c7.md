@@ -63,8 +63,8 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 LUIZ CABRAL DE OLIVEIRA FILHO
 -Prefeito –
 
-―Lei decorrente do Projeto de Lei - PLS nº 035/2026 de autoria do
+“Lei decorrente do Projeto de Lei - PLS nº 035/2026 de autoria do
 ilustre Vereador Aziel Almeida de Souza, do Município Cabo de
-Santo Agostinho‖.
+Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

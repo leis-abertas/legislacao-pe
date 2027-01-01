@@ -22,11 +22,11 @@ Sinistros de Trânsito”, no calendário Oficial de
 Eventos do Município de Olinda.
 O Prefeito em Exercício do Município de Olinda faz saber que a
 Câmara Municipal decreta a seguinte:
-Art. 1°. Fica instituído o ―Dia Municipal em Memória às vítimas de
-Sinistros de Trânsito‖, no calendário Oficial de Eventos do Município
+Art. 1°. Fica instituído o “Dia Municipal em Memória às vítimas de
+Sinistros de Trânsito”, no calendário Oficial de Eventos do Município
 de Olinda.
-Art. 2º. O ―Dia Municipal em Memória às Vítimas de Sinistros de
-Trânsito‖ no Município de Olinda acontecerá no 3º (terceiro) domingo
+Art. 2º. O “Dia Municipal em Memória às Vítimas de Sinistros de
+Trânsito” no Município de Olinda acontecerá no 3º (terceiro) domingo
 do mês de maio de cada ano.
 
 Eufrásio Barbosa – Centro Cultural, pelo período de vigência da

@@ -130,7 +130,7 @@ a) R$ 295.432.180,00 compreende despesas com saúde;
 b) R$ 35.048.000,00 são despesas com assistência social;
 c) R$ 121.900.640,00 corresponde às despesas do Regime Próprio de
 Previdência Social.
-§ 1º Do montante das despesas fixadas nas alíneas ―a‖, ―b‖ e ―c‖ do
+§ 1º Do montante das despesas fixadas nas alíneas “a”, “b” e “c” do
 inciso II do caput deste artigo R$ 221.461.820,00 serão custeadas com
 recursos do Orçamento Fiscal, consoante art. 195, § 2º da
 Constituição Federal.

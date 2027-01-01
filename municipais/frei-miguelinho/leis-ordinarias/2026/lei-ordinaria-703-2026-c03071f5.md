@@ -70,7 +70,7 @@ I - Licenciada: aquela que possui ato público de liberação;
 II - Não licenciada: aquela que não possui licença, ou está em
 desconformidade com o ato público de liberação.
 h) instalação externa: instalação em locais não confinados, tais como
-torres, postes, topo de edificações, fachadas, caixas d‘água, etc.;
+torres, postes, topo de edificações, fachadas, caixas d’água, etc.;
 i) instalação interna: instalação em locais internos, tais como no
 interior de edificações, túneis, shopping centers, aeroportos, estádios,
 etc.;

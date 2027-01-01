@@ -24,7 +24,7 @@ O PREFEITO DO MUNICÍPIO DE BELO JARDIM, no uso das
 atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei.
 Art. 1º Fica o chefe do Poder Executivo autorizado a doar um do
-terreno denominado ―AREA A‖, situado no Sítio Alto Limpo,
+terreno denominado “AREA A”, situado no Sítio Alto Limpo,
 pertencente ao Município de Belo Jardim-PE, com as seguintes
 características:
 Área Total: 600,00 m²

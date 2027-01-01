@@ -58,8 +58,8 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 218/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 218/2025, de autoria do vereador
 Ricardo Carneiro da Silva (Ricardinho) do Poder Executivo do
-Município Cabo de Santo Agostinho‖.
+Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

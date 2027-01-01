@@ -40,7 +40,7 @@ devidamente desapropriado, à empresa Rio Terra Distribuidora de
 Aços Planos Indústria e Comércio S/A, inscrita no CNPJ sob nº
 11.979.834/0001-07, com sede à Rodovia RJ 143, Estrada Valença,
 Juparanã, s/n, Área D1, Santa Terezinha, Valença, RJ, CEP 27600000, cuja descrição e caracterização é a seguinte:
-―GLEBA B: Matrícula nº 16474, abrangendo uma área de 50.022,53
+“GLEBA B: Matrícula nº 16474, abrangendo uma área de 50.022,53
 m² e um perímetro de 3.137,52 m, com seguinte descrição: Inicia-se a
 descrição deste perímetro no vértice -P-0001, georreferenciado no
 Sistema Geodésico Brasileiro, DATUM SIRGAS2000, MC-33°W, de
@@ -60,7 +60,7 @@ Loteamento Novo Horizonte, com azimute de 360°00'00" por uma
 distância de 88,00m até o vértice -P-0005, de coordenadas N
 9.164.324,058m e E 275.827,289m; deste segue confrontando com a
 propriedade de Área da Gleba "B" do Loteamento Novo Horizonte,
-com azimute 89°48'46" por uma distância de 200,00m até o vértice P-0001, ponto inicial da descrição deste perímetro de 900,00 m.‖
+com azimute 89°48'46" por uma distância de 200,00m até o vértice P-0001, ponto inicial da descrição deste perímetro de 900,00 m.”
 Art. 2º Para a efetivação da doação com encargos de que trata a
 presente Lei, fica dispensada a licitação, em razão do interesse público
 devidamente justificado, consistente no fomento da economia,

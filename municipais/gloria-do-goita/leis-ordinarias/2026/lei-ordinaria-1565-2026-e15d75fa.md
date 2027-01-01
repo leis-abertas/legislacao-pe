@@ -17,15 +17,15 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.565, DE 13 DE MAIO DE 2026.
 
 LEI MUNICIPAL Nº 1.565, DE 13 DE MAIO DE 2026.
-EMENTA: ―Denomina logradouro público que
+EMENTA: “Denomina logradouro público que
 específica e dá outras providências.”
 O PREFEITO DO MUNICÍPIO DE GLÓRIA DO GOITÁ, no uso
 de suas atribuições legais, faço saber que a Câmara de Vereadores de
 Glória do Goitá/PE aprovou e eu sanciono a seguinte Lei:
-Art. 1º - Fica denominado de PERIMENTRAL ―JUDAS TADEU
-DE LIMA GOMES‖, o trecho com início no trevão de acesso na PE50 e término na Praça José Vicente de Paula, nesta Cidade.
+Art. 1º - Fica denominado de PERIMENTRAL “JUDAS TADEU
+DE LIMA GOMES”, o trecho com início no trevão de acesso na PE50 e término na Praça José Vicente de Paula, nesta Cidade.
 
-EMENTA: ―Dispõe sobre a alteração da estrutura
+EMENTA: “Dispõe sobre a alteração da estrutura
 urbanística do Loteamento Campo Alegre II, com
 exclusão de lotes e transformação das áreas em
 equipamentos públicos e áreas verdes, altera
@@ -53,7 +53,7 @@ m².
 Art. 3º Ficam excluídos do parcelamento urbano os lotes 01, 02, 03,
 04, 05, 06, 07, 08 e 09, todos da Quadra Q-3, passando a integrar área
 pública destinada à implantação de equipamento público de uso
-coletivo, incorporando-se ao lote 01 da Quadra ―Q-3‖, formando
+coletivo, incorporando-se ao lote 01 da Quadra “Q-3”, formando
 poligonal irregular com área total de 1.906,95 m².
 Art. 4º Ficam excluídos do parcelamento urbano os lotes 12, 13, 14 e
 15, todos da Quadra Q-1, passando a constituir área única destinada à
@@ -61,12 +61,12 @@ implantação de equipamento comercial de interesse coletivo, com área
 total de 580,00 m².
 Art. 5º A Lei Municipal nº 1.048/2011 passa a vigorar com a seguinte
 redação:
-―Art. 2º (...)
+“Art. 2º (...)
 II – 354 (trezentos e cinquenta e quatro) lotes destinados à expansão
-urbana.‖
+urbana.”
 Art. 6º O art. 3º da Lei Municipal nº 1.048/2011 passa a vigorar com
 a seguinte redação:
-―Art. 3º Os lotes não residenciais serão divididos da seguinte forma:
+“Art. 3º Os lotes não residenciais serão divididos da seguinte forma:
 
 www.diariomunicipal.com.br/amupe
 
@@ -78,7 +78,7 @@ disposta nesta Lei;
 II – 03 (três) lotes destinados à construção de equipamentos
 comunitários;
 III – 02 (dois) lotes destinados à construção de praça pública com
-áreas verdes;‖
+áreas verdes;”
 Art. 7º As alterações promovidas na estrutura urbanística do
 Loteamento Campo Alegre II observarão integralmente os parâmetros,
 limites e especificações constantes da planta urbanística anexa, que

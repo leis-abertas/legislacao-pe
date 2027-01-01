@@ -29,9 +29,9 @@ legais, por meio da Comissão de Contratação, COMUNICA aos
 interessados que no Extrato do Contrato nº 030/2026, Processo
 Administrativo nº 007/2026, Inexigibilidade nº 002/2026, publicado
 no Diário Oficial dos Municípios (DOM), edição nº 4077, em
-20/04/2026, ONDE SE LÊ: ―(...) Processo Licitatório nº 007/2026
-Inexigibilidade nº 002/2026,‖ LEIA-SE: ―(...) Processo Licitatório nº
-008/2026 Inexigibilidade nº 003/2026 - PMC‖. As demais
+20/04/2026, ONDE SE LÊ: “(...) Processo Licitatório nº 007/2026
+Inexigibilidade nº 002/2026,” LEIA-SE: “(...) Processo Licitatório nº
+008/2026 Inexigibilidade nº 003/2026 - PMC”. As demais
 informações permanecem inalteradas.
 Cortês/PE; 17 de abril de 2026,
 EDVANIA DE BARROS SILVA SOBRINHO

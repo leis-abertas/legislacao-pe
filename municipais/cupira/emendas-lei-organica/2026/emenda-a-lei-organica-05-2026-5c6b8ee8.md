@@ -36,16 +36,16 @@ www.diariomunicipal.com.br/amupe
 Pernambuco , 16 de Junho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4118
 Art. 1º O art. 32 da Lei Orgânica do Município de Cupira/PE, passa a
 vigorar com a seguinte redação:
-―A Câmara Municipal reunir-se-á anual e ordinariamente, na sede do
+“A Câmara Municipal reunir-se-á anual e ordinariamente, na sede do
 Município, de 02 de fevereiro a 17 de junho e de 1º de julho a 22 de
-dezembro, podendo reunir-se também por convoca ão extraordinária‖.
+dezembro, podendo reunir-se também por convoca ão extraordinária”.
 Art. 2º O art. 123 da Lei Orgânica do Município de Cupira/PE, passa a
 vigorar com modificações nos § 9º, § 11, § 15, § 16 e com os
 seguintes acréscimos: § 9º-A, § 9º-B, § 12-A, incisos I e II ao § 16, §
 17, § 18, § 19, § 20, § 21, § 22 e seus incisos de I a XI, § 23, § 24 e
 seus incisos de I a IV, § 25, § 26, § 27, § 28, § 29, § 30 e seus incisos
 de I a IV, § 31, § 32.
-―§ 9º As emendas individuais ao projeto de lei or amentária serão
+“§ 9º As emendas individuais ao projeto de lei or amentária serão
 aprovadas no limite de 1,55% (um inteiro e cinquenta e cinco
 centésimos por cento), da receita corrente líquida realizada no
 exercício anterior ao do encaminhamento do projeto, observado que
@@ -163,7 +163,7 @@ execução do mesmo objeto, desde que garantida a rastreabilidade
 mediante marcadores contábeis, fontes de recursos detalhadas ou
 identificadores únicos. É vedada movimentação que comprometa a
 identificação do beneficiário final, inclusive por contas intermediárias
-(―de passagem‖) ou saques em espécie.
+(“de passagem”) ou saques em espécie.
 § 28. As receitas auferidas e as despesas realizadas com recursos de
 emendas parlamentares deverão ser registradas nos sistemas de
 execução orçamentária e financeira conforme o plano de contas
@@ -195,7 +195,7 @@ pela transferência dos recursos oriundos das emendas parlamentares; e
 IV – órgão ou entidade beneficiária: órgão, entidade ou instituição que
 receba recursos oriundos de emendas parlamentares para execução de
 ações, projetos ou políticas públicas específicas, respondendo por sua
-aplica ão, gestão e presta ão de contas.‖
+aplica ão, gestão e presta ão de contas.”
 § 31. Considera-se equitativa a execução das programações de caráter
 obrigatório que observe critérios objetivos e impessoais e que atenda,
 de forma igualitária, às emendas apresentadas, independentemente de

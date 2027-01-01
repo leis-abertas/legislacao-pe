@@ -34,7 +34,7 @@ Parágrafo Único. A cessão de servidor público municipal para órgãos
 ou entidades da Administração Pública Federal, Estadual ou
 Municipal poderá ocorrer com ou sem ônus para o Município de
 Paudalho, mediante ato do Chefe do Poder Executivo, devidamente
-motivado e formalizado em processo administrativo próprio.‖
+motivado e formalizado em processo administrativo próprio.”
 Art. 2º Ficam revogadas as disposições em contrário.
 Art. 3º Esta Lei entra em vigor na data de sua publicação.
 Gabinete da Prefeita

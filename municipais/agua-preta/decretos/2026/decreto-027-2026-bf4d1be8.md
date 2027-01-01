@@ -34,8 +34,8 @@ DECRETA:
 Art. 1º Fica convocada a 9ª Conferência Municipal dos Direitos da
 Criança e do Adolescente, a ser realizada no dia 19 de junho de 2026
 a partir das 8h, no Centro de Inclusão Aristides Bezerra Leite, neste
-município, tendo como tema central:― Fortalecendo o Sistema de
-Garantia de Direitos da Criança e do Adolescente (SGDCA)‖.
+município, tendo como tema central:“ Fortalecendo o Sistema de
+Garantia de Direitos da Criança e do Adolescente (SGDCA)”.
 Art. 2º As despesas decorrentes da aplicação deste Decreto correrão
 por conta de dotação própria do orçamento do órgão gestor municipal
 de assistência social.

@@ -116,7 +116,7 @@ Jardim/PE, devidamente comprovados, que tenham cursado o ensino
 médio completo em escola da rede pública no Município do Belo
 Jardim/PE, bem como, aos alunos oriundos de escola da rede privada
 no Município de Belo Jardim-PE, em situação de bolsista integral,
-devidamente comprovado por documentação legal; ―§2º. Os alunos
+devidamente comprovado por documentação legal; “§2º. Os alunos
 beneficiários da bolsa integral de medicina, conforme §1º deste artigo,
 deverão, imediatamente após a colação de grau e do registro
 profissional no Conselho Regional de Medicina (CRM), prestar

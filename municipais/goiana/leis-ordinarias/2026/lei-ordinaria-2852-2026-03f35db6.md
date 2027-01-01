@@ -1216,8 +1216,8 @@ TRANSFORMACOES CLIMATICAS -50.000,00
 E
 
 Do Prazo de Vigência Contratual: fica prorrogado por mais 90
-(noventa) dias o prazo de vigência contratual, constante na ―Cláusula
-Quinta – da Vigência do Contrato e do Prazo de Execução‖ do
+(noventa) dias o prazo de vigência contratual, constante na “Cláusula
+Quinta – da Vigência do Contrato e do Prazo de Execução” do
 Contrato m°466/2023, tendo por início o dia 07/03/2026 e prazo final
 em 04/06/2026.
 Fiscal: Edwin Frade Vidal – Matrícula n°625008322.

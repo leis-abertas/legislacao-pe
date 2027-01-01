@@ -26,14 +26,14 @@ Tracunhaém/PE, 08 de Julho de 2026.
 
 Dispõe sobre a Denominação da Cozinha comunitária
 do Município de Toritama, que passa a ser Cozinha
-Comunitária ―Roseli Ferreira de Carvalho‖.
+Comunitária “Roseli Ferreira de Carvalho”.
 O PREFEITO DO MUNICÍPIO DE TORITAMA, Estado de
 Pernambuco, no uso das atribuições conferidas pela Lei Orgânica
 Municipal, faço saber que a Câmara Municipal aprovou e eu sanciono
 a seguinte Lei:
 Art. 1º Dispõe sobre a Denominação da Cozinha comunitária do
-Município de Toritama, que passa a ser Cozinha Comunitária ―Roseli
-Ferreira de Carvalho‖.
+Município de Toritama, que passa a ser Cozinha Comunitária “Roseli
+Ferreira de Carvalho”.
 Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas
 as disposições em contrário.
 Toritama, 08 de julho de 2026, 73º ano da emancipação.

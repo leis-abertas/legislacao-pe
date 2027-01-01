@@ -19,12 +19,12 @@ baixado_em: 2026-10-15
 LEI Nº 1.436/2026
 "Institui o Festival de Quadrilhas Juninas, no âmbito
 do Município do Bonito/PE e dá outras
-providências.‖
+providências.”
 O PREFEITO DO MUNICÍPIO DO BONITO, Estado de
 Pernambuco, no uso de suas atribuições legais, faço saber que a
 Câmara Municipal do Bonito, aprovou e eu sanciono a seguinte
 Lei:
-Art. 1º. Fica instituído o ―Festival de Quadrilhas Juninas‖, a ser
+Art. 1º. Fica instituído o “Festival de Quadrilhas Juninas”, a ser
 realizado anualmente.
 
 Bom Jardim/PE, 23 de junho de 2026.

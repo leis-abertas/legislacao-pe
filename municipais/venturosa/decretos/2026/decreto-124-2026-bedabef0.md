@@ -28,9 +28,9 @@ no Município,
 DECRETA:
 Art. 1º Fica convocada a 4º Conferência Municipal dos Direitos da
 Criança e do Adolescente, a ser realizada no dia 02 de julho de 2026,
-tendo como tema: ―Fortalecendo o Sistema de Garantia de Direitos
+tendo como tema: “Fortalecendo o Sistema de Garantia de Direitos
 da Criança e do Adolescente (SGDCA) e a Democracia
-Participativa‖.
+Participativa”.
 Art. 2º As despesas decorrentes da aplicação deste Decreto, correrão
 por conta de dotação própria do orçamento do órgão gestor municipal
 de Assistência Social.

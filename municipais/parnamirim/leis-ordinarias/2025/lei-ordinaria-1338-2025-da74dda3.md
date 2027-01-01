@@ -48,7 +48,7 @@ quatrocentos e sete reais e noventa centavos), correspondente às
 despesas com previdência social.
 Parágrafo único: R$ 12.885.275,56(doze milhões oitocentos e oitenta
 e cinco mil duzentos e setenta e cinco reais e cinquenta e seis
-centavos) das despesas fixadas nas alíneas ―a‖, ―b‖ e ―c‖, do inciso II
+centavos) das despesas fixadas nas alíneas “a”, “b” e “c”, do inciso II
 deste artigo, serão custeadas com recursos do orçamento fiscal.
 Da Distribuição das Despesas por Órgãos
 Art. 6º. A despesa total, fixada por funções, sub-funções, projetos,

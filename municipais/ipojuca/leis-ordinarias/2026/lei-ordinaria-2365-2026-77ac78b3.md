@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI Nº. 2.365, DE 30 DE JULHO DE 2026.
 
 LEI Nº. 2.365, DE 30 DE JULHO DE 2026.
-Disp e sobre o programa ―SIMBORA CRESCER
-IPOJUCA‖, institui o Fundo Municipal de Fomento
+Disp e sobre o programa “SIMBORA CRESCER
+IPOJUCA”, institui o Fundo Municipal de Fomento
 ao Empreendedorismo de Ipojuca e dá outras
 providências.
 O PREFEITO DO MUNICÍPIO DO IPOJUCA, Estado de

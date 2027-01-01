@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI Nº 2.803/2026
 
 LEI Nº 2.803/2026
-Denomina de ―Campo de Futebol José Francisco
-Fernandes – Seu Cambinda‖ o campo localizado no
+Denomina de “Campo de Futebol José Francisco
+Fernandes – Seu Cambinda” o campo localizado no
 bairro de Flexeiras, neste Município de Goiana, e dá
 outras providências.
 
@@ -35,8 +35,8 @@ Vereadores aprovou e sanciono a seguinte lei:
 V – atividades voltadas para crianças, jovens, adultos e idosos;
 VI – competições esportivas, exposições e cinema ao ar livre;
 
-Art.1º Fica denominado de ―Campo de Futebol José Francisco
-Fernandes – Seu Cambinda‖ o campo de futebol localizado no
+Art.1º Fica denominado de “Campo de Futebol José Francisco
+Fernandes – Seu Cambinda” o campo de futebol localizado no
 bairro de Flexeiras, nesta cidade de Goiana-PE.
 Art.2º O referido campo também abriga o Instituto do Flexeiras
 Futebol Clube, fundado em 18 de março de 1988, sociedade civil de

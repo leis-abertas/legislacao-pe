@@ -18,17 +18,17 @@ baixado_em: 2026-10-15
 
 LEI COMPLEMENTAR Nº 035/2026
 Altera o § 5º, do art. 49, da Lei Complementar n.
-027/2023, que ―Dispõe sobre a Institucionalização,
+027/2023, que “Dispõe sobre a Institucionalização,
 Organização e Funcionamento da Procuradoria-Geral
 do Município de Goiana, bem como a carreira dos
-Procuradores, e dá outras providências‖.
+Procuradores, e dá outras providências”.
 No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
 Art. 1º. O § 5º, do art. 49, da Lei Complementar nº 027/2023, que
-―Dispõe sobre a Institucionalização, Organização e Funcionamento da
+“Dispõe sobre a Institucionalização, Organização e Funcionamento da
 Procuradoria-Geral do Município de Goiana, bem como a carreira dos
-Procuradores, e dá outras providências‖, passa a vigorar com a
+Procuradores, e dá outras providências”, passa a vigorar com a
 seguinte redação:
 
 a) 2 (dois) representantes da Secretaria Municipal de Educação e

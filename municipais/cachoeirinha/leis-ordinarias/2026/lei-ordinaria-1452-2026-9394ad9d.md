@@ -21,8 +21,8 @@ EVENTOS DO MUNICÍPIO O EVENTO "CORRIDA DE
 ARGOLINHAS"
 LEI Nº 1.452/2026
 Incluir no Calendário Oficial de Eventos do
-Município de Cachoeirinha/PE o evento ―Corrida
-de Argolinhas‖, a ser realizado anualmente no Dia
+Município de Cachoeirinha/PE o evento “Corrida
+de Argolinhas”, a ser realizado anualmente no Dia
 do Artesão, 20 de setembro, e dá outras
 providências.
 O PREFEITO DO MUNICÍPIO DE CACHOEIRINHA, Estado de

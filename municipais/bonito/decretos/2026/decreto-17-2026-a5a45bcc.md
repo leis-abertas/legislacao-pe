@@ -98,7 +98,7 @@ Art. 8º. As empresas contratadas ou o órgão responsável pela
 execução direta do serviço terão o prazo de 30 (trinta) dias para
 adequação às disposições deste Decreto, caso necessário.
 Art. 9º. Este Decreto entra em vigor na data de sua publicação.
-Palácio ―José Abelardo Câncio de Godoy‖, em 26 de fevereiro de
+Palácio “José Abelardo Câncio de Godoy”, em 26 de fevereiro de
 2026.
 RUY BARBOSA
 Prefeito

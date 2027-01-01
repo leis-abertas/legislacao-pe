@@ -134,16 +134,16 @@ pela presente lei.
 §2º Sempre que possível, o atendimento inicial deverá ser realizado
 por profissional capacitado ou funcionária do estabelecimento.
 Art. 10. A Prefeitura Municipal fica autorizada a conceder o selo
-―Rede Mulher Segura‖, àqueles estabelecimentos que cumpram ao
+“Rede Mulher Segura”, àqueles estabelecimentos que cumpram ao
 menos, metade dos requisitos descritos no art. 9º desta Lei, devendo
 necessariamente, cumprir a diretriz de passar por treinamento e
 formação em prevenção e combate à violência contra as mulheres.
 Parágrafo único. Ao aderir à Rede de que trata esta Lei, os
-estabelecimentos poderão afixar cartazes com o selo ―Rede Mulher
-Segura‖, de forma a indicar lugares seguros para mulheres, podendo
+estabelecimentos poderão afixar cartazes com o selo “Rede Mulher
+Segura”, de forma a indicar lugares seguros para mulheres, podendo
 inclusive, utilizá-lo em suas peças publicitárias.
 Art. 11. A Prefeitura fica autorizada a criar e manter um cadastro a ser
-denominado ―Rede Mulher Segura‖, que reunirá a listagem de
+denominado “Rede Mulher Segura”, que reunirá a listagem de
 estabelecimentos que aderiram à referida Rede, podendo estes serem
 divulgados anualmente para conhecimento da população e ciência
 daqueles que assumirem o presente compromisso.
@@ -153,7 +153,7 @@ descritos no art. 9º, devendo necessariamente, cumprir a diretriz de
 passar por treinamento e formação em prevenção e combate à
 violência contra as mulheres.
 Art. 12. A Prefeitura fica autorizada a promover campanhas de
-informação e promoção acerca da ―Rede Mulher Segura‖, visando a
+informação e promoção acerca da “Rede Mulher Segura”, visando a
 adesão desta por parte dos estabelecimentos comerciais situados neste
 Município de São Bento do Una, promovendo atividades para a
 conscientização da população acerca das medidas a serem tomadas em

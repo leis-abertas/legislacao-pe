@@ -49,7 +49,7 @@ LOCACOES DE MATERIAL MEDICO HOSPITALAR LTDA,
 inscrito no CNPJ/MF sob o nº 02.961.503/0001-59.
 
 Artigo 1°- Passa o equipamento esportivo popularmente denominado
-de ―areninha‖, localizado na comunidade rural da Santa Luzia, ater a
+de “areninha”, localizado na comunidade rural da Santa Luzia, ater a
 denominação de ARENINHA JOSÉ HIGINO DE QUEIROZ (ZÉ DE
 HIGINO).
 Artigo 2°- Esta Lei entrará em vigor na data de sua publicação.

@@ -100,7 +100,7 @@ www.diariomunicipal.com.br/amupe
 Art. 6º - Esta Lei entra em vigor em até 90 dias da data de sua
 publicação.
 Bonito, 11 de março de 2026.
-Palácio ―José Abelardo Câncio de Godoy‖, em 01 de julho de 2026.
+Palácio “José Abelardo Câncio de Godoy”, em 01 de julho de 2026.
 RUY BARBOSA
 Prefeito
 ANEXO I – FORMULÁRIO DO CADASTRO MUNICIPAL DE

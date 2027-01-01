@@ -42,7 +42,7 @@ www.diariomunicipal.com.br/amupe
 
 ANO XVII | Nº 4168
 
-―Artigo 44º. - Os desempenhos de que fala o artigo anterior dar-se-ão
+“Artigo 44º. - Os desempenhos de que fala o artigo anterior dar-se-ão
 conforme a estrutura de cada Unidade Escolar (U.E)classificadas na
 forma abaixo:
 
@@ -66,7 +66,7 @@ DiretorEscolar, Diretor adjunto, Coordenador Escolar, Supervisor
 Escolar,Agente de Disciplina e Secretário Escolar;
 c) Unidade Escolar – A – acima de 500 alunos – Diretor
 Escolar,Diretor Adjunto, Coordenador Escolar, Supervisor Escolar,
-Agentede Disciplina e Secretário Escolar;‖
+Agentede Disciplina e Secretário Escolar;”
 Art. 2º. Ficam criadas as funções gratificadas de Diretor das Escolas
 da Zona Rural daRede Municipal de Ensino (Diretor C), o qual terá
 gestão sobre todas as unidadesunificadas que somem até 250 alunos,

@@ -66,7 +66,7 @@ Executivo, observadas as normas do CONTRAN e do DETRAN/PE,
 devendo conter, no mínimo:
 I – a logomarca e o brasão oficial do Município;
 II – o número de identificação do veículo;
-III – o termo ―TÁXI‖ ou ―TRANSPORTE ALTERNATIVO‖,
+III – o termo “TÁXI” ou “TRANSPORTE ALTERNATIVO”,
 conforme o caso.
 § 1º Todos os veículos deverão apresentar boas condições gerais de
 uso, higiene e manutenção.

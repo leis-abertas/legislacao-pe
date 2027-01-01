@@ -21,13 +21,13 @@ LEI Nº 4.199, DE 23 DE MARÇO DE 2026
 O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:
-Art. 1º Denomina de ―Praça das Artes Djalma Belo‖, a nova praça
+Art. 1º Denomina de “Praça das Artes Djalma Belo”, a nova praça
 localizada na avenida Laura Cavalcanti, Gaibu, no município do Cabo
 de Santo Agostinho.
 Art. 2º Esta Lei entra em vigor a partir da data de sua publicação.
 
-INSTITUI O ―SELO EMPRESA AMIGA DA
-DIVERSIDADE SEXUAL E DE GÊNERO‖,
+INSTITUI O “SELO EMPRESA AMIGA DA
+DIVERSIDADE SEXUAL E DE GÊNERO”,
 COMO INSTRUMENTO DE RECONHECIMENTO
 E INCENTIVO ÀS EMPRESAS QUE ADOTEM
 POLÍTICAS DE PROMOÇÃO DE IGUALDADE E
@@ -38,8 +38,8 @@ O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:
 Art. 1º Fica instituído, no âmbito do Município do Cabo de Santo
-Agostinho, o ―Selo Empresa Amiga da Diversidade Sexual e de
-Gênero‖, a ser concedido a empresas que comprovadamente adotem
+Agostinho, o “Selo Empresa Amiga da Diversidade Sexual e de
+Gênero”, a ser concedido a empresas que comprovadamente adotem
 ações afirmativas voltadas à promoção dos direitos da população
 LGBTQIA+, com especial ênfase na contratação de pessoas
 LGBTQIA+ e na implementação de programas de conscientização,
@@ -51,8 +51,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 239/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 239/2025, de autoria do vereador
 José Feliciano de Barros Júnior (Cianinho), do Município Cabo de
-Santo Agostinho‖.
+Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

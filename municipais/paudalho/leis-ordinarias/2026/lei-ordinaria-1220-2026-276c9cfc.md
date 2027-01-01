@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI N° 1.220 DE 8 DE ABRIL DE 2026
 Ementa: Denomina-se no âmbito deste município o
-nome de ―Rua Jos Francisco dos Santos‖ locali ada
+nome de “Rua Jos Francisco dos Santos” locali ada
 no bairro da Santa Mônica e dá outras providências.
 
 Art. 5º – Esta Portaria entra em vigor na data de sua publicação,

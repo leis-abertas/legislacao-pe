@@ -29,10 +29,10 @@ Câmara Municipal do Bonito, aprovou e eu sanciono a seguinte Lei:
 Art. 1º. Fica denominada de José Joel dos Santos a Ponte localizada
 no Sítio Estreito do Sul, neste município.
 Art. 2º. A identificação oficial da Ponte de que trata o artigo anterior
-poderá ser acompanhada da denominação popular ―Ponte do Joel‖,
+poderá ser acompanhada da denominação popular “Ponte do Joel”,
 para fins de referência local.
 Art. 3°. Esta Lei entrará em vigor na data de sua publicação.
-Palácio ―José Abelardo Câncio de Godoy‖, em 23 de Março de 2026.
+Palácio “José Abelardo Câncio de Godoy”, em 23 de Março de 2026.
 DR. RUY BARBOSA
 Prefeito Municipal
 Publicado por:

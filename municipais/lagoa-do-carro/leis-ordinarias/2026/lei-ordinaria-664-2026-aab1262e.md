@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 # LEI Nº 664/2026
 
 LEI Nº 664/2026
-Ementa: ―denomina de Creche Maria Hemitéria
+Ementa: “denomina de Creche Maria Hemitéria
 Travassos de Lima, a nova Creche que está sendo
 construída às margens da PE-90, ao lado da sede da
 Associação das Tapaceiras de Lagoa do Carro e dá
-outras providências‖.
+outras providências”.
 O PREFEITO CONSTITUCIONAL DO MUNICÍPIO DE
 LAGOA DO CARRO NO ESTADO DE PERNAMBUCO, no uso
 de suas atribuições que lhes são conferidas pela Constituição Federal e

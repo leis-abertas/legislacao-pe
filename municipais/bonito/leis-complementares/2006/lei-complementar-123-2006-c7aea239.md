@@ -58,7 +58,7 @@ NO TERMO DE REFERÊNCIA.
 Em favor de Sr. ALESSANDRO GUILHERME BARBOSA,
 inscrita no CPF/MF nº ***.282.***-00 e portador da cédula de
 identidade - RG sob o nº *.633.*** SSP/PE, residente e domiciliado
-no Fazenda Olho d‘Água, n. 25, Zona Rural - Brejão/PE, CEP: 55325000.
+no Fazenda Olho d’Água, n. 25, Zona Rural - Brejão/PE, CEP: 55325000.
 O valor apresentado na proposta de preços da licitante o valor global é
 de R$ 9.600,00 (nove mil e seiscentos reais).
 Período: 12 (doze) meses.

@@ -26,11 +26,11 @@ Municipal, faço saber que a Câmara Municipal de Vereadores
 aprovou e eu SANCIONO a seguinte Lei:
 Art. 1º Fica alterado o art. 2º da Lei Municipal nº 867/2024, passando
 a vigorar com a seguinte redação:
-―Art. 2º Fica assegurado o pagamento do 13º (décimo terceiro)
+“Art. 2º Fica assegurado o pagamento do 13º (décimo terceiro)
 salário ao Prefeito e ao Vice-Prefeito, sempre no mês de dezembro de
 cada ano, assim como o direito às férias remuneradas por um período
 de 30 (trinta) dias, acrescidas de um terço do subsídio mensal, após
-cada período de 12 (doze) meses.‖
+cada período de 12 (doze) meses.”
 Art. 2º As despesas decorrentes da execução desta Lei correrão por
 conta das dotações orçamentárias próprias consignadas na Lei
 Orçamentária vigente, em cada exercício financeiro.

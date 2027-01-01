@@ -67,8 +67,8 @@ monetárias, determinadas nos termos da legislação vigente à época da
 ocorrência dos respectivos fatos geradores de acordo, ressalvados as
 disposições do §2º do artigo 2º desta Lei.
 § 3º. Seja qual for a opção do parcelamento, o valor de cada parcela
-não poderá ser inferior a 35 UFM‘s (trinta e cinco unidades fiscais do
-Município) para pessoa física e de 70 UFM‘s (setenta unidades fiscais
+não poderá ser inferior a 35 UFM’s (trinta e cinco unidades fiscais do
+Município) para pessoa física e de 70 UFM’s (setenta unidades fiscais
 
 www.diariomunicipal.com.br/amupe
 
@@ -77,7 +77,7 @@ www.diariomunicipal.com.br/amupe
 Pernambuco , 20 de Abril de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4077
 do Município) para pessoa jurídica, exceto para optantes pelo Simples
 Nacional e MEI (Microempreendedor Individual) que será de 50
-UFM‘s (cinquenta unidades fiscais do Município).
+UFM’s (cinquenta unidades fiscais do Município).
 § 4º. As parcelas do REFIS deverão ser pagas até o dia previamente
 escolhido pelo optante, vencendo-se a primeira no dia seguinte ao do
 requerimento da opção, e as demais no mesmo dia dos meses

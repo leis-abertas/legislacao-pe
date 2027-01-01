@@ -120,7 +120,7 @@ II - Orçamento da Seguridade Social R$ 39.119.400,00 (trinta e nove milhões ce
 a) R$ 18.802.400,00 (dezoito milhões oitocentos e dois mil e quatrocentos) compreende despesas com saúde;
 b) R$ 5.817.000,00 (cinco milhões oitocentos e dezessete mil) são despesas com assistência social;
 c) R$ 14.500.000,00 (quatorze milhões e quinhentos mil) corresponde às despesas do Regime Próprio de Previdência Social.
-§ 1º Do montante das despesas fixadas nas alíneas ―a‖, ―b‖ e ―c‖ do inciso II do caput deste artigo R$ 39.119.400,00 (trinta e nove milhões cento e
+§ 1º Do montante das despesas fixadas nas alíneas “a”, “b” e “c” do inciso II do caput deste artigo R$ 39.119.400,00 (trinta e nove milhões cento e
 dezenove mil e quatrocentos) serão custeadas com recursos do Orçamento Fiscal, consoante art. 195, § 2º da Constituição Federal.
 § 2º Nas despesas da seguridade social que serão custeadas com recursos do orçamento fiscal incluem-se aportes adicionais ao Regime Próprio de
 Previdência Social.

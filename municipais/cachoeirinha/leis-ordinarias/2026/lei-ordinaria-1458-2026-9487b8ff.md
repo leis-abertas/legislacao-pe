@@ -115,8 +115,8 @@ setoriais não se eximem do dever de prever, em seus respectivos
 orçamentos, os recursos necessários à execução de ações voltadas à
 pessoa idosa, em conformidade com a legislação vigente.
 § 2º Os recursos do Fundo serão depositados em instituições
-financeiras oficiais, em conta específica sob a denominação ―Fundo
-Municipal dos Direitos da Pessoa Idosa‖ (FMDPI), sendo sua
+financeiras oficiais, em conta específica sob a denominação “Fundo
+Municipal dos Direitos da Pessoa Idosa” (FMDPI), sendo sua
 destinação deliberada em Plenária, condicionada à apresentação e
 aprovação de projetos, programas e atividades pelo Conselho
 Municipal dos Direitos da Pessoa Idosa (CMDPI).
@@ -285,7 +285,7 @@ indicados.
 representante, que poderá ser substituído, a qualquer tempo, mediante
 nova indicação do representado.
 § 5º. Em caso de indisponibilidade de alguma das representações no
-inciso ―II‖, a vaga será preenchida por representantes de outra
+inciso “II”, a vaga será preenchida por representantes de outra
 categoria, desde que da sociedade civil.
 § 6º. Caberá às entidades eleitas a indicação de seus representantes ao
 Prefeito Municipal, diretamente, no caso da primeira composição do

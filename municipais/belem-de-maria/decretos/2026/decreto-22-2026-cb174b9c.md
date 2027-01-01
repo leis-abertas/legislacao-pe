@@ -40,7 +40,7 @@ resultaram danos humanos e prejuízos econômicos e sociais
 constantes no Relatório do Formulário de Informação de DesastresFIDE;
 DECRETA:
 Art. 1º. Fica decretada situação anormal provocada por estiagem,
-ara teri a a omo ―Situação de Emergência”, pelo prazo de 180
+ara teri a a omo “Situação de Emergência”, pelo prazo de 180
 (cento e oitenta) dias.
 Parágrafo Único. Esta situação de anormalidade é válida apenas para
 a Zona Rural de Belém do São Francisco/PE, comprovadamente

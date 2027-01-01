@@ -36,9 +36,9 @@ Art. 3º. Acresce os incisos V e VI ao artigo 4º da Lei nº 1.868, de 2011, os 
 “Art. 4º. ...................
 (...)
 V – Quadro de cargos de professores, quantitativos e jornadas de trabalho; (AC)
-VI – Quadro de requisitos de investidura e atribuições dos cargos efetivos de professores‖ (AC)
+VI – Quadro de requisitos de investidura e atribuições dos cargos efetivos de professores” (AC)
 Art. 4º. Altera a redação do art. 5º da Lei nº 1.868, de 2011, introduzindo nova redação aos incisos IV e V, e renumera os demais incisos:
-―Art. 5º. .......................................
+“Art. 5º. .......................................
 (...)
 IV – Professor I: Profissionais com atuação na educação infantil, nos anos iniciais do ensino fundamental e na modalidade Educação de Jovens e
 Adultos – EJA, correspondente aos anos iniciais do ensino fundamental; (NR)
@@ -78,12 +78,12 @@ www.diariomunicipal.com.br/amupe
 133
 
 Pernambuco , 25 de Junho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4125
-XVII - Regime Estatutário: o regime em que o vínculo de labor do servidor se opera através de lei própria do ente federado.‖
+XVII - Regime Estatutário: o regime em que o vínculo de labor do servidor se opera através de lei própria do ente federado.”
 Art. 5º. O artigo 9º da Lei Municipal nº 1.868, de 2011 passa a vigorar com a seguinte redação:
-―Art. 9º. O servidor investido em cargo efetivo de professor, durante o período de estágio probatório, não fará jus ao enquadramento de nível
+“Art. 9º. O servidor investido em cargo efetivo de professor, durante o período de estágio probatório, não fará jus ao enquadramento de nível
 profissional, decorrente de titulação acadêmica superveniente ou já apresentada no ato da posse.
 Parágrafo único. O enquadramento funcional e financeiro em razão de titulação somente ocorrerá após a aprovação no estágio probatório,
-observados os requisitos previstos em regulamento.‖ (NR)
+observados os requisitos previstos em regulamento.” (NR)
 Art. 6º. O professor que no ato da entrada em vigor desta Lei tiver carga horária mensal superior à prevista no Anexo I desta Lei por tempo superior
 a 5 (cinco) anos ser-lhe-á assegurada a manutenção de sua jornada.
 Art. 7º. Esta Lei entra em vigor na data de sua publicação.

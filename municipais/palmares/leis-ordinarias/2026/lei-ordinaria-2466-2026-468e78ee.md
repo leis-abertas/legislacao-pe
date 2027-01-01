@@ -36,7 +36,7 @@ alteração legislativa, desde que comprovem a geração mínima de 15
 (quinze) empregos diretos, observados os critérios estabelecidos em
 decreto regulamentador.
 II – Desde já fica autorizada a inclusão destes incentivos no Plano
-Plurianual e na Lei de Diretrizes Orçamentárias.‖
+Plurianual e na Lei de Diretrizes Orçamentárias.”
 
 www.diariomunicipal.com.br/amupe
 

@@ -39,7 +39,7 @@ DECRETA:
 Art. 1º Fica declarado de interesse social, para fins de desapropriação,
 o imóvel necessário para a construção e implantação de unidades
 habitacionais, constante na Serventia Notarial e Registral da Comarca
-de Angelim/PE, matrícula nº 1484, com base no art. 5.º, alínea ―m‖,
+de Angelim/PE, matrícula nº 1484, com base no art. 5.º, alínea “m”,
 do Decreto-Lei n.º 3.365/41, adiante descrito:
 Proprietário: consta pertencer a JOSEMIR FIGUEIREDO DE
 MIRANDA.
@@ -55,7 +55,7 @@ Cadastrada no INCRA sob o nº 229.032.007.099-1, CCIR n.º
 Art. 2. Descrição da área de desapropriação: trata-se de um terreno
 rural com área de 10.320,17m.², equivalente a aproximadamente
 1,03ha (um hectare e três ares), cuja localização geográfica tem as
-coordenadas 8º52’53.2‖S 36º 16’30.8W, encravado no lugar
+coordenadas 8º52’53.2”S 36º 16’30.8W, encravado no lugar
 denominado Fazenda Aliança, localizado às margens da PE-177, nesta
 Cidade de Angelim/PE, matriculado na Serventia Notarial e Registral
 desta Comarca sob o n.º 1484, cadastrado no INCRA sob o n.º

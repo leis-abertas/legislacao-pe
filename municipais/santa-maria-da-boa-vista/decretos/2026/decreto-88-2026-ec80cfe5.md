@@ -41,8 +41,8 @@ Ficha: 480 - 10.302.0017.2093.0000 Mais Saúde......... -150.000,00
 
 O Município de Santa Maria da Boa Vista/PE, através do pregoeiro,
 informa que se encontra aberto o Pregão Eletrônico nº 023/2026,
-Processo Administrativo nº 040/2026, tipo: ―MENOR PREÇO‖ por
-item, modo de disputa ―ABERTO‖. Objeto: Constitui objeto da
+Processo Administrativo nº 040/2026, tipo: “MENOR PREÇO” por
+item, modo de disputa “ABERTO”. Objeto: Constitui objeto da
 presente licitação a contratação de empresa (s) para à aquisição de
 sistemas e equipamentos de climatização dos tipos multi split e split,
 destinados ao aparelhamento da nova sede da Prefeitura Municipal de

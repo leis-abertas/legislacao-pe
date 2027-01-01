@@ -33,7 +33,7 @@ Pernambuco, e dá outras providências; considerando que o
 decreto é instrumento jurídico apropriado à regulamentação de
 leis,
 DECRETA:
-Art.1° Fica alterada a alínea ―a‖do Decreto nº12-A/2025, que que
+Art.1° Fica alterada a alínea “a”do Decreto nº12-A/2025, que que
 regulamenta o Ar.4º, da Lei Municipal nºl.857/2020, que dispõe
 sobre a estrutura administrativa e organizacional do Conselho
 Municipal de Educação de Itambé - CMEI, Estado de

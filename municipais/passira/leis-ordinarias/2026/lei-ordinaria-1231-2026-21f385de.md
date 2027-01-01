@@ -39,7 +39,7 @@ de titularidade do Município de Paudalho.
 tributários principais atualizados e referentes aos últimos 05 (cinco)
 anos e dirá respeito, exclusivamente, ao IPTU (Imposto Predial
 Territorial Urbano) e ao ITBI (Imposto sobre a Transmissão de
-Bens―intervivos‖).
+Bens“intervivos”).
 
 e)50% (cinquenta por cento), de 15 (quinze) a 17 (dezessete) parcelas;
 §1°.Em qualquer das hipóteses do parcelamento e a partir da 03ª
@@ -85,8 +85,8 @@ Município do Paudalho, poderá aderir ao REFIS 2026, até 45
 Executivo, por igual ou menor período.
 §2°.Para fazer jus ao programa o contribuinte poderá optar pelo
 pagamento do débito à vista ou parceladamente.
-§3°.Os contribuintes que possuírem débitos tributários―sub
-judice‖poderão inseri-los no presente REFIS, contudo, terão que
+§3°.Os contribuintes que possuírem débitos tributários“sub
+judice”poderão inseri-los no presente REFIS, contudo, terão que
 informar sua situação, bem como comunicar nos autos do processo a
 adesão a este programa.
 

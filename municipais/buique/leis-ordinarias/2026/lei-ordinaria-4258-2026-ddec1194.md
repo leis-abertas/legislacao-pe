@@ -36,9 +36,9 @@ O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:
 
-―Lei decorrente do Projeto de Lei - PLS nº 71/2026 de autoria do
+“Lei decorrente do Projeto de Lei - PLS nº 71/2026 de autoria do
 Vereador Mário Anderson da Silva Barreto (Anderson Bocão), do
-Município do Cabo de Santo Agostinho‖.
+Município do Cabo de Santo Agostinho”.
 
 Art. 1º Fica criado, no âmbito do município do Cabo de Santo
 Agostinho, o Programa Municipal de Atenção Integral à Saúde do

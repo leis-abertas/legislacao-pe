@@ -28,10 +28,10 @@ d) Cópia do documento de identificação, do CPF e do comprovante de
 residência da pessoa candidata, de representante do grupo/coletivo
 cultural ou responsável legal pela instituição privada sem fins
 lucrativos;
-e) Em caso de candidatura como ―grupo/coletivo cultural‖, enviar
+e) Em caso de candidatura como “grupo/coletivo cultural”, enviar
 cópia do RG e CPF dos membros do grupo/coletivo cultural que
 indicaram a pessoa física representante e assinaram a "Declaração de
-Representação do Grupo/Coletivo Cultural‖ (Anexo 4) na Fase de
+Representação do Grupo/Coletivo Cultural” (Anexo 4) na Fase de
 Seleção;
 f) Cartão CNPJ e certidões de regularidade jurídica, fiscal e tributária.
 

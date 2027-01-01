@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI N° 1.012/2026
 Dispõe sobre a fixação de quadro em homenagem a
-Cerylla dos Santos Gonzaga Bezerra, ―Dona Cilô‖ (in
+Cerylla dos Santos Gonzaga Bezerra, “Dona Cilô” (in
 memoriam), em todas as unidades da rede pública
 municipal de ensino, e dá outras providências.
 O PREFEITO DO MUNICÍPIO DE OROCÓ, no uso de suas
@@ -28,7 +28,7 @@ seguinte Lei:
 Art. 1º - Fica instituída, em todas as escolas da rede pública
 municipal, a afixação de um quadro comemorativo em homenagem
 póstuma à senhora CERYLLA DOS SANTOS GONZAGA
-BEZERRA, conhecida como ―Dona Cilô‖.
+BEZERRA, conhecida como “Dona Cilô”.
 § 1º - O quadro de que trata o caput deste artigo deverá conter a
 fotografia da homenageada e a seguinte frase: “CONSTRUA COM
 AMOR E SUA OBRA SERÁ ETERNA”.

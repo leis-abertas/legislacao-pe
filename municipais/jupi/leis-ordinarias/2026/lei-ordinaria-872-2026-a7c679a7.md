@@ -34,10 +34,10 @@ www.diariomunicipal.com.br/amupe
 149
 
 Pernambuco , 03 de Junho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4109
-―Art. 20. O servidor concorrer
+“Art. 20. O servidor concorrer
 progressão quando se encontrar na
 faixa inicial ou em faixa intermediária de uma série de classes,
-observado o cumprimento do est gio probatório.‖
+observado o cumprimento do est gio probatório.”
 Art. 2o. Esta Lei entra em vigor na data de sua publicação.
 Art. 3o. Ficam revogadas as disposições em contrário.
 GABINETE DA PREFEITA, em 21 de maio de 2026.

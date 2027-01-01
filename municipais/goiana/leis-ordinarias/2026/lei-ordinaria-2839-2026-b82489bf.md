@@ -17,16 +17,16 @@ baixado_em: 2026-10-15
 # LEI Nº 2.839/2026
 
 LEI Nº 2.839/2026
-Dispõe sobre a inclusão da festividade ―São João da
-Boa Vista – Forró do Dinda‖, no Calendário Oficial
+Dispõe sobre a inclusão da festividade “São João da
+Boa Vista – Forró do Dinda”, no Calendário Oficial
 de Eventos do Município de Goiana, e dá outras
 providências.
 No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
 Art. 1º - Fica incluída, no Calendário Oficial de Eventos do
-Município de Goiana, a festividade denominada ―São João da Boa
-Vista – Forró do Dinda‖, realizada, anualmente, no mês de junho, no
+Município de Goiana, a festividade denominada “São João da Boa
+Vista – Forró do Dinda”, realizada, anualmente, no mês de junho, no
 loteamento Boa Vista.
 
 www.diariomunicipal.com.br/amupe

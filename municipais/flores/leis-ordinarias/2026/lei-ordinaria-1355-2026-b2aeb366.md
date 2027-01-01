@@ -21,7 +21,7 @@ LEI Nº 1.355, DE 27 DE AGOSTO DE 2026.
 ANO XVII | Nº 4171
 
 LEI Nº 1.355, DE 27 DE AGOSTO DE 2026.
-―DISPÕE SOBRE AS DIRETRIZES PARA A
+“DISPÕE SOBRE AS DIRETRIZES PARA A
 ELABORAÇÃO DA LEI ORÇAMENTÁRIA PARA
 2027
 LDO
@@ -29,7 +29,7 @@ LDO
 E
 DÁ
 OUTRAS
-PROVIDÊNCIAS‖.
+PROVIDÊNCIAS”.
 O Prefeito Constitucional do Município de Flores-PE, no uso de suas
 atribuições legais, com supedâneo na Lei Orgânica Municipal, faz
 saber que a Câmara de Vereadores decretou e ele sanciona a seguinte
@@ -235,7 +235,7 @@ Entidades Integrantes dos Orçamentos Fiscal e da Seguridade Social
 com Consórcio Público do qual o Ente Participe (93); e
 IX - A definir (MA 99);
 § 5° O empenho da despesa não poderá ser realizado com modalidade
-de aplicação ―a definir‖ (MA 99).
+de aplicação “a definir” (MA 99).
 § 6° As demais MA seguirão o disposto no Manual de Contabilidade
 Aplicado ao Setor Público.
 Art. 11. Os Orçamentos dos Fundos Municipais integrarão o
@@ -422,11 +422,11 @@ observadas as demais condições de que trata este artigo.
 justificadamente sem a existência de lei específica, por meio de ato
 próprio dos Poderes Executivo e Legislativo, no que se refere à
 alteração entre os:
-I - GND ―4 - Investimentos‖ e ―5 - Inversões Financeiras‖ na mesma
+I - GND “4 - Investimentos” e “5 - Inversões Financeiras” na mesma
 ação;
-II - GND ―2 - Juros e Encargos da Dívida‖ e ―6 - Amortização da
-Dívida‖, no âmbito da mesma ação;
-III - Grupo de Destinação de Recursos ―1 - Exercício Corrente‖ e ―2 Exercício anterior‖.
+II - GND “2 - Juros e Encargos da Dívida” e “6 - Amortização da
+Dívida”, no âmbito da mesma ação;
+III - Grupo de Destinação de Recursos “1 - Exercício Corrente” e “2 Exercício anterior”.
 § 2º As denominações ou codificações das classificações
 orçamentárias, desde que constatado erro de ordem técnica ou legal.
 § 3º Ajustes na codificação orçamentária, decorrentes da necessidade

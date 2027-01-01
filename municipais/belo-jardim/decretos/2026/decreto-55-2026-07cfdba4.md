@@ -52,7 +52,7 @@ Municipal de Educação, o que torna dispensável a abertura de crédito
 adicional especial e, por conseguinte, a tramitação de projeto de lei
 para esse fim específico, nos termos do art. 120, VI, da Lei Orgânica
 do Município; DECRETA: Art. 1º Fica declarado de utilidade pública,
-para fins de desapropriação, nos termos do art. 5º, alínea "m‖,
+para fins de desapropriação, nos termos do art. 5º, alínea "m”,
 combinado com o art. 6º do Decreto-Lei nº 3.365, de 21 de junho de
 1941, o imóvel rural registrado sob a Matrícula nº 10.590 (CNM
 077057.2.0010590-08) do Registro de Imóveis de Belo Jardim/PE,

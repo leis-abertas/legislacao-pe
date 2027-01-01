@@ -24,7 +24,7 @@ Escola
 Municipal
 Professora Luiza Maria de Carvalho Rodrigues, à
 Escola que será construída ao Lado da Empresa
-―Casa das Balas‖, próxima a COHAB I, no Bairro
+“Casa das Balas”, próxima a COHAB I, no Bairro
 Severiano de Moraes Filho, na sede deste Município,
 e dá outras providências.
 

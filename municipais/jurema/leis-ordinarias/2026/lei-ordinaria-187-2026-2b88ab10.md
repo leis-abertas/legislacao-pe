@@ -32,8 +32,8 @@ Lei, serão utilizadas as dotações orçamentárias específicas na Lei
 Orçamentária Anual 2026, e nas leis orçamentárias dos exercícios
 subsequentes, constante no orçamento programando do município.
 Art. 6º. Revogam-se as disposições normativas em contrário e em
-especial o ANEXO I (matriz de vencimentos do professor nível ―A‖da educação infantil e do ensino fundamental de com 150 horas/aulas
-mensais e ANEXO II (matriz de vencimentos do professor nível ―B‖
+especial o ANEXO I (matriz de vencimentos do professor nível “A”da educação infantil e do ensino fundamental de com 150 horas/aulas
+mensais e ANEXO II (matriz de vencimentos do professor nível “B”
 - da educação do ensino fundamental de com 200 horas/aulas
 mensais) da Lei Municipal nº 173/2025 de 06 de fevereiro de 2025.
 Art. 7º. Esta Lei entra em vigor na data de sua publicação,

@@ -50,7 +50,7 @@ Art. 4º Esta Lei entra em vigor na data de sua publicação, com efeitos
 financeiros retroativos a 1º de janeiro de 2026.
 Exu - PE, 17 de abril de 2026.
 
-contrato; Fundamentação Legal: artigo 74, inciso III, alínea ―f‖, da
+contrato; Fundamentação Legal: artigo 74, inciso III, alínea “f”, da
 Lei Federal nº 14.133, de 1º de abril de 2021.
 Floresta/PE, 17 de abril de 2026.
 GILBERTO QUIRINO DE SÁ

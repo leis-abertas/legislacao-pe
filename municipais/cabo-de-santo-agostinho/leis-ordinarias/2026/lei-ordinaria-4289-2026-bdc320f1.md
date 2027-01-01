@@ -155,6 +155,6 @@ Palácio Conde da Boa Vista, 03 de setembro 2026
 
 Lei decorrente do Projeto de Lei – PLS nº 122/2026, de autoria do
 Vereador Mário Anderson da Silva Barreto (Anderson Bocão) do
-Município Cabo de Santo Agostinho‖.
+Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

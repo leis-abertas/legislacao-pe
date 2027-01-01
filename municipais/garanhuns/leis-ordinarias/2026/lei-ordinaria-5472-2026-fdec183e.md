@@ -18,14 +18,14 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.472/2026
 Autoria: Vereador Cláudio Umberto Bispo Triunfo
-EMENTA: Institui o ―Dia Municipal das Bandas e
-Fanfarras‖ no Município de Garanhuns e dá outras
+EMENTA: Institui o “Dia Municipal das Bandas e
+Fanfarras” no Município de Garanhuns e dá outras
 providências.
 O PREFEITO MUNICIPAL DE GARANHUNS, Estado de
 Pernambuco, no uso das atribuições legais, faço saber que a Câmara
 dos Vereadores aprovou e eu sanciono a seguinte Lei:
 Art. 1º Fica instituído no Calendário Oficial de Eventos do Município
-de Garanhuns o ―Dia Municipal das Bandas e Fanfarras‖, a ser
+de Garanhuns o “Dia Municipal das Bandas e Fanfarras”, a ser
 comemorado anualmente no dia 16 de outubro.
 Art. 2º A data tem como objetivo valorizar, incentivar e reconhecer a
 importância cultural, educacional, artística e social das bandas e

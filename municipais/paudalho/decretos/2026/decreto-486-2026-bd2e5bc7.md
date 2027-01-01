@@ -43,7 +43,7 @@ Tributos sob o endosso da CAIM, sob pena de nulidade do
 procedimento e falta funcional do responsável pelo procedimento que
 descumpra este decreto.
 Art. 3º - O Imposto Sobre a Transmissão de Bens Imóveis inter vivos
-poderá ser lançado mediante o levantamento ―in loco‖ do imóvel, ou
+poderá ser lançado mediante o levantamento “in loco” do imóvel, ou
 através da utilização de outros métodos de apuração do valor da base
 
 www.diariomunicipal.com.br/amupe

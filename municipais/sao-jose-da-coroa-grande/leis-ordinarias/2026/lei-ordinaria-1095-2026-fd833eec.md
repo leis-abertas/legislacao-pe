@@ -45,12 +45,12 @@ custo suplementar, conforme tabela abaixo discriminada, incidente
 sobre a totalidade da remuneração de contribuição dos servidores
 ativos efetivos, para o período de 2026 a 2055.
 
-―Art. 8º [...]
+“Art. 8º [...]
 I - Abrir créditos adicionais suplementares, mediante decreto, até o
 limite correspondente a 30% (trinta por cento) do total da despesa
 fixada na presente Lei, nos termos dos artigos 7º e 43 da Lei Federal
 nº 4.320, de 17 de março de 1964, para atender insuficiência de
-dotações estabelecidas nesta Lei e em créditos adicionais;‖
+dotações estabelecidas nesta Lei e em créditos adicionais;”
 
 PERÍODO
 De 07/2026 a 06/2027

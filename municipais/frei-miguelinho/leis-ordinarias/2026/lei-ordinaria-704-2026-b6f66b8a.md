@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 704, DE 11 DE MAIO DE 2026
 Institui o Programa Municipal de Arborização
-―Plantando o Futuro‖, no âmbito do Município de
+“Plantando o Futuro”, no âmbito do Município de
 Frei Miguelinho/PE, e dá outras providências.
 O Prefeito do Município de Frei Miguelinho, Estado de
 Pernambuco, no uso das atribuições que lhe são conferidas pela Lei
@@ -28,7 +28,7 @@ Art. 1º Fica instituído, no âmbito do Município de Frei
 Miguelinho/PE, o Programa Municipal de Arborização denominado
 “Plantando o Futuro”, com a finalidade de promover o plantio, a
 conservação e a expansão da cobertura vegetal no município.
-Art. 2º O Programa ―Plantando o Futuro‖ terá como objetivos:
+Art. 2º O Programa “Plantando o Futuro” terá como objetivos:
 – Melhorar a qualidade ambiental e a qualidade de vida da população;
 – Reduzir os efeitos das altas temperaturas no ambiente urbano;
 – Promover a recuperação de áreas degradadas;
@@ -78,8 +78,8 @@ Art. 3º Ficam proibidas, no perímetro de proteção do manancial:
 – Desmatamento ou retirada de vegetação sem autorização;
 – Queimadas;
 – Construções irregulares que comprometam a preservação da área.
-Art. 4º Fica instituído o Programa Municipal de Arborização ―Mais
-Verde Frei Miguelinho‖, com o objetivo de promover o plantio de
+Art. 4º Fica instituído o Programa Municipal de Arborização “Mais
+Verde Frei Miguelinho”, com o objetivo de promover o plantio de
 árvores em:
 – Ruas, praças e avenidas da cidade;
 – Escolas, unidades de saúde e prédios públicos;
@@ -92,7 +92,7 @@ Art. 5º Compete ao Poder Executivo Municipal:
 – Desenvolver campanhas de conscientização;
 – Realizar o plantio contínuo de mudas de árvores nativas;
 – Incentivar a participação da população.
-Art. 6º Fica autorizada a criação do Programa ―Amigos da Bica‖, com
+Art. 6º Fica autorizada a criação do Programa “Amigos da Bica”, com
 a participação da comunidade, escolas e entidades, visando à
 preservação do manancial e incentivo à arborização.
 Art. 7º O descumprimento desta Lei sujeitará o infrator às seguintes

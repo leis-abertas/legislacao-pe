@@ -21,14 +21,14 @@ LEI Nº 4.172, DE 04 DE MARÇO DE 2026
 GABINETE DO PREFEITO - GAPRE
 LEI Nº 4.174, DE 05 DE MARÇO DE 2026
 
-DÁ O NOME DE RUA PAU D‖ALHO, A RUA
+DÁ O NOME DE RUA PAU D”ALHO, A RUA
 CONHECIDA COMO RUA 04, LOCALIZADA NO
 BAIRRO DE ENSEADA DOS CORAIS, SETOR
 IV, NO MUNICÍPIO DO CABO DE SANTOS
 AGOSTINHO
 
 DISPÕE SOBRE A CRIAÇÃO DO EVENTO
-―BAZAR LILÁS‖, A SER REALIZADO
+“BAZAR LILÁS”, A SER REALIZADO
 ANUALMENTE NO MUNICÍPIO DO CABO DE
 SANTO AGOSTINHO, EM ALUSÃO AO
 AGOSTO LILÁS
@@ -41,16 +41,16 @@ O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:
 
-Art. 1º Dá o nome de rua Pau D‘Alho, a rua conhecida como rua 04,
+Art. 1º Dá o nome de rua Pau D’Alho, a rua conhecida como rua 04,
 localizada no bairro de Enseada dos Corais, Setor IV, no município do
 Cabo de Santos Agostinho.
 
 Art. 1º Fica instituído, no âmbito do município do Cabo de Santo
-Agostinho, o evento denominado ―Bazar Lilás‖, a ser realizado
+Agostinho, o evento denominado “Bazar Lilás”, a ser realizado
 anualmente no mês de agosto, como parte das ações alusivas ao
 Agosto Lilás, mês dedicado à conscientização, prevenção e combate à
 violência contra a mulher.
-Art. 2º O ―Bazar Lilás‖ tem por objetivos:
+Art. 2º O “Bazar Lilás” tem por objetivos:
 I – promover a geração de renda e a valorização de mulheres em
 situação de vulnerabilidade social ou vítimas de violência doméstica;
 II – incentivar o empreendedorismo feminino e a economia solidária;
@@ -85,8 +85,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 204/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 204/2025, de autoria do vereador
 Ricardo Carneiro da Silva (Ricardinho), do Município Cabo de Santo
-Agostinho‖.
+Agostinho”.
 Publicado por:
 Ester Martins da Silva

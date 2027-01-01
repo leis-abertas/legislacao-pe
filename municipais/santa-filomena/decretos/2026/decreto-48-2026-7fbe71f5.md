@@ -32,8 +32,8 @@ AVISO DE LICITAÇÃO PROCESSO ADMINISTRATIVO N°
 023/2026 PREGÃO ELETRÔNICO N° 014/2026
 O Município de Santa Maria da Boa Vista/PE, através do pregoeiro,
 informa que se encontra aberto o Pregão Eletrônico nº 014/2026,
-Processo Administrativo nº 023/2026, tipo: ―MENOR PREÇO‖ por
-item, modo de disputa ―ABERTO‖. Objeto: Constitui objeto da
+Processo Administrativo nº 023/2026, tipo: “MENOR PREÇO” por
+item, modo de disputa “ABERTO”. Objeto: Constitui objeto da
 presente licitação contratação de empresa especializada na prestação
 de serviços de tecnologia da informação e comunicação (tic), para
 atender as demandas da secretaria de administração do município de

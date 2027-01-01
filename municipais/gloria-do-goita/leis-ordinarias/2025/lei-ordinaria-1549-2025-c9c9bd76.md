@@ -17,10 +17,10 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.549, DE 30 DE DEZEMBRO DE 2025.
 
 LEI MUNICIPAL Nº 1.549, DE 30 DE DEZEMBRO DE 2025.
-EMENTA: ―Dispõe sobre a Criação de Cargos
+EMENTA: “Dispõe sobre a Criação de Cargos
 Comissionados, Altera Dispositivo da Lei Municipal
 n° 1.042/2011, reajusta remuneração e dá outras
-providências.‖
+providências.”
 O PREFEITO DO MUNICÍPIO DE GLÓRIA DO GOITÁ, no uso
 de suas atribuições legais, faço saber que a Câmara de Vereadores de
 Glória do Goitá/PE aprovou e eu sanciono a seguinte Lei:

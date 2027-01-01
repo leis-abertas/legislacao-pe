@@ -27,7 +27,7 @@ CUMPRA-SE.
 
 EMENTA: Denomina de Creche Municipal Nilton
 Ramos Bezerra, a Creche que será construída ao lado
-da Empresa ―Casa das Balas‖, pró ima a COHAB I,
+da Empresa “Casa das Balas”, pró ima a COHAB I,
 no Bairro Severiano de Moraes Filho, na sede deste
 Município, e dá outras providências.
 
@@ -42,8 +42,8 @@ O PREFEITO MUNICIPAL DE GARANHUNS, Estado de
 Pernambuco, no uso das atribuições legais, faço saber que a Câmara
 dos Vereadores aprovou e eu sanciono a seguinte Lei:
 Art. 1º Fica denominada de Creche Municipal Nilton Ramos
-Bezerra, a Creche que será construída ao lado da Empresa ―Casa das
-Balas‖, pró ima a COHAB I, no Bairro Severiano de Moraes Filho,
+Bezerra, a Creche que será construída ao lado da Empresa “Casa das
+Balas”, pró ima a COHAB I, no Bairro Severiano de Moraes Filho,
 na sede deste Município.
 Art. 2º A presente Lei entrará em vigor na data de sua publicação.
 Art. 3º Revogam-se as disposições em contrário.

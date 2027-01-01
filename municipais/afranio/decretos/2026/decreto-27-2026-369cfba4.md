@@ -52,7 +52,7 @@ Afrânio/PE, e dá outras providências.
 O PREFEITO DO MUNICÍPIO DE AFRÂNIO, Estado de
 Pernambuco, no uso de suas atribuições legais, especialmente com
 fundamento no art
-―‖
+“”
 -Lei Federal nº 3.365, de
 21 de junho de 1941;
 CONSIDERANDO que a Constituição Federal assegura ao Poder

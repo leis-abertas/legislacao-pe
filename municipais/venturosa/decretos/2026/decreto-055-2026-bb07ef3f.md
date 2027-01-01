@@ -38,7 +38,7 @@ cédula de identidade nº 9.***.*71 - SDS/PE, CPF nº ***.965.334-**,
 para a Função de Professor I - Contratado.
 
 O Prefeito do Município de Venturosa, Estado de Pernambuco, no uso
-das suas atribuições que lhe confere o art. 105, inciso III, alínea ―a‖ da
+das suas atribuições que lhe confere o art. 105, inciso III, alínea “a” da
 Lei Orgânica Municipal e a Lei Municipal nº 756 de 07 de março de
 2016.
 Considerando o art. 2º, inciso I da Lei Municipal nº 756 de 07 de

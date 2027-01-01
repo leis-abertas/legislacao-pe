@@ -54,7 +54,7 @@ FAZ SABER QUE A CÂMARA MUNICIPAL APROVOU
 E O PRESIDENTE PROMULGA A SEGUINTE
 RESOLUÇÃO
 Art. 1º. Fica concedida ao Sr. Sebastião Quirino de Albuquerque,
-popularmente conhecido como ―Seu Baixa‖, a Medalha Natanael
+popularmente conhecido como “Seu Baixa”, a Medalha Natanael
 Barbosa Medrado.
 Art. 2º. A Mesa Diretora, em comum acordo com o homenageado e o
 autor do presente projeto, definirá a data e o local da solenidade de

@@ -120,8 +120,8 @@ Mais tarde, casou-se com Maria Lídia da Conceição, dando
 continuidade à sua trajetória como forrozeiro e amante das tradições
 juninas, deixando um legado marcado pela cultura, alegria e união.
 Após 13 anos de sua partida, sua família deu continuidade à sua
-história, formando a quadrilha junina que leva seu nome: ―Quadrilha
-Manoel Francisco‖, mantendo viva a memória, a tradição e o amor
+história, formando a quadrilha junina que leva seu nome: “Quadrilha
+Manoel Francisco”, mantendo viva a memória, a tradição e o amor
 pelo forró que ele tanto cultivou.
 V – A via pública conhecida como Rua 05 passa a denominar-se Rua
 Zacarias João Barbosa;

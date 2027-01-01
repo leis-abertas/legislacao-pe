@@ -21,7 +21,7 @@ DECRETO Nº 027, DE 09 DE JUNHO DE 2026.
 Art. 1º - Fica decretado PONTO FACULTATIVO, no próximo dia
 24 de junho (quarta-feira) em virtude das comemorações religiosas
 e culturais de São João, incluindo o evento cultural municipal
-denominado ―Cavalgada de São João‖, em todos os órgãos e entidades
+denominado “Cavalgada de São João”, em todos os órgãos e entidades
 componentes da ADMINISTRAÇÃO PÚBLICA MUNICIPAL,
 EXCETO necessariamente nos órgãos e entidades de serviços
 essenciais e indispensáveis bem como os que funcionem em regime

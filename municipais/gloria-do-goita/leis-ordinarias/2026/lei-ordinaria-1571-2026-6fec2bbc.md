@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.571, DE 26 DE JUNHO DE 2026.
 
 LEI MUNICIPAL Nº 1.571, DE 26 DE JUNHO DE 2026.
-EMENTA: ―Institui o Programa de Vacinação nas
+EMENTA: “Institui o Programa de Vacinação nas
 Escolas para os(as) alunos(as) da educação infantil e
 do ensino fundamental das escolas públicas e
 privadas do Município.”

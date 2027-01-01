@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI Nº 664/2026
 
 LEI Nº 664/2026
-―Altera o Código Tributário Municipal e dá outras providências‖.
+“Altera o Código Tributário Municipal e dá outras providências”.
 O Prefeito do Município de Capoeiras, Estado de Pernambuco, no uso de suas atribuições legais, definidas na Lei Orgânica Municipal, faço saber
 que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:
 Art. 1º Os Anexos II, III, V, VI, VII, VIII e X da Lei Complementar nº 343/2004, alterados pela Lei complementar nº 493/2017 e alterações

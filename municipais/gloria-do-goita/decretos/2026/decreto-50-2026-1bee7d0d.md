@@ -32,8 +32,8 @@ www.diariomunicipal.com.br/amupe
 
 Pernambuco , 29 de Julho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4149
 CONSIDERANDO que, no dia 01 de abril de 2021, foi publicada a
-Lei Federal nº 14.133/2021, que dispõe sobre a ―Nova Lei de
-Licitações e Contratos Administrativos‖;
+Lei Federal nº 14.133/2021, que dispõe sobre a “Nova Lei de
+Licitações e Contratos Administrativos”;
 CONSIDERANDO que a Lei Federal nº 14.133, de 01 de abril de
 2021, estabelece a necessidade de regulamentação de diversos
 institutos e procedimentos;
@@ -243,7 +243,7 @@ Administração Municipal não deverão ostentar especificações e
 características excessivas àquelas necessárias ao cumprimento das
 finalidades às quais se destinam, vedada a aquisição de artigos de
 luxo, nos termos do Art. 20, da Lei Federal nº 14.133/2021.
-§ 1º. Considera-se ―artigo de luxo‖, para os fins de que trata o caput,
+§ 1º. Considera-se “artigo de luxo”, para os fins de que trata o caput,
 deste artigo, os materiais de consumo, de uso corrente, cujas
 características técnicas e funcionais sejam superiores ao estritamente
 suficiente e necessário para o atendimento da necessidade da
@@ -520,20 +520,20 @@ servidores efetivos ou ocupantes de cargo dos quadros permanentes
 do Poder Executivo Municipal.
 
 § 1º. Será obrigatória a adoção da modalidade pregão quando o bem
-ou o serviço, inclusive de engenharia, for considerado ―comum‖,
+ou o serviço, inclusive de engenharia, for considerado “comum”,
 conforme análise empreendida pelo Órgão demandante.
 
 § 3º. Quando da condução de licitação na modalidade pregão, o
 agente de contratação formalmente designado pelo Prefeito será
-referenciado como ―Pregoeiro‖.
+referenciado como “Pregoeiro”.
 
 § 2º. Será adotada a modalidade concorrência quando o objeto cuja
 contratação se pretende for considerado pelo Órgão demandante como
-―obra‖, ―bem especial‖ ou ―serviço especial‖, inclusive de engenharia.
+“obra”, “bem especial” ou “serviço especial”, inclusive de engenharia.
 
 § 4º. Quando da condução de licitação na modalidade leilão, o agente
 de contratação formalmente designado pelo Prefeito será referenciado
-como ―Leiloeiro Administrativo‖.
+como “Leiloeiro Administrativo”.
 
 § 3º. A adoção da modalidade diálogo competitivo somente se dará
 nas estritas hipóteses previstas no art. 32, da Lei Federal nº
@@ -883,16 +883,16 @@ exigências técnicas ou de qualidade estabelecidas pela Administração.
 § 2º. No caso previsto no inciso II, do § 1º, deste artigo, a partir do
 procedimento de pré-classificação poderá ser instituído para grupos ou
 segmentos de bens:
-I - ―Banco de marcas positivo‖, contemplando os produtos e
+I - “Banco de marcas positivo”, contemplando os produtos e
 equipamentos previamente aceitos pela Administração Municipal;
-II - ―Banco de marcas negativo‖, contemplando os produtos e
+II - “Banco de marcas negativo”, contemplando os produtos e
 equipamentos anteriormente recusados pela Administração Municipal.
 § 3º. Quanto ao prazo, a pré-qualificação terá validade:
 I - De 1 (um) ano, no máximo, e poderá ser atualizada a qualquer
 tempo;
 II - Não superior ao prazo de validade dos documentos apresentados
 pelos interessados.
-§ 4º. O ―banco de marcas negativo‖, antes de expirar a sua validade,
+§ 4º. O “banco de marcas negativo”, antes de expirar a sua validade,
 poderá ser revisado a qualquer momento mediante provocação do
 interessado que, para tanto, deverá apresentar novo produto ou
 equipamento para avaliação.
@@ -933,11 +933,11 @@ requisitos legais do dispositivo que as fundamentarem.
 Parágrafo único. As dispensas de licitação pelo valor estimado da
 contratação, para os fins de que trata o § 1º, do art. 75, da Lei nº
 14.133/2021, considera-se:
-I - ―Unidade gestora‖: o órgão ou entidade municipal responsável por
+I - “Unidade gestora”: o órgão ou entidade municipal responsável por
 administrar e/ou executar dotações orçamentárias e financeiras
 próprias ou descentralizadas, assim entendido cada Secretaria, cada
 autarquia, cada fundação e cada fundo ou equivalentes;
-II - ―Objeto de mesma natureza‖: aqueles relativos a contratações que
+II - “Objeto de mesma natureza”: aqueles relativos a contratações que
 possam ser realizadas junto a fornecedores e prestadores de serviços
 que atuem no mesmo segmento de mercado, conforme partição
 econômica usualmente adotada para fins comerciais, empresariais e
@@ -1974,8 +1974,8 @@ resultado da contratação ou sejam superiores às necessidades do
 III - Estejam defasadas tecnológica ou metodologicamente, ou com
 preços superiores aos de serviços com melhor desempenho,
 ressalvados os casos tecnicamente justificados;
-IV - Ostentem características aptas a enquadrar o objeto como ―bem
-de luxo‖, observado o disposto no art. 13, deste Decreto.
+IV - Ostentem características aptas a enquadrar o objeto como “bem
+de luxo”, observado o disposto no art. 13, deste Decreto.
 Art. 3º. O Termo de Referência ou Projeto Básico deve conter, no
 mínimo, os seguintes itens:
 I - Objeto da contratação;
@@ -2025,7 +2025,7 @@ conjunto, expedir normas complementares sobre o tema.
 ANEXO III
 TERMO DE REFERÊNCIA (TR) ou Projeto Básico (PB)
 
-Art. 4º. O capítulo do ―objeto da contratação‖ deverá conter, no
+Art. 4º. O capítulo do “objeto da contratação” deverá conter, no
 mínimo, as seguintes seções:
 I - Definição do objeto;
 II - Justificativa para a contratação.
@@ -2045,7 +2045,7 @@ II - Excepcionalmente, mediante justificativa expressa no Termo de
 Referência ou Projeto Básico, poderão ser adotadas marcas de
 referência, quando a descrição do objeto puder ser mais bem
 compreendida desta forma, desde que seguida de expressões tais como
-―ou equivalente‖, ―ou similar‖, para indicar que outras marcas serão
+“ou equivalente”, “ou similar”, para indicar que outras marcas serão
 aceitas pela Administração;
 III - É vedada a indicação de marca ou de especificações técnicas que,
 dada a configuração do mercado, poderão ser atendidas por apenas um
@@ -2059,7 +2059,7 @@ responsável pela realização dos testes dos produtos recebidos como
 amostra, a quantidade requerida, especificações, condições de
 recebimento e critérios objetivos de avaliação e aceitação, endereço
 para entrega, e prazos de devolução ao fornecedor, quando cabível.
-Art. 5º. O capítulo da ―forma de contratação‖ deverá conter, no
+Art. 5º. O capítulo da “forma de contratação” deverá conter, no
 mínimo, as seguintes seções:
 I - Tipo de contratação (licitação ou contratação direta);
 II - Indicação justificada da adoção ou não do Sistema de Registro de
@@ -2091,7 +2091,7 @@ competição para contratação do objeto.
 Sistema de Registro de Preços, mas o Órgão demandante tenha óbice
 quanto à sua utilização, deverá apresentar a respectiva justificativa
 técnica.
-Art. 6º. O capítulo de ―requisitos do fornecedor‖ deverá conter, no
+Art. 6º. O capítulo de “requisitos do fornecedor” deverá conter, no
 mínimo, as seguintes seções:
 I - Indicação justificada de necessidade de vistoria, ainda que
 facultativa;
@@ -2136,7 +2136,7 @@ for o caso.
 em razão de requisitos previstos em lei especial, nos termos do inciso
 IV do art. 67 da Lei nº 14.133/2021, deverá ser indicado o
 embasamento legal da exigência;
-Art. 7º. O capítulo de ―formalização e prazo de vigência do contrato‖
+Art. 7º. O capítulo de “formalização e prazo de vigência do contrato”
 deverá conter, no mínimo, as seguintes seções:
 I - Indicação do instrumento desejado para formalizar o ajuste,
 observado o disposto no parágrafo único deste artigo;
@@ -2158,7 +2158,7 @@ II - A contratação objetivar uma compra com entrega imediata e
 integral dos bens adquiridos e dos quais não resultem obrigações
 futuras, inclusive quanto a assistência técnica, independentemente de
 seu valor.
-Art. 8º. O capítulo do ―modelo de gestão‖ deverá conter, no mínimo,
+Art. 8º. O capítulo do “modelo de gestão” deverá conter, no mínimo,
 as seguintes seções:
 I - Indicação dos gestores e fiscais do futuro ajuste, observado o
 disposto no Anexo VI, deste Decreto;
@@ -2169,8 +2169,8 @@ www.diariomunicipal.com.br/amupe
 
 Pernambuco , 29 de Julho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4149
 II - Forma de comunicação a ser estabelecida entre as partes.
-Art. 9º. Quanto ao ―prazo para início da execução ou entrega do
-objeto‖, o Termo de Referência ou Projeto Básico deverá indicar o
+Art. 9º. Quanto ao “prazo para início da execução ou entrega do
+objeto”, o Termo de Referência ou Projeto Básico deverá indicar o
 prazo máximo, a contar do marco estabelecido (assinatura do contrato,
 recebimento da Nota de Empenho, recebimento da Ordem de Serviço,
 Ordem de Fornecimento ou Termo de Disponibilização de Acesso),
@@ -2190,20 +2190,20 @@ condições da contratada se preparar para o fiel cumprimento do
 contrato, observada a complexidade da contratação.
 
 Art. 15. Observado o disposto no art. 71, deste Decreto, o Órgão
-demandante deverá indicar as ―condições de reajuste‖ contratual e
+demandante deverá indicar as “condições de reajuste” contratual e
 qual índice deverá ser adotado, o qual deve ser o que melhor reflita a
 variação dos preços no mercado relevante para o tipo de objeto da
 contratação.
 
-Art. 10. Quanto às ―obrigações da contratada‖, o Termo de
+Art. 10. Quanto às “obrigações da contratada”, o Termo de
 Referência ou Projeto Básico deverá informar as responsabilidades e
 encargos a serem assumidos pela contratada.
 
-Art. 16. Poderá ser exigida das contratadas a prestação de ―garantia
-contratual‖, para assegurar o cumprimento de obrigações contratuais e
+Art. 16. Poderá ser exigida das contratadas a prestação de “garantia
+contratual”, para assegurar o cumprimento de obrigações contratuais e
 adimplência de penalidades.
 
-Art. 11. As informações relativas ao ―regime de execução‖ deverão
+Art. 11. As informações relativas ao “regime de execução” deverão
 contemplar todas aquelas sobre a execução do objeto, com o
 detalhamento necessário sobre a forma, o local e o prazo para
 fornecimento ou para execução dos serviços, tais como:
@@ -2249,12 +2249,12 @@ obrigação da contratada realizar a transição contratual com
 transferência de conhecimento, tecnologia ou técnica empregadas,
 sem perda de informações, podendo ser exigida, inclusive, a
 capacitação dos técnicos da Administração Municipal.
-Art. 12. No tocante à ―previsão de penalidades por descumprimento
-contratual‖, o Termo de Referência ou Projeto Básico deverá conter as
+Art. 12. No tocante à “previsão de penalidades por descumprimento
+contratual”, o Termo de Referência ou Projeto Básico deverá conter as
 sanções a serem aplicadas por descumprimento das regras
 estabelecidas no instrumento convocatório, observados os princípios
 da proporcionalidade e da razoabilidade.
-Art. 13. A adoção de ―Instrumento de Medição de Resultado (IMR)‖
+Art. 13. A adoção de “Instrumento de Medição de Resultado (IMR)”
 deverá ser indicada pelo Órgão demandante sempre que seja
 necessário definir os níveis esperados de qualidade na prestação do
 serviço e respectivas adequações de pagamento.
@@ -2296,7 +2296,7 @@ b) Quantidade de postos e empregados;
 c) Serviços a serem executados e atribuições de cada categoria;
 d) Qualificação requerida da equipe técnica;
 
-Art. 14. As informações relativas à ―forma de pagamento‖ deverão
+Art. 14. As informações relativas à “forma de pagamento” deverão
 observar o disposto nos artigos 60 e 61, deste Decreto.
 
 e) Indicação de salário-base, com a respectiva justificativa dos
@@ -2902,7 +2902,7 @@ da pesquisa de preços no âmbito do Poder Executivo Municipal,
 aplica-se, no que couber:
 I - A Instrução Normativa nº 65, de 07 de julho de 2021, da Secretaria
 de Gestão do Ministério da Economia e alterações posteriores;
-II - A 4ª edição do ―Manual de Orientação: pesquisa de preços‖,
+II - A 4ª edição do “Manual de Orientação: pesquisa de preços”,
 editado pela Secretaria de Auditoria Interna do Superior Tribunal de
 Justiça
 em

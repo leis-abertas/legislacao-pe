@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI Nº 926, DE 18 DE MAIO DE 2026.
 
 LEI Nº 926, DE 18 DE MAIO DE 2026.
-Institui o Programa ―Educa+Digital‖ para
+Institui o Programa “Educa+Digital” para
 modernização das práticas pedagógicas na Rede
 Municipal de Ensino de Tacaimbó/PE, e dá outras
 providências.
@@ -25,7 +25,7 @@ A PREFEITA DO MUNICÍPIO DE TACAIMBÓ, Estado de
 Pernambuco, no uso de suas atribuições legais e regimentos, faço
 saber que a Câmara Municipal aprovou e EU sanciono a seguinte lei:
 CAPÍTULO I DO PROGRAMA
-Art. 1º Fica instituído o Programa ―Educa+Digital‖, política
+Art. 1º Fica instituído o Programa “Educa+Digital”, política
 permanente de valorização e aperfeiçoamento das práticas
 pedagógicas na Rede Pública Municipal de Ensino de Tacaimbó-PE,
 que consiste na disponibilização de computador portátil aos
@@ -35,7 +35,7 @@ aulas, à formação continuada e à ampliação das competências digitais,
 contribuindo para a melhoria da aprendizagem dos estudantes e para o
 fortalecimento da qualidade da educação pública municipal.
 CAPÍTULO II DOS BENEFICIÁRIOS
-Art. 2º Serão beneficiários do Programa ―Educa+Digital‖ os
+Art. 2º Serão beneficiários do Programa “Educa+Digital” os
 profissionais do magistério que preencham, simultaneamente, os
 seguintes requisitos:
 - possuir vínculo com o Município de Tacaimbó-PE, na condição de

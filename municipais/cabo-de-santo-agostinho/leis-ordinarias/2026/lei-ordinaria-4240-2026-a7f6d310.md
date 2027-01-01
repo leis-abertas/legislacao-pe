@@ -70,8 +70,8 @@ seguinte Lei:
 
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei - PLS nº 50/2026 de autoria da
+“Lei decorrente do Projeto de Lei - PLS nº 50/2026 de autoria da
 Vereadora Gyselle Késia Alves da Silva (Gisele de Dudinha), do
-Município Cabo de Santo Agostinho‖.
+Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

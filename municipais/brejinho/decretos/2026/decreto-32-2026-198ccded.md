@@ -50,8 +50,8 @@ da Criança e do Adolescente do Município de Brejinho– PE, a ser
 realizada no dia 30 de junho de 2026, no Município de Brejinho– PE.
 Art. 2º - A V Conferência Municipal dos Direitos da Criança e do
 Adolescente terá como tema central:
-―Fortalecendo o Sistema de Garantia de Direitos da Criança e do
-Adolescente – SGDCA e a Democracia Participativa‖.
+“Fortalecendo o Sistema de Garantia de Direitos da Criança e do
+Adolescente – SGDCA e a Democracia Participativa”.
 Art. 3º - A V Conferência Municipal dos Direitos da Criança e do
 Adolescente será coordenada pelo Conselho Municipal dos Direitos
 da Criança e do Adolescente – CMDCA, com apoio do Poder

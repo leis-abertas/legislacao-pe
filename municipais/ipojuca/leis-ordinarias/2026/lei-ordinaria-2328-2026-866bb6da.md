@@ -84,7 +84,7 @@ XLIX - Instituto Brasileiro do Meio Ambiente e dos Recursos
 Naturais – IBAMA;
 L - Instituto Nacional de Colonização e Reforma Agrária – INCRA;
 LI - Instituto Agronômico de Pernambuco – IPA;
-LII - Complexo Industrial Portuário de Pernambuco – SUAPE.‖
+LII - Complexo Industrial Portuário de Pernambuco – SUAPE.”
 
 XIV - Associação de Assistência Social e Apoio às Famílias de
 Pernambuco – AFAPE;

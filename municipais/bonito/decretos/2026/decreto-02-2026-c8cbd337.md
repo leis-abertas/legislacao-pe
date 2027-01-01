@@ -45,7 +45,7 @@ Art. 1º - Fica aprovado e instituído o Plano Operacional Municipal de
 Saúde Integral e Integrada das Adolescências (POM-S), parte
 integrante como anexo único deste Decreto.
 Art. 2º. Este Decreto entra em vigor na data de sua publicação.
-Palácio ―José Abelardo Câncio de Godoy‖, em 05 de janeiro de 2026.
+Palácio “José Abelardo Câncio de Godoy”, em 05 de janeiro de 2026.
 RUY BARBOSA
 Prefeito
 Publicado por:

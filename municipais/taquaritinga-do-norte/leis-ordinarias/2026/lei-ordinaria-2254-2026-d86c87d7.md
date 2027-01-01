@@ -27,7 +27,7 @@ saber que a Câmara Municipal de Vereadores aprovou e eu sanciono a
 seguinte Lei:
 Art. 1º Fica alterada a redação do caput do art. 21-A, bem como a
 redação do seu § 2º, passando a vigorar da seguinte forma:
-―Art. 21-A. Nos projetos de desmembramentos, não poderão resultar
+“Art. 21-A. Nos projetos de desmembramentos, não poderão resultar
 terrenos com área total inferior 60 m² (sessenta metros quadrados) e
 sem saída direta para via ou logradouro público.
 § 1º Aplica-se às exigências deste artigo, a desmembramentos mesmo
@@ -37,7 +37,7 @@ faixa de terreno a ser incorporado ao lote adjacente.
 possuir no mínimo 03 (três) metros de frente.
 § 3º Excetua-se do limite previsto no § 1° os imóveis habitados e que
 cumpram com sua função social com área superior a 40m² (quarenta
-metros quadrados).‖
+metros quadrados).”
 
 Art. 2º A vedação prevista nesta Lei aplica-se, especialmente, aos
 cargos e funções que envolvam contato direto ou indireto com

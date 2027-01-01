@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI N° 1.219 DE 8 DE ABRIL DE 2026
 Ementa: Denomina-se no âmbito deste município o
-nome de ―Rua João Moacir Ferreira‖ localizada no
+nome de “Rua João Moacir Ferreira” localizada no
 bairro da Santa Mônica e dá outras providências.
 A PREFEITA DO MUNICÍPIO DO PAUDALHO-PE, no uso de
 suas competências legais, conferidas pela Lei Orgânica Municipal

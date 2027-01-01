@@ -25,10 +25,10 @@ MUNICIPAL DE EDUCAÇÃO - FME
 EXTRATO DO CONTRATO DE FORNECIMENTO Nº
 047/2026
 
-EMENTA: ―Institui o Programa de Vacina o nas
+EMENTA: “Institui o Programa de Vacina o nas
 Escolas para os(as) alunos(as) da educação infantil e
 do ensino fundamental das escolas públicas e
-privadas do Munic pio.‖
+privadas do Munic pio.”
 
 EMPRESA: CARLOS ALBERTO DA SILVA ALIANÇA ME
 ENDEREÇO: Rua Doroteu Lira, nº 200, Aliança/PE

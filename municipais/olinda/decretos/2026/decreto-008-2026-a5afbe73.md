@@ -350,7 +350,7 @@ e demais deficiências;
 III – observem as normas técnicas de acessibilidade e segurança,
 especialmente a ABNT NBR 9050 e demais regulamentos
 aplicáveis.formato aberto, contendo filtros por artistas, contato,
-agremiação e exercício.‖
+agremiação e exercício.”
 Art. 3º Os brinquedos e equipamentos sensoriais poderão incluir,
 entre outros:
 I – painéis sensoriais táteis e auditivos;

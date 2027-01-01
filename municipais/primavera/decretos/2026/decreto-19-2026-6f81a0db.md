@@ -29,7 +29,7 @@ ensino, a obrigatoriedade da temática "História e Cultura Afrobrasileira"; - L
 dezembro de 1996, modificada pela Lei nº 10.639 de 9 de janeiro de
 2003, que estabelece as Diretrizes e Bases da Educação Nacional, para
 incluir no currículo oficial da Rede de Ensino a obrigatoriedade da
-temática ―História e Cultura Afro-brasileira e Indígena‖. - Lei nº
+temática “História e Cultura Afro-brasileira e Indígena”. - Lei nº
 12.288/2010: institui o Estatuto da Igualdade Racial, que tem como
 objetivo combater a discriminação racial e promover a igualdade de
 oportunidades; - Lei nº 7.716/1989: define os crimes resultantes de
@@ -165,17 +165,17 @@ www.diariomunicipal.com.br/amupe
 
 Pernambuco , 03 de Julho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4131
 Art. 8º É de competência da Secretaria Municipal de Educação o
-levantamento e acompanhamento dos dados ―raça/cor‖ dos estudantes
+levantamento e acompanhamento dos dados “raça/cor” dos estudantes
 matriculados no Sistema Público Municipal de Ensino, considerando
 as características da Lei nº 14.113/20, bem como observando as
 seguintes orientações:
-I - Inserir o campo ―raça/cor‖ na ficha de matrícula dos(as) estudantes
+I - Inserir o campo “raça/cor” na ficha de matrícula dos(as) estudantes
 de acordo com as classificações do Instituto Brasileiro de Geografia e
 Estatística (IBGE): branco(a), preto(a), pardo(a), amarelo(a) e
 indígena.
 II - Caberá às Unidades Escolares, no momento da matrícula e
 rematrícula dos(as) estudantes, orientar o(a) responsável legal a
-responder ao item ―raça/cor‖;
+responder ao item “raça/cor”;
 III - Caberá à Diretoria de Ensino apurar e manter atualizados estes
 dados dos(as) estudantes do Município;
 IV - A Secretaria Municipal de Educação deverá monitorar os

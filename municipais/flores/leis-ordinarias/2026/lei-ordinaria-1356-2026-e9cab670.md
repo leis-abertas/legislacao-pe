@@ -20,13 +20,13 @@ LEI Nº 1.356, DE 27 DE AGOSTO DE 2026.
 LEI Nº 1.356, DE 27 DE AGOSTO DE 2026.
 EMENTA - DISPÕE DENOMINA A PASSAGEM
 MOLHADA DO SÍTIO MOCAMBINHO, DE
-―PEDRO ALVES DOS SANTOS‖.
+“PEDRO ALVES DOS SANTOS”.
 O Prefeito Constitucional do Município de Flores-PE, no uso de suas
 atribuições legais, com supedâneo na Lei Orgânica Municipal, faz
 saber que a Câmara de Vereadores decretou e ele sanciona a seguinte
 Lei:
 Art. 1º Fica denominada de "Passagem Molhada PEDRO
-ALVES DOS SANTOS, conhecido popularmente por ‖Pedro
+ALVES DOS SANTOS, conhecido popularmente por ”Pedro
 Alexandrina" a passagem molhada localizada no Sítio Mocambinho,
 neste Município de Flores-PE.
 Art. 2º As despesas com esta Lei correrão a conta de dotação
@@ -159,7 +159,7 @@ revogando-se as disposições em contrário.
 10/09/2026 às 10h (horário oficial de Brasília), pela Bolsa de
 Licitações do Brasil – BLL. Sistema Eletrônico Utilizado: BLL –
 Bolsa de Licitações e Leilões. Endereço eletrônico do sistema:
-www.bllcompras.org.br – ―Acesso identificado‖. Dados para contato:
+www.bllcompras.org.br – “Acesso identificado”. Dados para contato:
 Curitiba – PR (41) 3097-4600 e 3097-4646, ou pelo e-mail:
 contato@bll.org.br. Valor total Estimado: R$ 1.727.768,84 (Um
 milhão, setecentos e vinte e sete mil, setecentos e sessenta e oito

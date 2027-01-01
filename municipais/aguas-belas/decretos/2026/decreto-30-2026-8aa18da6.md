@@ -56,8 +56,8 @@ A INEXIGIBILIDADE DE LICITAÇÃO N° 025/2026, nos termos
 descritos abaixo:Contratação de atração artística: TITÃO
 MEGGA STAR, para apresentação no dia 27/06/2026, como parte
 da programação oficial das festividades juninas 2026, do
-Município da Água Preta/PE – ―ONDE A TRADIÇÃO ENTRA
-EM CAMPO‖.
+Município da Água Preta/PE – “ONDE A TRADIÇÃO ENTRA
+EM CAMPO”.
 VALOR TOTAL: R$ 30.000,00 (Trinta mil reais);
 CONTRATADO: ASSOCIAÇÃO DOS FORROZEIROS E
 TRIOS PES DE SERRA DE CARUARU

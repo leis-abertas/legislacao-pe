@@ -559,7 +559,7 @@ a) no primeiro dia útil seguinte à data registrada no comprovante de
 envio da mensagem ao endereço eletrônico informado no formulário;
 b) na data em que o licitante ou contratado acusar recebimento no
 endereço eletrônico a ele atribuído, se ocorrido antes do prazo
-previsto na alínea ―a‖.
+previsto na alínea “a”.
 IV - no caso de aplicativo de envio de mensagens eletrônicas, no
 momento em que o ícone do aplicativo representante de mensagem
 entregue e lida for disponibilizado, ou quando, por qualquer outro

@@ -20,9 +20,9 @@ LEI Nº 5.451/2026
 
 GABINETE DO PREFEITO
 PORTARIA Nº 461/2026-GP
-―Dispõe sobre nomeação de Gerente do
+“Dispõe sobre nomeação de Gerente do
 Departamento de Infraestrutura, e dá outras
-providências‖.
+providências”.
 O PREFEITO DO MUNICÍPIO DE GARANHUNS, no uso de
 suas atribuições legais,
 

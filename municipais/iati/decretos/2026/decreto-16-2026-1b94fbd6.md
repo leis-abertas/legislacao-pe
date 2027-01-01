@@ -58,7 +58,7 @@ estado na atenção integral dos direitos da criança; IX - Investimento
 público na promoção da justiça social, da equidade e da inclusão sem
 discriminação, respeitando o Princípio da Isonomia ao acesso de bens
 e serviços direcionadas as crianças na primeira infância; X Valorização e formação adequada e permanente dos profissionais que
-atuam diretamente com as crianças na primeira infância; XI Valorização e fomento da cultura do ―cuidado‖, com o objetivo de
+atuam diretamente com as crianças na primeira infância; XI Valorização e fomento da cultura do “cuidado”, com o objetivo de
 assegurar a proteção integral e a promoção da criança como cidadã
 ativa na sociedade; Art. 3º São diretrizes para a elaboração do Plano
 Municipal pela Primeira Infância do Município de Iati – PE: I Duração decenal; II - Concepção integral da criança como pessoa,

@@ -34,7 +34,7 @@ INEXIGIBILIDADE Nº 016/2026
 Objeto: presente instrumento tem por objeto a contratação mediante
 inexigibilidade, com fundamento no art. 74, inciso II, da Lei Federal
 nº 14.133/2021, para realização de atração artística para apresentar-se
-nas festividades do ―São João 2026‖, que acontecerá no dia 30
+nas festividades do “São João 2026”, que acontecerá no dia 30
 (trinta) de junho do ano 2026, no Município de Cupira/PE.
 Artista: BANDA FORRÓ DO GONZAGÃO.
 Local/Endereço: praça pública, ou lugar diverso indicado pela

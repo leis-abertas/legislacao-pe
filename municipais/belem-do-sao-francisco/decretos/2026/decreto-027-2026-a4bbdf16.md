@@ -201,7 +201,7 @@ O PREFEITO DO MUNICÍPIO DE BELÉM DO SÃO
 FRANCISCO, ESTADO DE
 PERNAMBUCO, CALBY DE CARVALHO CRUZ, no uso das
 atribuições que lhe são conferidas pelo art. 64, inciso IX, combinado
-com o art. 86, inciso I, alínea ―h‖, ambos da Lei Orgânica do
+com o art. 86, inciso I, alínea “h”, ambos da Lei Orgânica do
 Município,
 CONSIDERANDO a realização da partida da Seleção Brasileira
 Masculina de Futebol na Copa do Mundo da FIFA aprazada para o dia

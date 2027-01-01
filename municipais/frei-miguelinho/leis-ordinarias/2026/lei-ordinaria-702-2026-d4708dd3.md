@@ -48,7 +48,7 @@ Art. 4º. O Código Tributário Municipal institui os seguintes tributos:
 I – Impostos:
 a) Sobre a Propriedade Predial e Territorial Urbana – IPTU
 b) Sobre Serviços de Qualquer Natureza – ISSQN;
-c) Sobre a Transmissão Onerosa ―Inter vivos‖ de Bens Imóveis e de Direitos a eles Relativos – ITBI.
+c) Sobre a Transmissão Onerosa “Inter vivos” de Bens Imóveis e de Direitos a eles Relativos – ITBI.
 II – Taxa:
 a) Decorrentes da Utilização Efetiva ou Potencial de Serviços Públicos Municipais Específicos e Divisíveis, prestados ao contribuinte ou postos à
 sua disposição; e
@@ -75,26 +75,26 @@ d) os livros, jornais, periódicos e o papel destinado à sua impressão;
 e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em
 geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação
 industrial de mídias ópticas de leitura a laser.
-§ 1º.A vedação do inciso VI, alínea ―a‖, é extensiva às autarquias e às fundações instituídas e mantidas pelo Poder Público, no que se refere ao
+§ 1º.A vedação do inciso VI, alínea “a”, é extensiva às autarquias e às fundações instituídas e mantidas pelo Poder Público, no que se refere ao
 patrimônio e aos serviços, vinculados a suas finalidades essenciais ou delas decorrentes.
-§ 2º.As vedações do inciso VI, alínea ―a‖, e do parágrafo anterior não se aplicam ao patrimônio e aos serviços, relacionados com exploração de
+§ 2º.As vedações do inciso VI, alínea “a”, e do parágrafo anterior não se aplicam ao patrimônio e aos serviços, relacionados com exploração de
 atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou
 tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
-§ 3º.As vedações do inciso VI, alíneas ―b‖ e ―c‖, compreendem somente o patrimônio e os serviços relacionados com as finalidades essenciais das
+§ 3º.As vedações do inciso VI, alíneas “b” e “c”, compreendem somente o patrimônio e os serviços relacionados com as finalidades essenciais das
 entidades nelas mencionadas.
 § 4º.O disposto no inciso VI deste artigo não exclui as entidades nele referidas da condição de responsáveis pelos tributos que lhes caiba reter na
 fonte, bem como não as dispensas da prática de atos assecuratórios do cumprimento de obrigações tributárias por terceiros, na forma prevista em lei.
-§ 5º.O reconhecimento da imunidade de que trata a alínea ―c‖ do inciso VI deste artigo é subordinado à observância dos seguintes requisitos pelas
+§ 5º.O reconhecimento da imunidade de que trata a alínea “c” do inciso VI deste artigo é subordinado à observância dos seguintes requisitos pelas
 entidades nele referidas:
 I – não distribuírem qualquer parcela de seu patrimônio ou de suas rendas, a qualquer título;
 II – aplicar integralmente no país os seus recursos na manutenção dos seus objetivos institucionais;
 III – manter a escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurar sua exatidão.
-§ 6º.Na inobservância do disposto nos parágrafos 4º e 5º deste artigo pelas entidades referidas no inciso VI, alínea ―c‖, a autoridade competente
+§ 6º.Na inobservância do disposto nos parágrafos 4º e 5º deste artigo pelas entidades referidas no inciso VI, alínea “c”, a autoridade competente
 poderá suspender os efeitos do reconhecimento da imunidade.
 § 7º.O reconhecimento da imunidade nos casos de que trata este artigo é da competência do Secretário de Finanças.
 § 8º.O pedido de reconhecimento de imunidade tramitará preferencialmente por meio eletrônico ou físico, observado o procedimento, prazos e
 recursos previstos em regulamento.
-§ 9º.A vedação do inciso III, ―c‖, deste artigo, não se aplica à fixação da base de cálculo do imposto previsto no art. 4º, inciso I, ―a‖ desta Lei.
+§ 9º.A vedação do inciso III, “c”, deste artigo, não se aplica à fixação da base de cálculo do imposto previsto no art. 4º, inciso I, “a” desta Lei.
 www.diariomunicipal.com.br/amupe
 
 251
@@ -197,7 +197,7 @@ Art. 22.São pessoalmente responsáveis:
 I - o adquirente ou remitente, pelos tributos relativos aos bens adquiridos ou remidos, sem que tenha havido prova da sua quitação;
 II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo de cujus até a data da partilha ou adjudicação, limitada esta
 responsabilidade ao montante do quinhão do legado ou meação;
-III - o espólio, pelos tributos devidos pelo ―de cujus‖ até a data da abertura da sucessão.
+III - o espólio, pelos tributos devidos pelo “de cujus” até a data da abertura da sucessão.
 Art. 23.A pessoa jurídica de direito privado que resultar de fusão, transformação, incorporação ou cisão de outra é responsável pelos tributos
 devidos, até a data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas, incorporadas ou cindidas.
 Parágrafo único.O disposto neste artigo aplica-se aos casos de extinção de pessoas jurídicas de direito privado, quando a exploração da respectiva
@@ -688,7 +688,7 @@ produção não se destine ao comércio.
 não se enquadrem como imóvel rural, na forma da legislação federal específica.
 Art. 92.O imposto é anual e a obrigação de pagá-lo se transmite ao adquirente da propriedade do imóvel ou dos direitos a ele relativos.
 Art. 93.Considera-se ocorrido o fato gerador no dia 1º (primeiro) de janeiro de cada ano, ressalvados:
-I – os prédios construídos ou reformados durante o exercício, cujo fato gerador ocorrerá na data da concessão do ―habite-se‖ ou ―aceite-se‖, ou
+I – os prédios construídos ou reformados durante o exercício, cujo fato gerador ocorrerá na data da concessão do “habite-se” ou “aceite-se”, ou
 ainda, quando constatada a conclusão da construção ou reforma, independentemente da expedição dos referidos alvarás;
 II – os imóveis que forem objeto de parcelamento do solo durante o exercício, cujo fato gerador ocorrerá na data da aprovação do projeto pelo órgão
 competente da municipalidade.
@@ -723,8 +723,8 @@ b) o cônjuge, o companheiro e os filhos, menores ou maiores incapazes, não sej
 considerado residência familiar;
 c) o pedido de isenção seja instruído com certidão de matrícula do imóvel, comprovante de inscrição no CadÚnico, documento de identificação e
 declaração de composição familiar.
-§ 1º.As isenções de que trata o inciso III poderá ser concedida desde que atendidos os requisitos previstos no inciso II, alíneas ―b‖, ―c‖, ―d‖, ―e‖ e
-―f‖, deste artigo.
+§ 1º.As isenções de que trata o inciso III poderá ser concedida desde que atendidos os requisitos previstos no inciso II, alíneas “b”, “c”, “d”, “e” e
+“f”, deste artigo.
 § 2º.As isenções de que trata este artigo não implicam na dispensa do cumprimento das obrigações acessórias fixadas em Lei, regulamento ou outro
 ato normativo, bem como não desqualificam os beneficiários da condição de responsáveis pelo imposto, na forma da Lei.
 § 3º. O descumprimento reiterado do disposto no parágrafo anterior sujeitará o infrator, na forma do regulamento, a perda do benefício.
@@ -764,7 +764,7 @@ Art. 95.Contribuinte do Imposto sobre a Propriedade Predial e Territorial Urbana
 possuidor.
 Art. 96.Poderá ser considerado responsável pelo imposto, quando do lançamento, qualquer dos possuidores, diretos ou indiretos, sem prejuízo da
 responsabilidade solidária dos demais possuidores.
-§ 1º.O espólio é responsável pelo pagamento do imposto relativo aos imóveis que pertenciam ao ―de cujus‖.
+§ 1º.O espólio é responsável pelo pagamento do imposto relativo aos imóveis que pertenciam ao “de cujus”.
 § 2º.A massa falida é responsável pelo pagamento do imposto relativo aos imóveis de propriedade do comerciante falido.
 Art. 97.O IPTU é anual e, na forma da lei civil, se transmite aos adquirentes, salvo se constar da escritura certidão negativa de débito relativa ao
 imóvel.
@@ -881,7 +881,7 @@ FITC= Fração Ideal de Terreno Comum;
 VVC= Valor Venal da Construção; e
 QPACC= Quota-Parte de Área Construída Comum.
 Art. 109.Não será permitido ao Município, em relação ao Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU:
-I - adotar como base de cálculo a superfície do imóvel ou o ―status‖ econômico de seu proprietário;
+I - adotar como base de cálculo a superfície do imóvel ou o “status” econômico de seu proprietário;
 II - a fixação de adicional progressivo em função do número de imóveis do contribuinte.
 Subseção III
 Da Apuração por Avaliação Especial
@@ -1019,10 +1019,10 @@ o imóvel, adquirente e seu endereço.
 § 2º.As Empresas Construtoras, Incorporadoras e Imobiliárias, ficam obrigadas a fornecer, mensalmente, à Secretaria de Finanças, relação dos
 imóveis, por elas construídos ou que sob sua intermediação, no mês anterior tiveram alterados os titulares do domínio útil, mediante compra e venda
 ou mediante compromisso de compra e venda, mencionando o imóvel, adquirente e seu endereço.
-Art. 125.A autorização para parcelamento do solo, inclusive o remembramento, bem como a concessão de ―habite-se‖, para edificação nova, e de
-―aceite-se‖, para imóveis reconstruídos ou reformados, somente serão efetivados pelo órgão competente mediante a prévia quitação dos tributos
+Art. 125.A autorização para parcelamento do solo, inclusive o remembramento, bem como a concessão de “habite-se”, para edificação nova, e de
+“aceite-se”, para imóveis reconstruídos ou reformados, somente serão efetivados pelo órgão competente mediante a prévia quitação dos tributos
 municipais incidentes sobre os imóveis originários e a atualização dos dados cadastrais correspondentes.
-§ 1º.Os documentos referidos no ―caput‖ deste artigo somente serão entregues aos contribuintes pela Secretaria de Finanças após a inscrição ou
+§ 1º.Os documentos referidos no “caput” deste artigo somente serão entregues aos contribuintes pela Secretaria de Finanças após a inscrição ou
 atualização do imóvel no Cadastro Imobiliário.
 § 2º.A concessão do habite-se não equivale à certificação da inexistência de débitos.
 Art. 126.No caso das construções ou edificações sem licença ou sem obediência às normas vigentes, e de benfeitorias realizadas em terreno de
@@ -1034,12 +1034,12 @@ Art. 127.A inscrição e os efeitos tributários, nos casos a que se refere o ar
 domínio útil ou possuidor, e não impedem o Município de exercer o direito de promover a adaptação da construção às prescrições legais, ou a sua
 demolição, independentemente de outras medidas cabíveis.
 Art. 128.A Secretaria de Infraestrutura do Município, fornecerá à Secretaria de Finanças, no prazo de trinta dias do fato ocorrido, plantas de
-loteamentos, desmembramentos e remembramentos aprovados pela Prefeitura, ―habite-se" e ―aceite-se" concedidos, em escala que permita as
+loteamentos, desmembramentos e remembramentos aprovados pela Prefeitura, “habite-se" e “aceite-se" concedidos, em escala que permita as
 anotações das alterações, designando, quando for o caso, as áreas públicas, patrimoniais ou de uso público, e todas as demais informações
 necessárias à atualização do Cadastro.
-Art. 129.Não será concedida licença de construção ou ―Aceite-se‖, para obras sem que o terreno esteja regularizado perante o Cadastro Imobiliário
+Art. 129.Não será concedida licença de construção ou “Aceite-se”, para obras sem que o terreno esteja regularizado perante o Cadastro Imobiliário
 Municipal.
-Parágrafo único. O ―Habite-se‖ será concedido, exclusivamente, mediante a quitação total do IPTU e demais tributos imobiliários, de competência
+Parágrafo único. O “Habite-se” será concedido, exclusivamente, mediante a quitação total do IPTU e demais tributos imobiliários, de competência
 municipal, incidentes sobre o terreno.
 Seção VIII
 Das Multas
@@ -1078,7 +1078,7 @@ IV – de 10% (dez por cento) se o sujeito passivo iniciar o pagamento parcelado
 Parágrafo único.As reduções acima previstas não são cumulativas, aplicando-se, em cada caso, a de maior valor, conforme o enquadramento do
 sujeito passivo nas hipóteses referidas.
 CAPÍTULO II
-DOIMPOSTO SOBRE TRANSMISSÃO ―INTER VIVOS‖ DE BENS IMÓVEIS E DE DIREITOS A ELES RELATIVOS – ITBI
+DOIMPOSTO SOBRE TRANSMISSÃO “INTER VIVOS” DE BENS IMÓVEIS E DE DIREITOS A ELES RELATIVOS – ITBI
 Seção I
 Da Incidência e Do Fato Gerador
 Art. 132.O Imposto sobre a Transmissão Intervivos - ITBI, a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de
@@ -1222,7 +1222,7 @@ I - através de declaração feita pelo sujeito passivo no Cartório competente 
 do bem ou, direito transmitido ou cedido, sem prejuízo de eventual necessidade de realização de estimativa fiscal.
 II - por ato da Caixa Econômica Federal, através de Declaração para dedução do imposto de Transmissão, na qual deverá constar os valores da
 venda, da avaliação feita pela Caixa Econômica Federal e, se o caso, dos valores utilizados de FGTS;
-III - por solicitação da autoridade competente ou interessado referente a qualquer ato judicial ou extrajudicial ―inter-vivos‖, que importe ou resulte
+III - por solicitação da autoridade competente ou interessado referente a qualquer ato judicial ou extrajudicial “inter-vivos”, que importe ou resulte
 em transmissão, a título oneroso, de bens imóveis, por Natureza ou Acessão física ou de direitos sobre imóveis, devendo a declaração conter o valor
 da transação;
 IV – Ex officio, quando o sujeito passivo não realizar a declaração prevista no inciso I deste artigo, ou quando a autoridade administrativa não
@@ -1235,7 +1235,7 @@ b) antes da lavratura em cartório do respectivo instrumento, no caso de cessão
 c) 30 (trinta) dias após a lavratura entre particulares do respectivo instrumento, no caso de cessão de direitos relativos às transmissões descritas na
 alínea a;
 d) 30 (trinta) dias após o trânsito em julgado da sentença judicial que servir de base, para a transmissão ou cessão de direitos relativos às
-transmissões descritas na alínea ―a‖.
+transmissões descritas na alínea “a”.
 Art. 146.O ITBI será pago antecipadamente à ocorrência de seu fato gerador, mediante documento de arrecadação, na forma regulamentar.
 Art. 147.Na ocorrência de negócio jurídico que seja fato gerador do Imposto sobre a Transmissão "Inter Vivos" de Bens Imóveis e Direitos a eles
 relativos - ITBI, o sujeito passivo deverá preencher o Requerimento de Avaliação do ITBI e a Declaração de Transação Imobiliária, e encaminhá-las
@@ -1942,7 +1942,7 @@ desde que comprovada a existência de elementos suficientes à efetuação do la
 fatores que modifiquem a situação fiscal do contribuinte.
 Art. 173.O enquadramento do contribuinte no regime de estimativa poderá, a critério do Secretário de Finanças, ser feito individualmente, por
 categoria de contribuintes ou grupos de atividades econômicas.
-§ 1º.A autoridade referida no ―caput‖ deste artigo poderá, a qualquer tempo, suspender a aplicação do sistema previsto nesta seção de modo
+§ 1º.A autoridade referida no “caput” deste artigo poderá, a qualquer tempo, suspender a aplicação do sistema previsto nesta seção de modo
 individual ou de forma geral.
 § 2º.Quando da concretização do regime de estimativa, será fixado o prazo para sua aplicação.
 Seção VIII
@@ -2072,7 +2072,7 @@ II - as escrituradas nos livros contábeis e/ou fiscais sem a emissão de Nota F
 III - as não escrituradas nos livros contábeis e/ou fiscais com a emissão de Nota Fiscal de Serviços;
 IV - as informadas em meios eletrônicos autorizados por lei municipal.
 § 3º.Considera-se Declaração Eletrônica toda e qualquer declaração transmitida via Internet.
-§ 4º.A repetição da aplicação da penalidade prevista nas alíneas ―a‖ e ―b‖ do inciso XI deste artigo implicará na majoração da multa em 100% (cem
+§ 4º.A repetição da aplicação da penalidade prevista nas alíneas “a” e “b” do inciso XI deste artigo implicará na majoração da multa em 100% (cem
 por cento).
 Art. 187.O valor das multas previstas nos incisos IV a VI do artigo anterior será reduzido de 30% (trinta por cento) se o sujeito passivo, no prazo de
 defesa, reconhecer a procedência da medida fiscal e efetuar ou iniciar, no mesmo prazo, o recolhimento do crédito tributário exigido.
@@ -2586,7 +2586,7 @@ Art. 271.Sem prejuízo da estrita aplicação da lei e do desempenho de suas ati
 dever de, mediante solicitação, assistir os sujeitos passivos da obrigação tributária, administrando-lhes esclarecimentos e orientando-os sobre a
 correta aplicação da legislação tributária municipal.
 Parágrafo único.Ao sujeito passivo da obrigação tributária, além de poder solicitar a presença do Fisco, é facultado reclamar à Secretaria de
-Finanças contra a falta de assistência de que trata o ―caput‖ deste artigo, devendo a autoridade competente adotar as providências cabíveis.
+Finanças contra a falta de assistência de que trata o “caput” deste artigo, devendo a autoridade competente adotar as providências cabíveis.
 Art. 272.O exame de livros e documentos fiscais e/ou contábeis e demais diligências da fiscalização poderão ser repetidos, em relação a um mesmo
 fato ou período de tempo, enquanto não decaído o direito de proceder ao lançamento do tributo ou à aplicação da penalidade.
 Art. 273.Mediante intimação escrita, são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos
@@ -2647,7 +2647,7 @@ requisitar auxílio de Força Pública Federal, Estadual ou Municipal, quando v�
 Seção III
 Do Regime Especial de Fiscalização
 Art. 278.Fica o Poder Executivo autorizado a adotar Regime Especial de Fiscalização sempre que de interesse da administração tributária.
-Parágrafo único.O regime de fiscalização de que trata o ―caput‖ deste artigo será definido em ato do Poder Executivo.
+Parágrafo único.O regime de fiscalização de que trata o “caput” deste artigo será definido em ato do Poder Executivo.
 CAPÍTULO II
 DAS DISPOSIÇÕES ESPECIAIS
 Seção I
@@ -2655,7 +2655,7 @@ Do Ajuste Fiscal
 Art. 279.Fica o Fiscal da Fazenda Municipal autorizado a proceder, nos exercícios objeto da ação fiscal, ao ajuste dos períodos em que constatar a
 falta de recolhimento de determinado tributo, no todo ou em parte, com outros períodos anteriores em que o recolhimento foi superior ao devido,
 referente ao mesmo tributo, conforme estabelecido pelo Poder Executivo.
-§ 1º.A autorização prevista no ―caput‖ deste artigo é extensiva ao sujeito passivo, desde que não tenha havido a caducidade do direito à restituição
+§ 1º.A autorização prevista no “caput” deste artigo é extensiva ao sujeito passivo, desde que não tenha havido a caducidade do direito à restituição
 do tributo recolhido a maior, ficando o ajuste sujeito a ulterior homologação pelo Fiscal da Fazenda Municipal.
 § 2º.O sujeito passivo emitente de Nota Fiscal de Serviço Eletrônica – NFS-e fica autorizado a proceder ao ajuste fiscal, previsto no parágrafo
 anterior, relativamente aos créditos gerados dentro do Sistema da NFS-e.
@@ -2746,7 +2746,7 @@ compensado ou qualquer outra forma de composição, conforme o caso, nos autos d
 § 3º.O Poder Executivo está autorizado a definir outros casos em que o requerimento para pagamentos de tributos será dispensado.
 Art. 292.Quando do parcelamento de débito pertinente ao Imposto sobre a Transmissão de Bens Imóveis Inter-Vivos – ITBI, somente será lavrado
 ou registrado o instrumento, termo ou escritura, conforme o caso, após o pagamento de todo o parcelamento.
-Parágrafo único.A inobservância do disposto no ―caput‖ deste artigo sujeita o infrator a penalidade de 100% (cem por cento) do valor do imposto
+Parágrafo único.A inobservância do disposto no “caput” deste artigo sujeita o infrator a penalidade de 100% (cem por cento) do valor do imposto
 devido.
 CAPÍTULO IV
 DA ATUALIZAÇÃO E DOS JUROS DE MORA
@@ -2754,7 +2754,7 @@ Seção I
 Da Atualização
 Art. 293.Quando não recolhidos nos prazos legais, os débitos para com a Fazenda Pública Municipal serão atualizados mensalmente, constituindo
 período inicial o mês em que a obrigação deveria ter sido paga.
-§ 1º.Excetuam-se do disposto no ―caput‖ deste artigo os débitos relacionados com o Imposto sobre Serviços – ISS, cuja atualização será efetuada
+§ 1º.Excetuam-se do disposto no “caput” deste artigo os débitos relacionados com o Imposto sobre Serviços – ISS, cuja atualização será efetuada
 diariamente até a data do recolhimento, constituindo período inicial o dia do vencimento.
 § 2º.A atualização monetária a que se refere este artigo far-se-á de acordo com os índices de variação nominal estabelecidos na legislação federal.
 Art. 294.As multas de mora e por infração serão aplicadas sobre o valor do débito devidamente atualizado.
@@ -3126,7 +3126,7 @@ Chefe do Poder Executivo autorizado a proceder à atualização mediante decreto
 Art. 353.A Taxa deReposição de pavimentação em paralelepípedo ou asfáltica quando realizada a abertura de via pública para quaisquer finalidades,
 será cobrada de acordo com o valor de m2, constante Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil - SINAPI, ou outro que
 o suceder.
-Art. 354.Esta Lei entrará em vigor na data de sua publicação, respeitando, no que couber, o disposto no art. 150, inciso III, alíneas ―b‖ e ―c‖ da
+Art. 354.Esta Lei entrará em vigor na data de sua publicação, respeitando, no que couber, o disposto no art. 150, inciso III, alíneas “b” e “c” da
 Constituição Federal.
 Art. 355.Ficam revogadas as LeisMunicipal nº 516/2018e 573/2021, e suas alterações, a partir da vigência desta Lei Complementar.
 Gabinete do Prefeito doMunicípio de Frei Miguelinho, Estado de Pernambuco, em 11 de maio 2026.
@@ -3247,7 +3247,7 @@ Rua Jose Estanislau
 Rua Jose Ferreira de Melo
 Rua Manoel Antônio Gomes
 Rua Murilo Manoel de Moura
-Rua Olho D‘agua
+Rua Olho D’agua
 Rua Padre Cicero
 Rua Padre Tejo
 Rua Palmares
@@ -4521,7 +4521,7 @@ Anúncio escrito em veículos destinados exclusivamente a publicidade, por veíc
 Anúncios colocados em campos de esportes, clubes, associações, qualquer que seja o sistema de colocação, desde que visíveis de quaisquer vias ou
 logradouros públicos, inclusive as rodovias, estradas e caminhos municipais. Por matéria anunciada e por ano.
 100
-Anúncio por meio de ―outdoor‖ e congêneres por unidade e por ano.
+Anúncio por meio de “outdoor” e congêneres por unidade e por ano.
 500
 Anúncio por meio de luminosos inanimado:
 Acoplados a relógios e/ou termômetros, por unidade e por ano.

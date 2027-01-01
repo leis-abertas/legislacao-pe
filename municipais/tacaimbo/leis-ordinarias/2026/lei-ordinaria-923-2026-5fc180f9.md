@@ -97,7 +97,7 @@ Art. 9° O auxílio à mulher vítima de violência, deve ser prestado pelo
 estabelecimento de lazer mediante serviços de prevenção e de suporte,
 através das seguintes diretrizes:
 - Divulgação em lugar público, visível e de ampla circulação a sua
-adesão com o selo "Aqui Consentimento é Lei‖, devendo ser afi ados
+adesão com o selo "Aqui Consentimento é Lei”, devendo ser afi ados
 cartazes nos espaços informando acerca da disponibilidade do
 estabelecimento de prestar auxílio à mulher que se sinta em situação
 de risco ou que tenha sofrido uma violência;
@@ -155,11 +155,11 @@ desta Lei, devendo necessariamente, cumprir a diretriz de passar por
 treinamento e formação em prevenção e combate à violência sexual
 contra as mulheres.
 Parágrafo único. Ao aderir ao protocolo de que trata esta Lei, os
-estabelecimentos poderão afi ar cartazes com o selo ―Consentimento
-aqui é Lei‖, de forma a indicar lugares seguros para mulheres,
+estabelecimentos poderão afi ar cartazes com o selo “Consentimento
+aqui é Lei”, de forma a indicar lugares seguros para mulheres,
 podendo inclusive, utilizá-lo em suas peças publicitárias.
 Art. 11. A Prefeitura fica autorizada a criar e manter um cadastro a
-ser denominado "Consentimento aqui é Lei‖, que reunirá a listagem
+ser denominado "Consentimento aqui é Lei”, que reunirá a listagem
 de estabelecimentos que aderiram ao referido protocolo, podendo
 estes serem divulgados anualmente para conhecimento da população e
 ciência daqueles que assumirem o presente compromisso.

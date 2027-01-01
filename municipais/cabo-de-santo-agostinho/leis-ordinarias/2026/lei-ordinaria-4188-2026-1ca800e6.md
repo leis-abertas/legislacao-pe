@@ -20,8 +20,8 @@ LEI Nº 4.188, DE 19 DE MARÇO DE 2026
 
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei ecorrente do Projeto de Lei nº 030/2026, originário do
+“Lei ecorrente do Projeto de Lei nº 030/2026, originário do
 Anteprojeto de Lei nº 004/2026, de autoria do Poder Executivo, do
-Muni pio C o e S nto A ostin o‖
+Muni pio C o e S nto A ostin o”
 Publicado por:
 Ester Martins da Silva

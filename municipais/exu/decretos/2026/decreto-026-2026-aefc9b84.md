@@ -66,9 +66,9 @@ DECRETA:
 Art. 1º – Fica convocada a 8ª Conferência Municipal de Saúde de
 Exu-PE (Etapa Municipal), a realizar-se no dia 1º de julho de 2026, às
 7:30, no Auditório do Colégio Municipal em Tempo Integral Bárbara
-de Alencar, sob o tema central: ―SAÚDE, DEMOCRACIA,
+de Alencar, sob o tema central: “SAÚDE, DEMOCRACIA,
 SOBERANIA E SUS: CUIDAR DO POVO É CUIDAR DO
-BRASIL‖.
+BRASIL”.
 Art. 2º – A 8ª Conferência Municipal de Saúde de Exu-PE (Etapa
 Municipal) será organizada pelo Conselho Municipal de Saúde, em
 parceria com a Secretaria Municipal de Saúde, e terá como Presidente

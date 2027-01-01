@@ -27,7 +27,7 @@ dispõe o § 2º, do Artigo 41, da Lei Orgânica do Município, promulga
 a seguinte Emenda:
 Art. 1º O Inciso I e o §1º, do Artigo 17, da Lei Orgânica Municipal de
 Garanhuns, passam a ter a seguinte redação:
-―Art. 17 ......................Omissis.............................
+“Art. 17 ......................Omissis.............................
 
 ADRIANA PEREIRA DANTAS CARVALHO
 Presidente da AESGA

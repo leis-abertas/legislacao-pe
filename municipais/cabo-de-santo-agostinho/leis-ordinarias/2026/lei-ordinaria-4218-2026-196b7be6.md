@@ -31,8 +31,8 @@ neste Município.
 O Prefeito do Município do Cabo de Santo Agostinho, Faço saber
 que a Câmara Municipal aprova e eu sanciono a seguinte Lei:
 Art. 1º Fica instituído, no âmbito do município do Cabo de Santo
-Agostinho, o ―Programa Municipal de Atenção Odontológica às
-Vítimas de Violência Doméstica – Sorriso de Esperança‖, com a
+Agostinho, o “Programa Municipal de Atenção Odontológica às
+Vítimas de Violência Doméstica – Sorriso de Esperança”, com a
 finalidade de implementar, ampliar e garantir o acesso à reconstrução
 dentária e ao acompanhamento de saúde bucal às mulheres vítimas de
 violência doméstica e familiar.
@@ -78,8 +78,8 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei - PLS nº 012/2026 de autoria da
+“Lei decorrente do Projeto de Lei - PLS nº 012/2026 de autoria da
 ilustre Vereadora Laura Karoline Monteiro da Silva (Karol), do
-Município Cabo de Santo Agostinho‖.
+Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

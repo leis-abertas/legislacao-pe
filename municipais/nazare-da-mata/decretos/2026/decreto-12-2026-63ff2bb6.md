@@ -261,8 +261,8 @@ inferior ao pleiteado, comunicará formalmente ao servidor e à sua
 Chefia Imediata, e registrará os dias não homologados como faltas
 injustificadas, para os devidos fins legais.
 
-―(...) comércio varejista de combustíveis automotores com capacidade
-de armazenamento de 75m³ (...)‖
+“(...) comércio varejista de combustíveis automotores com capacidade
+de armazenamento de 75m³ (...)”
 
 Art. 15. A eventual divergência entre o parecer do profissional
 assistente do servidor e a decisão da Junta Médica Oficial será
@@ -272,8 +272,8 @@ incapacidade do servidor para o exercício de suas funções públicas, e
 não questionar o diagnóstico ou o tratamento proposto pelo médico
 particular.
 
-―(...) comércio varejista de combustíveis automotores com capacidade
-de armazenamento de 90m³ (...)‖
+“(...) comércio varejista de combustíveis automotores com capacidade
+de armazenamento de 90m³ (...)”
 
 Art.16. A validade do atestado médico será sustada quando for
 comprovado o exercício de alguma atividade laborativa, pública ou

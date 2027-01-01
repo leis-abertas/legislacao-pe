@@ -25,9 +25,9 @@ No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
 Art. 1º Fica alterado o caput, do art. 1º, da Lei Municipal nº 2.541, de
-21 de julho de 2022, que ―Institui o Programa Municipal de Ensino
+21 de julho de 2022, que “Institui o Programa Municipal de Ensino
 Superior para Todos – PROMESP GOIANA –, e dá outras
-providências‖, o qual passa a ter a seguinte redação:
+providências”, o qual passa a ter a seguinte redação:
 Art. 1º Fica instituído, de forma permanente, o Programa
 Municipal de Ensino Superior para Todos – PROMESP – a ser
 custeado pelo Município de Goiana e executado pela Autarquia

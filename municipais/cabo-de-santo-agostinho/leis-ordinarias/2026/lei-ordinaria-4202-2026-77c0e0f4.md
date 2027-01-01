@@ -27,12 +27,12 @@ disposições da Lei 2.467 de 11 de dezembro de 2008 e da Lei nº 2.610
 de 29 de dezembro de 2010 que dispõem sobre a reorganização da
 estrutura administrativa da Prefeitura do Cabo de Santo Agostinho.
 
-INSTITUI O ―PROGRAMA MUNICIPAL DE
+INSTITUI O “PROGRAMA MUNICIPAL DE
 VALORIZAÇÃO DAS BANDAS MARCIAIS,
-FANFARRAS E CORPORAÇÕES MUSICAIS‖ DO
+FANFARRAS E CORPORAÇÕES MUSICAIS” DO
 CABO DE SANTO AGOSTINHO, E CRIA O
-―FESTIVAL MUNICIPAL DE BANDAS E
-FANFARRAS‖, E PROVIDÊNCIAS
+“FESTIVAL MUNICIPAL DE BANDAS E
+FANFARRAS”, E PROVIDÊNCIAS
 O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:

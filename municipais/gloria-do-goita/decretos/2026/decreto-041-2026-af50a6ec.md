@@ -80,8 +80,8 @@ região seca é: Estação G2-AVENCAS, 260640802A, 9.2 mm;
 fevereiro 90 mm; março 53,4 mm; abril 154,8; maio 225,8 e junho até
 o dia 15 o acumulado foi 12 mm, o mês que é historicamente o mais
 q
-―
-‖
+“
+”
 resultado muito ruim. Ainda a má distribuição dessas chuvas já
 representa queda brusca na produção de milho da região e tem
 culturas muito afetadas e que ainda terá seus dados levantados pela

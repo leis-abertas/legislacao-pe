@@ -37,8 +37,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Prefeito
 Chancelas:
 
-―Lei decorrente do Projeto de Lei nº 005/2026, de autoria do Vereador
+“Lei decorrente do Projeto de Lei nº 005/2026, de autoria do Vereador
 José Rodrigues da Silva Neto (Rodrigo Neto), do Município Cabo de
-Santo Agostinho‖.
+Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

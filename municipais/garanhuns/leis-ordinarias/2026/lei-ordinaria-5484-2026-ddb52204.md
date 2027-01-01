@@ -24,7 +24,7 @@ providências.
 O PREFEITO MUNICIPAL DE GARANHUNS, Estado de
 Pernambuco, no uso das atribuições legais, faço saber que a Câmara
 dos Vereadores aprovou e eu sanciono a seguinte Lei:
-Art. 1º Fica instituído o ―Dia Municipal da Cavalgada‖, a ser
+Art. 1º Fica instituído o “Dia Municipal da Cavalgada”, a ser
 comemorado anualmente no dia 13 de junho, passando a integrar o
 Calendário Oficial de Eventos do Município de Garanhuns.
 Art. 2º O Dia Municipal da Cavalgada tem por finalidade:
@@ -54,7 +54,7 @@ animal, à segurança pública, à saúde e ao meio ambiente.
 
 Objeto: O presente contrato tem por objeto a prestação de serviços
 artísticos pela CONTRATADA, consistentes na realização de
-apresentação musical da ―BLOCO COMPOSITORES E FOLIOES‖
+apresentação musical da “BLOCO COMPOSITORES E FOLIOES”
 durante o 34º Festival de Inverno de Garanhuns - FIG 2026, no trajeto
 compreendido entre o Relógio de Flores e o Parque Euclides Dourado,
 no dia 19 de julho de 2026, com início previsto a partir das 16h, no

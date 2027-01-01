@@ -38,8 +38,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei e orrente o Pro eto e Lei nº 220/2025, e utori
+“Lei e orrente o Pro eto e Lei nº 220/2025, e utori
 vereadora Maria Tereza Claudino de Araújo Silva (Tereza), do
-Muni pio C o e S nto A ostin o‖
+Muni pio C o e S nto A ostin o”
 Publicado por:
 Ester Martins da Silva

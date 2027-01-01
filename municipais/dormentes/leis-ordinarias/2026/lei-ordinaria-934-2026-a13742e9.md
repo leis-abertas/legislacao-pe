@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI N.º 934, DE 18 DE MAIO DE 2026
 Ementa: Abre créditos adicionais especial junto ao
-Orçamento Municipal e dá outras providências‖.
+Orçamento Municipal e dá outras providências”.
 A PREFEITA DO MUNICÍPIO DE DORMENTES/PE, ESTADO
 DE PERNAMBUCO, faz saber que a Câmara de Vereadores aprovou
 e ela sanciona a seguinte Lei:

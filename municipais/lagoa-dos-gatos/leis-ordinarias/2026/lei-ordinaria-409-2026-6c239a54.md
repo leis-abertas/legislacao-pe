@@ -136,7 +136,7 @@ baixa renda, o serviço público de esgotamento sanitário, realizado
 diretamente pelo titular ou por concessionário, inclui conjuntos
 sanitários para as residências e solução para a destinação de efluentes,
 quando inexistentes, assegurada compatibilidade com as diretrizes da
-política municipal de regularização fundiária.‖
+política municipal de regularização fundiária.”
 Art. 2º.Os recursos hídricos não integram os serviços de saneamento
 básico.
 
@@ -188,7 +188,7 @@ ganhos de escala e à garantia da universalização e da viabilidade
 técnica e econômico-financeira dos serviços;
 
 XVI - prestação concomitante dos serviços de abastecimento de água
-e de esgotamento sanitário.‖
+e de esgotamento sanitário.”
 CAPÍTULO II
 DO INTERESSE LOCAL
 

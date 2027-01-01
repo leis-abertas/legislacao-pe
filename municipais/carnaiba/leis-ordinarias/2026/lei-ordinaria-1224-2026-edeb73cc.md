@@ -309,7 +309,7 @@ numeração sequencial crescente e anual própria, permitida a
 transposição, remanejamento e transferências dos recursos de uma
 categoria de programação para outra ou de um órgão para outro.
 § 1º - Consideram-se recursos para efeito de abertura de créditos
-especiais e suplementares, autorizados na forma do ―caput‖ deste
+especiais e suplementares, autorizados na forma do “caput” deste
 artigo, desde que não comprometidos, os seguintes:
 I – O superávit financeiro apurado em balanço patrimonial do
 exercício anterior;

@@ -101,7 +101,7 @@ com Organizações da Sociedade Civil de Interesse Público com
 qualificação técnica e expertise comprovada para realizar
 investigações, levantamentos, estudos de viabilidade, modelagem
 licitatória e contratual de projetos de Parceria Público-Privada e
-Concessões, nos termos do art. 2º, inciso VIII, alínea ―a‖, da Lei
+Concessões, nos termos do art. 2º, inciso VIII, alínea “a”, da Lei
 Federal nº 13.019/14; e art. 21 da Lei Federal nº 8.987/95;
 II - contratar consultoria externa para a estruturação dos processos de
 parcerias e outras medidas de desestatização, além daqueles previstos
@@ -164,7 +164,7 @@ destinação final ambientalmente adequada dos resíduos sólidos
 domiciliares e dos resíduos de limpeza urbana;
 e) outros serviços ou infraestruturas, desde que seja demonstrada a
 vantajosidade do modelo de Parceria Público-Privada;
-§ 1º Os contratos de PPP‘s não excluirão a participação do Poder
+§ 1º Os contratos de PPP’s não excluirão a participação do Poder
 Legislativo e/ou das Agências Reguladoras, do controle social das
 tarifas.
 § 2º Os contratos de parceria público-privada deverão prever que, no
@@ -554,7 +554,7 @@ envelopes;
 II - o julgamento poderá adotar como critérios:
 a) menor valor da contraprestação a ser paga pela Administração
 Pública;
-b) melhor proposta técnica combinado com o critério da alínea ―a‖, de
+b) melhor proposta técnica combinado com o critério da alínea “a”, de
 acordo com os pesos estabelecidos no edital.
 Art. 38. A licitação para Concessão Plena de serviços públicos,
 precedida ou não da execução de obra pública, obedecerá,

@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.560, DE 29 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 1.560, DE 29 DE ABRIL DE 2026.
-EMENTA: ―Dispõe sobre o pagamento direto de
+EMENTA: “Dispõe sobre o pagamento direto de
 honorários advocatícios a advogados em processos
 administrativos da Prefeitura Municipal Glória do
 Goitá.”

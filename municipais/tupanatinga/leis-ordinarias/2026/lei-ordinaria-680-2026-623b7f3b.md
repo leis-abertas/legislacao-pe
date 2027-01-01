@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 680, DE 23 DE JUNHO DE 2026
 
 LEI MUNICIPAL Nº 680, DE 23 DE JUNHO DE 2026
-―Altera o §1°, do art. 68, da Lei Municipal n°
-596/2023 e dá outras providências.‖
+“Altera o §1°, do art. 68, da Lei Municipal n°
+596/2023 e dá outras providências.”
 O PREFEITO DO MUNICÍPIO DE TUPANATINGA, Estado de
 Pernambuco, no uso das atribuições que lhe são conferidas pelo
 disposto no artigo 66, inciso III, da Lei Orgânica Municipal, faço

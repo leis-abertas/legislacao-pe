@@ -52,11 +52,11 @@ www.diariomunicipal.com.br/amupe
 76
 
 Pernambuco , 23 de Junho de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4124
-―Art. 1º. Fica instituído o Auxílio Deslocamento aos docentes dos
+“Art. 1º. Fica instituído o Auxílio Deslocamento aos docentes dos
 Cursos de Pós-Graduação oferecidos pela Autarquia do Ensino
 Superior de Garanhuns – AESGA, bem como aos professores
 convidados e palestrantes, que residam a mais de 90 km da sede da
-AESGA.‖
+AESGA.”
 Art. 2º As despesas decorrentes desta Lei correrão por conta de
 dotações orçamentárias próprias.
 Art. 3º Esta Lei entra em vigor na data de sua publicação.

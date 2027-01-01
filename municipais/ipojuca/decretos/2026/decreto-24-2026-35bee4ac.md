@@ -39,7 +39,7 @@ disponibilização dos referidos veículos, com ou sem condutor, ficando
 vedada, ainda, a circulação dos referidos veículos nas rotas oficiais de
 Buggy Turismo definidas no Decreto nº 09/2026, mesmo que quando
 do uso particular, por serem aquelas exclusivas dos permissionários
-integrantes do sistema único dos bugueiros.‖ (NR)
+integrantes do sistema único dos bugueiros.” (NR)
 Art. 2º Permanecem inalteradas as demais disposições constantes no
 Decreto nº 119, de 30 de outubro de 2025.
 Art. 3º Este Decreto entra em vigor na data de sua publicação.

@@ -21,11 +21,11 @@ LEI COMPLEMENTAR Nº 038/ 2026
 Parágrafo único. Na hipótese de alteração que implique majoração da
 Contribuição para Custeio do Serviço de Iluminação Pública, deverão
 ser observadas as anterioridades anuais e nonagesimal previstas no art.
-150, inciso III, alíneas ―b‖ e ―c‖, da Constituição Federal, aplicáveis
-por força do art. 149-A da Constituição Federal.‖
+150, inciso III, alíneas “b” e “c”, da Constituição Federal, aplicáveis
+por força do art. 149-A da Constituição Federal.”
 Art. 2º - Fica alterado o §5º do art. 10º da Lei nº 4.035 de 20 de
 novembro de 2015, que passa a vigorar com a seguinte redação:
-―§ 5º O repasse da integralidade do valor da CIP arrecadado,
+“§ 5º O repasse da integralidade do valor da CIP arrecadado,
 previsto no parágrafo anterior, será de responsabilidade da
 Concessionária e deverá ser procedido no prazo de até 5 (cinco) dias
 úteis à conta vinculada junto à instituição financeira indicada pelo
@@ -37,7 +37,7 @@ parte da concessionária, de valores referentes ao pagamento da
 energia fornecida para a iluminação pública e/ou referentes à
 remuneração dos custos de arrecadação e de débitos que,
 eventualmente, o Município tenha ou venha a ter com a
-concessionária, relativos aos serviços acima mencionados.‖
+concessionária, relativos aos serviços acima mencionados.”
 Art. 3º - Esta Lei entra em vigor na data de sua publicação.
 Gabinete do Prefeito, 11 de junho de 2026.
 PAULO ROBERTO LEITE DE ARRUDA

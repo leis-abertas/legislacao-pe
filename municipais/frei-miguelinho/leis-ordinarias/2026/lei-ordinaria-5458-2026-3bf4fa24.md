@@ -37,7 +37,7 @@ legislação vigente, em especial as disposições da Lei Complementar
 n° 101, de 04 de maio de 2000.
 Art. 2º. Fica o Poder Executivo autorizado a vincular, como
 contragarantia à garantia da União, à operação de crédito de que trata
-esta lei, em caráter irrevogável e irretratável, a modo ―pro solvendo‖,
+esta lei, em caráter irrevogável e irretratável, a modo “pro solvendo”,
 as receitas discriminadas no § 4º do art. 167 da Constituição Federal,
 no que couber, bem como outras garantias admitidas em direito.
 Art. 3º. Os recursos provenientes da operação de crédito a que se

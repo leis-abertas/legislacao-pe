@@ -52,7 +52,7 @@ Rodrigues Torres, e dá outras providências.
 O PREFEITO DO MUNICÍPIO DE BELO JARDIM, no uso das
 atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei. Art. 1º Fica
-oficialmente denominada de ―Avenida Júlia Rodrigues Torres‖ a via
+oficialmente denominada de “Avenida Júlia Rodrigues Torres” a via
 pública localizada neste Município, assim popularmente conhecida há
 longo tempo pela comunidade local. Art. 2º A presente Lei tem por
 finalidade regularizar e formalizar a denominação do referido

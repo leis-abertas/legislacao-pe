@@ -25,24 +25,24 @@ Proteção e Defesa do Consumidor - CONDECON e o
 Fundo Municipal de Proteção e Defesa do
 Consumidor - FMDC e dá outras providências.
 
-§1º Ao tomarem posse, os ―Vereadores Mirins‖ da ―Câmara Jovem‖
-prestarão o seguinte compromisso: ―PROMETO EXERCER COM
+§1º Ao tomarem posse, os “Vereadores Mirins” da “Câmara Jovem”
+prestarão o seguinte compromisso: “PROMETO EXERCER COM
 DEDICAÇÃO E LEALDADE O MEU MANDATO RESPEITANDO
-A LEI E PROMOVENDO O BEM GERAL DO MUNICIPIO‖.
-§ 2º Os trabalhos da ―Câmara Jovem‖ serão dirigidos por uma Mesa
-Diretora, eleita pelos pr prios ―Vereadores Mirins‖, composta por
+A LEI E PROMOVENDO O BEM GERAL DO MUNICIPIO”.
+§ 2º Os trabalhos da “Câmara Jovem” serão dirigidos por uma Mesa
+Diretora, eleita pelos pr prios “Vereadores Mirins”, composta por
 Presidente, Vice-Presidente, 1º e 2º Secretários.
 § 3º A legislatura terá duração de 01 (um) ano, sendo que serão
 realizadas sessões em datas e horários estabelecidos pela Mesa
 Diretora da Câmara Municipal através de portaria.
-§ 4º A diplomação, seguida da posse dos ―Vereadores Mirins‖,
-ocorrerá na primeira sessão da ―Câmara Jovem‖, em data e horário
+§ 4º A diplomação, seguida da posse dos “Vereadores Mirins”,
+ocorrerá na primeira sessão da “Câmara Jovem”, em data e horário
 estabelecido pela Mesa Diretora da Câmara Municipal por portaria.
-§ 5º Os trabalhos das sessões da ―Câmara Jovem‖, seguirão a mesma
+§ 5º Os trabalhos das sessões da “Câmara Jovem”, seguirão a mesma
 tramitação prevista no Regimento Interno da Câmara Municipal de
 Ipojuca.
 Art. 7º A Mesa Diretora da Câmara Municipal, mediante ato de sua
-competência, normatizará a consecução da ―Câmara Jovem‖, o qual
+competência, normatizará a consecução da “Câmara Jovem”, o qual
 conterá os seguintes requisitos:
 
 O PREFEITO DO MUNICÍPIO DO IPOJUCA, Estado de

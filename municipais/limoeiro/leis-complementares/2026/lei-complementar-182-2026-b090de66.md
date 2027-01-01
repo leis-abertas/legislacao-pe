@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI COMPLEMENTAR Nº 182/ 2026
 
 LEI COMPLEMENTAR Nº 182/ 2026
-EMENTA: ―Revoga os incisos V e VI, do art. 175, da
+EMENTA: “Revoga os incisos V e VI, do art. 175, da
 Lei Complementar nº 109/2017 (Código Tributário
 Municipal) e dá outras providências.”
 O PREFEITO DO MUNICÍPIO DE LIMOEIRO, ESTADO DE

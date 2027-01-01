@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 DECRETO N°. 016/2026.
 EMENTA: Regulamenta as atividades públicas
-durante a tradicional ―Festa de Agosto‖ no Distrito
+durante a tradicional “Festa de Agosto” no Distrito
 Três Umbuzeiros e dá outras providências.
 
 Art. 1º - Fica instituído o Programa de Vacinação nas Escolas para os
@@ -44,8 +44,8 @@ www.diariomunicipal.com.br/amupe
 Pernambuco , 07 de Agosto de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
 especialmente aquelas prevista em seus artigos 76, 117, 118, 135, 153,
 154, 174, 175, 231, 232;
-CONSIDERANDO, também, a realização da tradicional ―Festa de
-Agosto‖ no Distrito de Três Umbuzeiros, que ocorrerá no período
+CONSIDERANDO, também, a realização da tradicional “Festa de
+Agosto” no Distrito de Três Umbuzeiros, que ocorrerá no período
 compreendido entre 07 a 10 de agosto de 2026, em via pública no
 Distrito Três Umbuzeiros, neste Município de Solidão.
 
@@ -65,7 +65,7 @@ públicas, barracas, bares, lanchonetes e congêneres no cadastro de
 fornecedores e prestadores de serviços, o qual deverá ser feito na
 forma presencial junto ao Setor de Tributos da Prefeitura Municipal
 de Solidão, referente à prestação de serviços durante a tradicional
-―Festa de Agosto‖ no Distrito Três Umbuzeiros, que ocorrerá no
+“Festa de Agosto” no Distrito Três Umbuzeiros, que ocorrerá no
 período compreendido entre 06 a 09 de agosto de 2026, com
 pagamento do valor da inscrição no cadastro de fornecedores de R$
 100,88 (cem reais e oitenta e oito centavos), conforme a Tabela II,

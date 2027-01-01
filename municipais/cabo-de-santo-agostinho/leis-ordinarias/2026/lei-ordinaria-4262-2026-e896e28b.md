@@ -99,8 +99,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLÁVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei - PLS nº 73/2026 de autoria do
+“Lei decorrente do Projeto de Lei - PLS nº 73/2026 de autoria do
 Vereador Mário Anderson da Silva Barreto (Anderson Bocão), do
-Município do Cabo de Santo Agostinho‖.
+Município do Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N.º 1.757, DE 19 DE FEVEREIRO DE 2026.
 
 LEI MUNICIPAL N.º 1.757, DE 19 DE FEVEREIRO DE 2026.
-―Fixa os vencimentos dos Agentes Comunitários de
+“Fixa os vencimentos dos Agentes Comunitários de
 Saúde e dos Agentes de Combate às Endemias para o
 ano de 2026 e dá outras providências.”
 O PREFEITO DO MUNICÍPIO DE AGRESTINA, Estado de

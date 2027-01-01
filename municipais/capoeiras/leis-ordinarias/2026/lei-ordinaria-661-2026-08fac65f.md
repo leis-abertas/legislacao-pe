@@ -17,17 +17,17 @@ baixado_em: 2026-10-15
 # LEI Nº 661/2026
 
 LEI Nº 661/2026
-―Fixa o valor da remuneração dos Conselheiros
-Tutelares e dá outras providências‖.
+“Fixa o valor da remuneração dos Conselheiros
+Tutelares e dá outras providências”.
 O Prefeito do Município de Capoeiras, Estado de Pernambuco, no uso
 de suas atribuições legais, definidas na Lei Orgânica Municipal, faço
 
 GABINETE DO PREFEITO
 LEI Nº 662/2026
-―Dispõe sobre a regulamentação da metodologia de
+“Dispõe sobre a regulamentação da metodologia de
 cofinanciamento federal da Atenção Primária à Saúde
 (APS) no âmbito do Município de Capoeiras, Estado
-de Pernambuco, e dá outras providências.‖
+de Pernambuco, e dá outras providências.”
 O Prefeito do Município de Capoeiras, Estado de Pernambuco, no
 uso de suas atribuições legais, definidas na Lei Orgânica Municipal,
 faço saber que a Câmara de Vereadores aprovou e eu sanciono a

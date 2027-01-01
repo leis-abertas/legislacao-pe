@@ -32,7 +32,7 @@ seguinte Lei:
 CAPÍTULO I
 DISPOSIÇÕES GERAIS
 Art. 1º Fica instituído o Programa de Regularização Fiscal 2026
-(REFIS 2026), denominado ―Fique em Dia‖, destinado a promover a
+(REFIS 2026), denominado “Fique em Dia”, destinado a promover a
 regularização dos débitos, decorrentes de créditos tributários e não
 tributários, constituídos ou não, inclusive os inscritos em Dívida
 Ativa, ainda que em fase de execução fiscal já ajuizada, ou que
@@ -89,7 +89,7 @@ eventuais impugnações, defesas e recursos interpostos no âmbito
 administrativo.
 § 1º A desistência de eventuais ações ou embargos à execução fiscal,
 será realizada por meio de requerimento de extinção do respectivo
-processo com resolução de mérito, nos termos da alínea ―c‖ do inciso
+processo com resolução de mérito, nos termos da alínea “c” do inciso
 III do caput do art. 487 da Lei nº 13.105, de 16 de março de 2015 –
 Código de Processo Civil, além da comprovação de recolhimento de
 ônus da sucumbência porventura devidos.

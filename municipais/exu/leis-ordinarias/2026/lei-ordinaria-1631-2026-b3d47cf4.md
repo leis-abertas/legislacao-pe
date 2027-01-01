@@ -65,12 +65,12 @@ realizada no dia 25 de junho de 2026, e eu SANCIONO e
 PROMULGO a seguinte lei:
 Art. 1º - O artigo 1º da Lei Municipal nº 1.388, de 29 de dezembro de
 2021, passa a vigorar com a seguinte redação:
-―Art. 1º A frota de veículos próprios do Município de Exu ou de
+“Art. 1º A frota de veículos próprios do Município de Exu ou de
 particulares que prestem serviços de transporte escolar para alunos da
 rede municipal de ensino ou transporte universitário deverá possuir
 idade máxima de até 20 (vinte) anos de fabricação, desde que
 atendidas integralmente as exigências de segurança, conservação,
-conforto e adequação previstas na legislação de tr nsito vigente.‖
+conforto e adequação previstas na legislação de tr nsito vigente.”
 §1º A ampliação do limite de idade prevista no caput não afasta a
 obrigatoriedade de cumprimento das normas estabelecidas pelo
 Código de Trânsito Brasileiro, resoluções do CONTRAN e demais

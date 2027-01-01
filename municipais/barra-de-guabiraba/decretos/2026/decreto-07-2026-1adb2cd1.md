@@ -1443,7 +1443,7 @@ imposto de renda, obedecidos os seguintes limites:
 – observar, quando do desempenho de suas atribuições, o Princípio da
 Prioridade Absoluta à Criança e ao Adolescente, conforme previsto no
 disposto contido no caput do artigo 227, da Constituição Federal de
-1988 e no caput e na alínea ―b‖ do parágrafo único do artigo 4º da Lei
+1988 e no caput e na alínea “b” do parágrafo único do artigo 4º da Lei
 Federal n° 8.069, de 1990 – Estatuto da Criança e do Adolescente;
 
 - 6% (seis por cento) do imposto sobre a renda apurado pelas pessoas

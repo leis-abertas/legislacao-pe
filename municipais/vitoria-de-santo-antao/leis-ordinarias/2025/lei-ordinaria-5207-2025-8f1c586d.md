@@ -179,7 +179,7 @@ Art. 17 - O Poder Executivo poderá instituir incentivos fiscais para
 empresas inovadoras, incluindo:
 I – redução de ISS e IPTU;
 II – prioridade em editais e compras públicas;
-III – certificação ―Startup Reconhecida de Vitória de Santo Antão‖;
+III – certificação “Startup Reconhecida de Vitória de Santo Antão”;
 IV – programas de retenção e formação de talentos;
 V – acesso preferencial a espaços públicos de inovação.
 CAPÍTULO VIII

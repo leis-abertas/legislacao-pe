@@ -30,7 +30,7 @@ Municipal de Nazaré da Mata aprovou e, por meio deste, sanciono
 a seguinte lei:
 Art. 1º - O §1º do art. 1º da Lei Municipal nº 318/2015 passa a
 vigorar com a seguinte redação:
-―Art. 1º. (...)
+“Art. 1º. (...)
 §1º A Procuradoria Municipal do Município de Nazaré da Mata/PE
 integra a advocacia pública, na forma da lei processual civil e da
 Emenda nº 01/2018 à Lei Orgânica do Município, sendo composta do
@@ -45,10 +45,10 @@ II - Ao Procurador Jurídico e ao Procurador Municipal compete a
 representação judicial do ente municipal em todas as esferas do Poder
 Judiciário, sendo tal representação exercida de forma judicial e
 extrajudicial, independentemente de procuração do ente público, de
-suas autarquias ou fundações públicas.‖
+suas autarquias ou fundações públicas.”
 Art. 2º - Os incisos I, IV, IX, X, XVIII e XX do art. 6º da Lei
 Municipal nº 318/2015 passam a vigorar com as seguintes redações:
-―Art. 6º.
+“Art. 6º.
 (...)
 I – a representação judicial e extrajudicial do Município de Nazaré da
 Mata/PE, de suas autarquias e fundações públicas, podendo receber
@@ -93,7 +93,7 @@ observado o disposto na Emenda nº 01/2018 à Lei Orgânica do
 Município, que dispõe sobre a Procuradoria Municipal.
 Art. 3º - O inciso VII do art. 7º da Lei Municipal nº 318/2015 passa a
 vigorar com a seguinte redação:
-―Art. 7º.
+“Art. 7º.
 (...)
 
 Art. 17. A Procuradoria-Geral do Município será dirigida pelo
@@ -183,7 +183,7 @@ constitucionais aplicáveis e o teto remuneratório previsto no art. 37,
 inciso XI, da Constituição Federal.
 § 8º - As despesas decorrentes da execução desta Lei correrão por
 conta das dotações orçamentárias próprias consignadas no orçamento
-vigente, suplementadas se necessário.‖
+vigente, suplementadas se necessário.”
 
 "Art. 12. O Procurador Jurídico e o Procurador Municipal são
 autônomos e independentes entre si, podendo atuar individual ou em
@@ -191,7 +191,7 @@ conjunto nas esferas administrativa ou judicial na defesa dos
 interesses do Município de Nazaré da Mata/PE, de suas autarquias,
 fundações e demais órgãos da Administração Municipal Direta, nos
 termos do que preconiza a Emenda nº 01/2018 à Lei Orgânica do
-Município de Nazaré da Mata/PE.‖
+Município de Nazaré da Mata/PE.”
 
 Art. 18. Compete ao Procurador-Geral do Município a chefia, a
 direção e a organização da Procuradoria-Geral do Município, podendo
@@ -227,7 +227,7 @@ VII – exercer outras atribuições compatíveis com a natureza do cargo.
 Parágrafo único - É vedada a substituição integral e permanente das
 atribuições típicas dos Procuradores efetivos pelo ocupante do cargo
 de Procurador-Geral do Município quando este não integrar a
-carreira.‖
+carreira.”
 Art. 6º. As referências feitas à Emenda à Lei Orgânica Municipal nº
 01/2015 no texto da Lei nº 318/2015 e em suas alterações posteriores
 consideram-se, para todos os efeitos legais, feitas à Emenda à Lei

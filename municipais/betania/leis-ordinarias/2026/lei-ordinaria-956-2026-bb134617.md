@@ -31,7 +31,7 @@ Administração Pública de Betânia, a partir de 1º de janeiro de 2026,
 será de R$ 1.621,00 (mil seiscentos e vinte e um reais), nos termos do
 Decreto n° 12.797, de 23 de dezembro de 2025, da Presidência da
 República.
-§ 1º - Em virtude do disposto no ―caput‖, o valor diário do
+§ 1º - Em virtude do disposto no “caput”, o valor diário do
 vencimento básico para os servidores da Administração Pública
 Municipal corresponderá a R$ 54,04 (cinquenta e quatro reais e quatro
 centavos) e o valor horário, a R$ 7,37 (sete reais e trinta e sete
@@ -51,7 +51,7 @@ APOSENTADORIA POR IDADE
 DE PESSOA COM
 DEFICIÊNCIA, com proventos proporcionais a servidora, ROSELY
 CLARICE DE VASCONCELOS REGIS, matrícula 0.0002480.2,
-antes adotado, no cargo de ‗AUXILIAR DE SERVIÇOS GERAIS‘,
+antes adotado, no cargo de ‘AUXILIAR DE SERVIÇOS GERAIS’,
 nível único, lotada na Secretaria Municipal de Saúde do município de
 Belo Jardim/PE, nos termos do Artigo Art. 201, § 1º, I da Constituição
 Federal com a redação dada pela Emenda Constitucional nº 103/2019
@@ -59,7 +59,7 @@ c/c o art. 2º, IV da Lei Complementar nº 3.438/2022.
 Art. 2° Conceder APOSENTADORIA POR IDADE DE PESSOA
 COM DEFICIÊNCIA, com proventos proporcionais a servidora,
 ROSELY CLARICE DE VASCONCELOS REGIS, matrícula
-0.0002480.2, no cargo de ‗AUXILIAR DE SERVIÇOS GERAIS‘;
+0.0002480.2, no cargo de ‘AUXILIAR DE SERVIÇOS GERAIS’;
 lotada na Secretaria Municipal de Saúde do município de Belo
 Jardim/PE, nos termos do Artigo 40° da Constituição Federal com a
 redação dada pela Emenda Constitucional nº 103/2019 c/c o art. 2º, IV

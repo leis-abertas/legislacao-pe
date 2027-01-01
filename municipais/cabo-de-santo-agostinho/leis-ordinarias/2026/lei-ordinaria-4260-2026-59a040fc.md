@@ -119,9 +119,9 @@ respeitados os limites legais.
 Art. 9º Esta Lei entra em vigor na data de sua publicação.
 Palácio Joaquim Nabuco, 27 de julho de 2026.
 
-―Lei decorrente do Projeto de Lei - PLS nº 72/2026 de autoria do
+“Lei decorrente do Projeto de Lei - PLS nº 72/2026 de autoria do
 Vereador Mário Anderson da Silva Barreto (Anderson Bocão), do
-Município do Cabo de Santo Agostinho‖.
+Município do Cabo de Santo Agostinho”.
 
 LUIZ CABRAL DE OLIVEIRA FILHO
 - Prefeito –

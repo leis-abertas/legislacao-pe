@@ -88,7 +88,7 @@ ato representada pela Senhora Josefa Rocineide da Silva, brasileira,
 portador do RG nº 1.969.632 SSP/PB, inscrito no CPF sob o nº
 026.018.434-97, cujo Objeto Aquisição de 70 (setenta) Kits de
 Enxoval para doação a mães de recém-nascidos em vulnerabilidade
-social, que fazem parte do Programa ―Mães Passirenses‖, Fica
+social, que fazem parte do Programa “Mães Passirenses”, Fica
 prorrogado por 12 (doze) meses, a contar de 27/05/2026 a 27/05/2027,
 com fundamentação no artigo 107 da Lei n° 14.133/2021, Maria
 Gorete da Conceição – Gestora do Fundo Municipal de Assistência

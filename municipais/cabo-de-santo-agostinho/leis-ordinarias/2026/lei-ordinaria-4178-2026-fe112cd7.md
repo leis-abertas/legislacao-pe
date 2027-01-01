@@ -27,8 +27,8 @@ O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:
 Art. 1º Fica instituída, no âmbito do Município do Cabo de Santo
-Agostinho, a ―Semana Municipal de Conscientização sobre os Riscos
-da Exposição Infantil na Internet‖, a ser realizada, anualmente, na
+Agostinho, a “Semana Municipal de Conscientização sobre os Riscos
+da Exposição Infantil na Internet”, a ser realizada, anualmente, na
 segunda semana de outubro, com o objetivo de informar e sensibilizar
 a população sobre os perigos e consequências da exposição excessiva
 ou inadequada de crianças e adolescentes no ambiente digital.
@@ -36,8 +36,8 @@ Art. 2º A semana municipal contará com palestras, debates, oficinas,
 atividades escolares, produção de material educativo e ações
 interativas, podendo ser executadas de forma presencial ou virtual, de
 acordo com a realidade e as possibilidades do Município.
-Art. 3º Fica instituída a ―Campanha Permanente de Proteção digital
-da Infância‖, a ser desenvolvida de forma contínua durante todo o
+Art. 3º Fica instituída a “Campanha Permanente de Proteção digital
+da Infância”, a ser desenvolvida de forma contínua durante todo o
 ano, com o intuito de prevenir, orientar e conscientizar famílias,
 educadores e responsáveis legais sobre condutas seguras e proteção de
 dados de crianças e adolescentes nas redes sociais.
@@ -73,8 +73,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 257/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 257/2025, de autoria do vereador
 José Rodrigues da Silva (Rodrigo Neto) do Município Cabo de Santo
-Agostinho‖.
+Agostinho”.
 Publicado por:
 Ester Martins da Silva

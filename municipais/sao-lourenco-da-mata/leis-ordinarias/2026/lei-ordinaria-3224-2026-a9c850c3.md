@@ -31,7 +31,7 @@ saber que a Câmara de Vereadores do Município aprovou e ele
 sanciona a seguinte lei.
 Art. 1º O art. 12 da Lei Municipal nº 2.361, de 04 de novembro de
 2011, passa a vigorar com a seguinte redação:
-―Art. 12. O convênio de adoção não importará concessão, permissão,
+“Art. 12. O convênio de adoção não importará concessão, permissão,
 cessão, privatização, transferência de posse ou autorização de uso
 exclusivo da praça pública ou de esporte adotada, permanecendo
 assegurados o livre acesso, a fruição coletiva e a natureza pública do
@@ -112,7 +112,7 @@ público.
 acessória em relação ao Programa de Adoção de Praças Públicas e de
 Esportes, não podendo constituir finalidade principal do convênio
 nem conferir ao adotante direito à exploração econômica exclusiva do
-espa o público.‖
+espa o público.”
 Art. 2º O Poder Executivo poderá regulamentar a aplicação do art. 12
 da Lei Municipal nº 2.361, de 04 de novembro de 2011, especialmente
 quanto:

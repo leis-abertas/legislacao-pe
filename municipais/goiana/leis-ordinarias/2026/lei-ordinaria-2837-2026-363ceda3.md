@@ -17,13 +17,13 @@ baixado_em: 2026-10-15
 # LEI Nº 2.837/2026
 
 LEI Nº 2.837/2026
-Institui no Município de Goiana-PE o ―Julho
-Laranja‖, como Mês de Conscientização da Saúde
+Institui no Município de Goiana-PE o “Julho
+Laranja”, como Mês de Conscientização da Saúde
 Bucal Infantil, e dá outras providências.
 No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
-Art. 1º Fica instituído, no Município de Goiana, o ―Julho Laranja‖, a
+Art. 1º Fica instituído, no Município de Goiana, o “Julho Laranja”, a
 ser celebrado, anualmente, durante o mês de julho, como mês de
 Conscientização da Saúde Bucal Infantil, com ênfase na Ortodontia
 Preventiva na Primeira Infância.

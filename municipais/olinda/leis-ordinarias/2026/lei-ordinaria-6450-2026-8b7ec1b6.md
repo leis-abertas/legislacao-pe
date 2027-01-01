@@ -64,7 +64,7 @@ VIII - Taxa pela Instalação e Utilização de Máquinas e Motores;
 IX - multas pelo descumprimento de obrigações tributárias principais
 e acessórias;
 X - outros créditos do Município de Olinda de natureza tributária e
-não tributária, exceto o Imposto sobre Transmissão ―Inter Vivos‖ de
+não tributária, exceto o Imposto sobre Transmissão “Inter Vivos” de
 Bens Imóveis e de Direitos a eles Relativos - ITBI, que observará as
 normas da Programa de Incentivo Fiscal do ITBI 2026.
 Art. 3º O Programa Especial de Regularização Fiscal 2026 alcança os
@@ -96,9 +96,9 @@ Art. 1° Esta Lei institui o REFIS 2026, destinado a promover e
 estimular a regularização de débitos com a Fazenda Pública do
 Município e atualização cadastral, através da redução de juros de
 mora, multas de mora e outros benefícios, reduz temporariamente as
-alíquotas do Imposto sobre Transmissão ―Inter Vivos‖ de Bens
-Imóveis e de Direitos a eles Relativos - ITBI, previstas nas alíneas ―d‖
-e ―e‖ do inciso I, e nos incisos II e III do art. 105 da Lei
+alíquotas do Imposto sobre Transmissão “Inter Vivos” de Bens
+Imóveis e de Direitos a eles Relativos - ITBI, previstas nas alíneas “d”
+e “e” do inciso I, e nos incisos II e III do art. 105 da Lei
 Complementar Municipal nº 03, de 30 de dezembro de 1997 - Código
 Tributário do Município de Olinda, estabelece condições excepcionais
 para a regularização de créditos tributários do Município, com vistas à
@@ -609,16 +609,16 @@ CAPÍTULO VII
 DA PROGRAMA DE INCENTIVO FISCAL DO ITBI 2026
 Art. 33. Fica instituída a PROGRAMA DE INCENTIVO FISCAL
 DO ITBI 2026, que reduz temporariamente as alíquotas do Imposto
-sobre Transmissão ―Inter Vivos‖ de Bens Imóveis e de Direitos a eles
-Relativos - ITBI, previstas nas alíneas ―d‖ e ―e‖ do inciso I, e nos
+sobre Transmissão “Inter Vivos” de Bens Imóveis e de Direitos a eles
+Relativos - ITBI, previstas nas alíneas “d” e “e” do inciso I, e nos
 incisos II e III, do caput do art. 105 da Lei Complementar Municipal
 nº 03, de 30 de dezembro de 1997 - Código Tributário do Município
-de Olinda, denominada ―PROGRAMA DE INCENTIVO FISCAL
-DO ITBI 2026‖.
+de Olinda, denominada “PROGRAMA DE INCENTIVO FISCAL
+DO ITBI 2026”.
 Art. 34. Ficam, temporariamente, reduzidas a 1,5% (um vírgula cinco
-por cento) as alíquotas do Imposto sobre Transmissão ―Inter Vivos‖
+por cento) as alíquotas do Imposto sobre Transmissão “Inter Vivos”
 de Bens Imóveis e de Direitos a eles Relativos - ITBI, previstas nas
-alíneas ―d‖ e ―e‖ do inciso I, e nos incisos II e III, do caput do art. 105
+alíneas “d” e “e” do inciso I, e nos incisos II e III, do caput do art. 105
 da Lei Complementar Municipal nº 03, de 30 de dezembro de 1997 Código Tributário do Município de Olinda, no caso de recolhimento
 em cota única.
 § 1º A concessão do benefício, previsto no caput deste artigo, fica
@@ -635,7 +635,7 @@ prevista na legislação tributária vigente.
 § 3º Os benefícios instituídos na PROGRAMA DE INCENTIVO
 FISCAL DO ITBI 2026 não conferem direito à restituição ou
 compensação de importância já paga, seja antes, durante ou depois da
-Programa, referente ao Imposto sobre Transmissão ―Inter Vivos‖ de
+Programa, referente ao Imposto sobre Transmissão “Inter Vivos” de
 Bens Imóveis e de Direitos a eles Relativos - ITBI, inclusive nos
 casos em que o sujeito passivo efetuou o recolhimento do referido
 imposto e não formalizou o registro do imóvel no Cartório de
