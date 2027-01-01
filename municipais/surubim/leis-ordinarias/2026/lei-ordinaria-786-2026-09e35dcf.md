@@ -22,8 +22,8 @@ Art. 43 (...)
 
 Dá nova redação aos Artigos 10, 26, 30, 36, 40, 42,
 43, 49, 57, 58, 59, e os Anexos III, VI e VIII, da Lei
-nº 675/2024, que ―Institui a Lei de Parcelamento, Uso
-e Ocupação do Solo, do Município de Surubim‖,
+nº 675/2024, que “Institui a Lei de Parcelamento, Uso
+e Ocupação do Solo, do Município de Surubim”,
 suprimindo e modificando dispositivos.
 O
 PRESIDENTE
@@ -123,7 +123,7 @@ processos de tinturaria já instaladas deverão apresentar medidas
 complementares de segurança, tratamento e destino de resíduos que
 permitam a atenuação de riscos, de acordo com a legislação federal e
 estadual pertinentes.
-Art. 4º Suprime-se a alínea ―b‖ dos incisos XIX do Artigo 20 da Lei
+Art. 4º Suprime-se a alínea “b” dos incisos XIX do Artigo 20 da Lei
 nº 674 /2024, passando a constar a seguinte redação:
 Art. 20. (...)
 XIX- Considerar como imóveis especiais no Zoneamento definido no

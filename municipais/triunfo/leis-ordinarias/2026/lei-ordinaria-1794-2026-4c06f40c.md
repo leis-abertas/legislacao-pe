@@ -18,9 +18,9 @@ baixado_em: 2026-10-15
 
 LEI Nº 1.794/2026
 Denomina equipamento da Secretaria Municipal de
-E aç o e ―Ce tro e Co e ç e
+E aç o e “Ce tro e Co e ç e
 rofe ora
-He e ita Tim teo e Lima‖ e o tra ro i
+He e ita Tim teo e Lima” e o tra ro i
 ia .
 O PREFEITO DO MUNICÍPIO DE TRIUNFO, ESTADO DE
 PERNAMBUCO, no uso das atribuições que lhe são conferidas por
@@ -28,9 +28,9 @@ Lei, faz saber que a Câmara Municipal aprovou e EU sanciono a
 seguinte Lei:
 Art. 1º - Fica denominado oficialmente equipamento da Secretaria
 Muni i a
-e E aç o e ―Ce tro e Co e ç e
+e E aç o e “Ce tro e Co e ç e
 rofe ora
-He e ita Tim teo e Lima‖, e te
+He e ita Tim teo e Lima”, e te
 i io.
 Art. 2º - O Executivo Municipal, na inauguração do equipamento,
 afixará em local apropriado, placa indicativa com a referida

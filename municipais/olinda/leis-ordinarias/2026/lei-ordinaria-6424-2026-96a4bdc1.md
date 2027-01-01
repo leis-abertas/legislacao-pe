@@ -24,7 +24,7 @@ resíduos sólidos urbanos no Município de Olinda.
 
 I – SGU: Secretaria de Gestão Urbana;
 II – DLU: Diretoria de Limpeza Urbana, subordinada à SGU.
-............................‖
+............................”
 Art. 3º O art. 22 da Lei nº 5.858/2014 passa a vigorar com a seguinte
 redação:
 “Art. 22. Os feirantes deverão manter, individualmente, em suas
@@ -36,10 +36,10 @@ Parágrafo único. Os feirantes ficam obrigados a realizar a segregação
 dos materiais recicláveis e a disponibilizar recipientes específicos para
 seu acondicionamento e armazenamento, em conformidade com o
 regulamento desta Lei e as normas técnicas definidas pela Secretaria
-de Meio Ambiente e Planejamento Urbano (SEMAPU).‖
+de Meio Ambiente e Planejamento Urbano (SEMAPU).”
 Art. 4º O art. 25 da Lei nº 5858/2014 passa a vigorar com a seguinte
 redação:
-―Art. 25. Compete à Secretaria de Gestão Urbana (SGU) a coleta, o
+“Art. 25. Compete à Secretaria de Gestão Urbana (SGU) a coleta, o
 transporte, o tratamento e a destinação final dos resíduos sólidos
 domiciliares e públicos, garantindo que essas atividades sejam
 realizadas em condições que não apresentem riscos ao meio ambiente,
@@ -47,7 +47,7 @@ realizadas em condições que não apresentem riscos ao meio ambiente,
 conformidade com as normas legais e regulamentos aplicáveis, sendo
 de responsabilidade da Secretaria de Meio Ambiente e Planejamento
 Urbano (SEMAPU) a organização e o acompanhamento das
-atividades desenvolvidas pelos catadores de materiais recicláveis.‖
+atividades desenvolvidas pelos catadores de materiais recicláveis.”
 Art. 5º Os arts. 30, 31 e 32 da Lei Municipal nº 5.858/2014 passam a
 vigorar com a seguinte redação:
 “Art. 30. O tratamento e a destinação final dos resíduos sólidos
@@ -96,20 +96,20 @@ dos catadores de materiais recicláveis, buscando meios de
 disponibilizar estruturas adequadas ao seu desenvolvimento e
 operação.
 
-.........................‖
+.........................”
 Art. 11. O §3º do art. 59 da Lei nº 5.858/2014 passa a vigorar com a
 seguinte redação:
 “Art.59....................
 
 Art. 32.Compete à Secretaria de Meio Ambiente e Planejamento
 Urbano (SEMAPU) estabelecer normas técnicas para o sistema de
-coleta seletiva de resíduos sólidos domiciliares.‖
+coleta seletiva de resíduos sólidos domiciliares.”
 
 § 3º As empresas particulares que prestam serviços de transporte ou
 remoção de resíduos provenientes da construção civil deverão
 promover seu cadastramento na Secretaria de Meio Ambiente e
 Planejamento Urbano, sob pena de multa no valor de R$ 2.500,00
-(dois mil e quinhentos reais).‖
+(dois mil e quinhentos reais).”
 
 Art. 6º O art. 48 da Lei nº 5.858/2014 passa a vigorar com a seguinte
 redação:
@@ -122,7 +122,7 @@ praticadas por pessoas físicas ou jurídicas que importem em
 inobservância aos preceitos desta Lei, de seu regulamento e das
 normas técnicas estabelecidas pela Secretaria de Gestão Urbana
 (SGU) ou pela Secretaria de Meio Ambiente e Planejamento Urbano
-(SEMAPU).‖
+(SEMAPU).”
 
 “Art.62...........................
 
@@ -141,7 +141,7 @@ vigorar com a seguinte redação:
 § 3º O programa socioeducativo será ministrado por profissionais da
 Secretaria Executiva de Planejamento Ambiental, vinculada à
 Secretaria de Meio Ambiente e Planejamento Urbano (SEMAPU), em
-período não superior a 4 (quatro) horas.‖
+período não superior a 4 (quatro) horas.”
 Art. 8º O art. 51 da Lei nº 5.858/2014 passa a vigorar acrescido do
 seguinte Parágrafo único:
 “Art. 51. As infrações punidas com multa classificam-se, de acordo
@@ -156,16 +156,16 @@ IV – infração de natureza leve, punida com multa de valor
 correspondente a até R$ 300,00 (trezentos reais).
 Parágrafo único.Os valores previstos neste artigo poderão ser
 majorados em até 20 (vinte) vezes, considerando aspectos como
-reiteração e gravidade da conduta.‖
+reiteração e gravidade da conduta.”
 
-―Parágrafo único. Quando o depósito for realizado no leito de rios,
+“Parágrafo único. Quando o depósito for realizado no leito de rios,
 córregos e depressões, ou tratar-se de substância essencialmente
 patogênica, aplicar-se-á ao infrator multa de até R$ 10.000,00 (dez
 mil reais), podendo ser majorada até 20 (vinte) vezes a depender dos
-potenciais ou efetivos danos ambientais causados.‖
+potenciais ou efetivos danos ambientais causados.”
 Art. 14. O art. 67 da Lei nº 5.858/2014 passa a vigorar com a seguinte
 redação:
-―Art. 67. As penalidades previstas nesta Lei serão aplicadas com base
+“Art. 67. As penalidades previstas nesta Lei serão aplicadas com base
 em autos de infração lavrados com precisão e clareza, sem entrelinhas,
 rasuras ou emendas.
 §1º O auto de infração será lavrado por servidor designado pelo
@@ -191,7 +191,7 @@ III - depositar lixo, para coleta, fora do horário regularmente fixado;
 e) identificação, quando for o caso, do imóvel, estabelecimento,
 instalação ou veículo onde ocorreu ou do qual proveio a infração;
 
-.......................................‖ (NR)
+.......................................” (NR)
 Art. 10. Os incisos I e II do art. 59 da Lei nº 5.858/2014 passa a
 vigorar com a seguinte redação:
 
@@ -225,21 +225,21 @@ processo.
 assinatura do auto de infração, envio de protocolo eletrônico através
 de e-mail ou SMS, ou, havendo recusa de sua parte em fazê-lo, com a
 certificação de sua ciência pelo servidor autuante, conforme previsto
-na alínea ―g‖ do parágrafo anterior.
+na alínea “g” do parágrafo anterior.
 §4º O autuado deverá receber uma cópia do auto de infração, devendo
 a recusa de sua recepção ser indicada na certidão a que se refere a
-alínea ―g‖ do § 2º.
+alínea “g” do § 2º.
 §5º Quando não localizado o infrator ou quando não identificado o
 responsável pelo imóvel, estabelecimento, instalação ou veículo
 autuado, a notificação da autuação dar-se á através de publicação de
 edital na imprensa oficial do Município de Olinda, sendo facultado ao
-poder público, a inserção da autuação no sequencial do imóvel.‖
+poder público, a inserção da autuação no sequencial do imóvel.”
 
 Parágrafo único: as multas objeto da presente lei serão destinadas ao
-Fundo Municipal de Meio Ambiente.‖ (NR)
+Fundo Municipal de Meio Ambiente.” (NR)
 Art. 19.A Lei nº 5.858/2014 passa a vigorar acrescida do seguinte
 Art. 71-A:
-―Art. 71-A. A multa aplicada com base nesta Lei poderá ser
+“Art. 71-A. A multa aplicada com base nesta Lei poderá ser
 convertida em obrigação de dar ou de fazer, mediante execução de
 serviços, programas ou projetos de preservação, melhoria e
 recuperação da qualidade ambiental, nas modalidades direta
@@ -249,7 +249,7 @@ selecionado pelo órgão ambiental).
 danos causados, nem poderá ser utilizada para reparar o mesmo dano
 objeto da autuação.
 
-―Art. 68.O autuado poderá apresentar defesa no prazo de cinco dias,
+“Art. 68.O autuado poderá apresentar defesa no prazo de cinco dias,
 contados da data de sua notificação da autuação.
 
 § 2º Na execução direta, poderão ser previstas entregas de bens e
@@ -278,7 +278,7 @@ administrativa.
 
 § 4º A conversão não afasta outras obrigações legais, especialmente a
 de reparar integralmente estando o infrator sujeito a responsabilização
-nas esferas civil, administrativa e criminal.‖
+nas esferas civil, administrativa e criminal.”
 
 Art. 15. O art. 68 da Lei nº 5.858/2014 passa a vigorar com a seguinte
 redação:
@@ -293,15 +293,15 @@ através de publicação na imprensa oficial do Município de Olinda.
 
 Art. 20. O art. 77 da Lei nº 5.858/2014 passa a vigorar com a seguinte
 redação:
-―Art. 77. A SEMAPU deverá ter especial atenção também com as
+“Art. 77. A SEMAPU deverá ter especial atenção também com as
 ações destinadas a implementar a coleta seletiva do lixo, sobretudo
 mediante a disponibilização de locais apropriados e através de
-campanhas de conscientização da população.‖
+campanhas de conscientização da população.”
 Art. 21. Esta Lei entra em vigor na data de sua publicação.
 
 §5º Caso o imputado se conforme com a sanção aplicada e venha a
 suprir a irregularidade no prazo do recurso previsto no art. 68, ser-lheá facultado recolher a multa com redução de 20% (vinte por cento) do
-respectivo valor.‖
+respectivo valor.”
 
 Palácio dos Governadores, Gabinete do Prefeito, Olinda 24 de
 março de 2026.

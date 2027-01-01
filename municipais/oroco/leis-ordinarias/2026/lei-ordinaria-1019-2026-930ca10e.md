@@ -37,7 +37,7 @@ mil duzentos e vinte e sete reais e oitenta centavos) - Local e Data da
 Sessão de Abertura: Prefeitura Municipal de Orobó - Avenida Estácio
 Coimbra, nº. 19, Sala da CPL, Centro, Orobó-PE (CEP: 55.745-000);
 02/10/2026; Horário: 09:00h (horário de Brasília) - Edital e anexos
-disponíveis no site ―www.licitanet.com.br‖, informações adicionais
+disponíveis no site “www.licitanet.com.br”, informações adicionais
 podem ser obtidos na sede da CPL, através do e-mail:
 
 O PREFEITO DO MUNICÍPIO DE OROCÓ, no uso da

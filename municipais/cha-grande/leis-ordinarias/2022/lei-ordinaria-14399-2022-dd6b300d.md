@@ -315,7 +315,7 @@ GRUPO ARTÍSTICO:
 NOME DO REPRESENTANTE INTEGRANTE DO GRUPO OU COLETIVO ARTÍSTICO:
 DADOS PESSOAIS DO REPRESENTANTE: [IDENTIDADE, CPF, E-MAIL E TELEFONE]
 As pessoas abaixo listadas, integrantes do grupo artístico [NOME DO GRUPO OU COLETIVO], elegem a pessoa indicada no campo
-―REPRESENTANTE‖ como único representante neste edital, conferindo-lhe poderes para cumprir todos os procedimentos exigidos nas etapas do
+“REPRESENTANTE” como único representante neste edital, conferindo-lhe poderes para cumprir todos os procedimentos exigidos nas etapas do
 edital, inclusive assinatura do Termo de Execução Cultura, troca de comunicações, podendo assumir compromissos, obrigações, receber pagamentos
 e dar quitação, renunciar direitos e qualquer outro ato relacionado ao referido edital.
 Os declarantes informam que não incorrem em quaisquer das vedações do item de participação previstas no edital.
@@ -495,7 +495,7 @@ Povo e/ou Comunidade XXXXXXXXXXXXXXXXXXXXXXXXXX, do território DE POVOS E COMIN
 DECLARO para fins de participação neste Edital Nº 001/2026 – CHÃ GRANDE CRIATIVO, que o/a proponente
 XXXXXXXXXXXXXXXXXXXXXXXXXXXX, pessoa portadora do CPF no XXX.XXX.XXX-XX , é pertencente ao segmento: ( ) povos
 indígenas ( ) comunidades quilombolas ( ) povos ciganos ( ) ribeirinhos ( ) povos e comunidades de terreiro/povos e comunidades de matriz africana
-( ) pescador artesanal ( ) benzedeiros ( ) extrativista ( ) Outra: ___________________________________________(Se marcou ―outra‖, especifique
+( ) pescador artesanal ( ) benzedeiros ( ) extrativista ( ) Outra: ___________________________________________(Se marcou “outra”, especifique
 obrigatoriamente o segmento ao qual pertence, conforme Decreto no 8.750/2016.). Declaro ainda que, o/a proponente integra o mesmo povo e
 comunidade tradicional a que pertenço, partilhando os valores, costumes e modos de vida de nossa coletividade, sendo reconhecido(a) como membro
 de nossa comunidade tradicional. Declaro ainda estar ciente e de acordo com os Termos referentes à Política Afirmativa deste Edital. Por ser

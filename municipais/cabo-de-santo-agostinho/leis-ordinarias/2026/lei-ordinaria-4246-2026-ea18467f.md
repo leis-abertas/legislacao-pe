@@ -34,8 +34,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei - PLS nº 59/2026 de autoria do
+“Lei decorrente do Projeto de Lei - PLS nº 59/2026 de autoria do
 Vereador Pedro Manoel Mesquita Pedrosa Filho (Pedrinho da
-Galinha), do Município Cabo de Santo Agostinho‖.
+Galinha), do Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

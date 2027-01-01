@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.568, DE 26 DE JUNHO DE 2026.
 
 LEI MUNICIPAL Nº 1.568, DE 26 DE JUNHO DE 2026.
-EMENTA: ―Dispõe sobre a contratação por tempo
+EMENTA: “Dispõe sobre a contratação por tempo
 determinado para atender às necessidades
 temporárias de excepcional interesse público e dá
 outras providências.”

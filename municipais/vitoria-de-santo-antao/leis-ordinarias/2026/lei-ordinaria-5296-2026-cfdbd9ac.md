@@ -149,7 +149,7 @@ públicos de interesse local.
 Embora não haja definição expressa do ente competente responsável
 pela execução dos serviços de iluminação pública na Constituição
 Federal e tampouco referência a esses serviços na Lei Orgânica, em
-análise sobre a interpretação do termo ―interesse local‖, já se
+análise sobre a interpretação do termo “interesse local”, já se
 manifestou o STF no sentido de que tal expressão contempla as
 matérias que se referem às necessidades imediatas dos municípios.
 Em relação a tais competências, o entendimento é de que os
@@ -181,7 +181,7 @@ para a prestação direta dos serviços de iluminação pública e
 implementação das soluções tecnológicas que envolvem tais serviços,
 de modo que a parceria com a iniciativa privada passa a ser uma
 alternativa eficiente para assegurar a prestação desses serviços.
-Nesse contexto, os contratos de parcerias-público-privada (―PPPs‖) no
+Nesse contexto, os contratos de parcerias-público-privada (“PPPs”) no
 setor de iluminação pública têm despontado em diversos municípios
 brasileiros como alternativa para viabilizar, por meio de investimentos
 privados, a renovação e ampliação dos parques de iluminação pública
@@ -233,8 +233,8 @@ AVISO DE RESULTADO DISPENSA ELETRÔNICA Nº
 Diante do resultado da DISPENSA ELETRÔNICA Nº 064/2026.
 Objeto: Contratação de empresa especializada para fornecimento de
 INSUMOS ALIMENTÍCIOS PARA ALIMENTAÇÃO DE AVES(
-pintos) visando atender às necessidades do Projeto ―Mulheres da
-Vitória‖, conforme Instrumento n.º 960249 firmado entre o Ministério
+pintos) visando atender às necessidades do Projeto “Mulheres da
+Vitória”, conforme Instrumento n.º 960249 firmado entre o Ministério
 das Mulheres e o Município da Vitória de Santo Antão. Comunico o
 resultado, em favor da empresa CAMPELO & MAGALHAES
 DISTRIBUIDORA LTDA(YURI B DO REGO BARROS

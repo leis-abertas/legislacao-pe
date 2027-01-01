@@ -71,7 +71,7 @@ inclusive fundos, pertencentes aos Poderes Legislativo e Executivo,
 em cujo nome a lei orçamentária ou crédito adicional consigna
 dotações com vistas à sua manutenção e à realização de um
 determinado programa de trabalho.
-§ 2º Fica estabelecido para todas as UO‘s o Quadro de Detalhamento
+§ 2º Fica estabelecido para todas as UO’s o Quadro de Detalhamento
 da Despesa (QDD), na forma prevista no anexo único do Decreto nº 5,
 de 09 de janeiro de 2026.
 Art. 2º Para os efeitos deste decreto, as ações orçamentárias,
@@ -83,7 +83,7 @@ fontes de recursos e elementos de despesa.
 Capítulo II
 DAS ALTERAÇÕES ORÇAMENTÁRIAS
 
-II - Formulário III – denominado ―Receitas não Previstas‖, constante
+II - Formulário III – denominado “Receitas não Previstas”, constante
 do Anexo III, com a classificação da receita e respectivos valores a
 serem incluídos, instruídos por informações complementares, a serem
 prestadas na forma a seguir:
@@ -145,10 +145,10 @@ ALTERAÇÕES
 I - Por decreto assinado pela Prefeita, devidamente vistado pela
 Procuradoria Geral do Município de Olinda e juntamente com o (a)
 Secretário (a) de Planejamento Estratégico e Gestão Participativa e
-demais responsáveis pelas UO‘s beneficiadas pelos créditos
+demais responsáveis pelas UO’s beneficiadas pelos créditos
 adicionais, não havendo esta última exigência para as despesas do
 Poder Legislativo e
-II - Por meio de RCD, para as UO‘s dos Poderes Legislativo e
+II - Por meio de RCD, para as UO’s dos Poderes Legislativo e
 Executivo, solicitado pela UO interessada e autorizado pela Secretaria
 de Planejamento Estratégico e Gestão Participativa, mediante registro
 contábil diretamente no sistema de execução financeira do orçamento,

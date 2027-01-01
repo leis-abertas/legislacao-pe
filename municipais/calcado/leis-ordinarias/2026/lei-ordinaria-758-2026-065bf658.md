@@ -42,7 +42,7 @@ I – organizar e disciplinar o Transporte Escolar Público Municipal;
 II – garantir maior segurança aos estudantes transportados;
 
 LEI Nº 757/2026
-Institui o ―Dia Municipal do Evangélico‖ no
+Institui o “Dia Municipal do Evangélico” no
 Município de Calçado, Estado de Pernambuco, fixa a
 data de sua comemoração em 30 de novembro e o
 inclui no Calendário Oficial de Eventos do Município

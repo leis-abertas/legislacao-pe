@@ -34,7 +34,7 @@ destinado à criação de Espaços Públicos
 Multissensoriais, com finalidade inclusiva, para o
 lazer, a convivência e o desenvolvimento de crianças
 com Transtorno do Espectro Autista (TEA), e dá
-outras providências‖.
+outras providências”.
 O PREFEITO DO MUNICÍPIO DE TAMANDARÉ, Estado de
 Pernambuco, no uso de suas atribuições legais que lhes são conferidas
 pela Lei Orgânica Municipal, FAZ SABER que a Câmara Municipal

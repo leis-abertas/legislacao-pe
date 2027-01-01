@@ -91,8 +91,8 @@ avaliação; e
 IV – ao cumprimento das metas de produtividade e indicadores
 assistenciais estabelecidos em ato da Secretaria Municipal de Saúde.
 
-―Lei e orrente o Pro eto e Lei nº 029/2026, ori in rio o
+“Lei e orrente o Pro eto e Lei nº 029/2026, ori in rio o
 Anteprojeto de Lei nº 001/2026, de autoria do Poder Executivo, do
-Muni pio C o e S nto A ostin o‖
+Muni pio C o e S nto A ostin o”
 Publicado por:
 Ester Martins da Silva

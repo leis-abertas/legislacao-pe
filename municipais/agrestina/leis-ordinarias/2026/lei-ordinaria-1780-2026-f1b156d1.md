@@ -48,7 +48,7 @@ nesta Lei.
 § 8º Os rendimentos financeiros obtidos após o ingresso dos recursos
 em contas de titularidade municipal serão segregados
 proporcionalmente segundo a origem dos valores aplicados e
-observarão a destinação jurídica da parcela que lhes deu origem.‖
+observarão a destinação jurídica da parcela que lhes deu origem.”
 
 § 1º Para cada beneficiário será apurado coeficiente individual
 correspondente à soma das cargas horárias relativas a cada mês de
@@ -66,7 +66,7 @@ passa a vigorar com a seguinte redação:
 II – a base financeira correspondente aos 50% (cinquenta por cento)
 dos juros moratórios efetivamente recebidos pelo Município.
 
-―Art. 3º Farão jus ao abono previsto no inciso I do art. 2º e ao Abono
+“Art. 3º Farão jus ao abono previsto no inciso I do art. 2º e ao Abono
 Extraordinário Adicional previsto no § 2º do mesmo artigo os
 profissionais do magistério da educação básica que ocupavam cargo,
 emprego ou função integrante da estrutura, quadro ou tabela de
@@ -114,18 +114,18 @@ natalina, adicionais, gratificações ou outras vantagens funcionais, sem
 prejuízo da observância de disposição legal superveniente em sentido
 diverso;
 IV – submetem-se às incidências, retenções e recolhimentos
-tributários e previdenciários estabelecidos na legislação aplicável.‖
+tributários e previdenciários estabelecidos na legislação aplicável.”
 Art. 3º O art. 4º da Lei Municipal nº 1.766, de 04 de maio de 2026,
 passa a vigorar com a seguinte redação:
-―Art. 4º O valor individual devido a cada beneficiário será apurado
+“Art. 4º O valor individual devido a cada beneficiário será apurado
 proporcionalmente à jornada de trabalho e aos meses de efetivo
 exercício no período indicado no art. 3º.
 
 § 6º A metodologia deverá assegurar tratamento objetivo,
-proporcional, isonômico e auditável entre os beneficiários.‖
+proporcional, isonômico e auditável entre os beneficiários.”
 Art. 4º A Lei Municipal nº 1.766, de 04 de maio de 2026, fica
 acrescida do art. 4º-A:
-―Art. 4º-A. Os pagamentos efetuados na forma desta Lei observarão a
+“Art. 4º-A. Os pagamentos efetuados na forma desta Lei observarão a
 legislação tributária e previdenciária vigente na data de sua efetivação.
 § 1º Sobre o abono decorrente do rateio do valor principal atualizado
 serão efetuados as retenções e os recolhimentos de Imposto sobre a
@@ -156,7 +156,7 @@ no art. 2º.
 § 8º Decisão judicial vinculante, alteração legislativa ou orientação de
 observância obrigatória superveniente relativa à incidência tributária
 ou previdenciária será aplicada aos pagamentos ainda não efetuados,
-independentemente de nova alteração desta Lei.‖
+independentemente de nova alteração desta Lei.”
 
 www.diariomunicipal.com.br/amupe
 
@@ -169,7 +169,7 @@ passa a vigorar com a seguinte redação:
 § 3º A Lista Final poderá ser modificada posteriormente apenas em
 razão de:
 
-―Art. 5º Para assegurar transparência, controle e possibilidade de
+“Art. 5º Para assegurar transparência, controle e possibilidade de
 impugnação, o Poder Executivo publicará Edital de Convocação e
 Lista Preliminar de Beneficiários, observada a legislação de proteção
 de dados pessoais.
@@ -202,7 +202,7 @@ VI – valor líquido creditado.
 VIII – valor líquido apurado.
 § 5º O pagamento será efetuado diretamente em conta bancária de
 titularidade do beneficiário ou, em caso de falecimento, aos titulares
-regularmente habilitados.‖
+regularmente habilitados.”
 
 § 2º A memória geral do rateio conterá, no mínimo:
 I – valor da parcela do precatório efetivamente recebida;
@@ -216,11 +216,11 @@ IV – valores identificados sob a rubrica Selic e demais encargos;
 V – base correspondente aos 60% (sessenta por cento) do principal
 atualizado;
 
-―Art. 10. As despesas decorrentes da execução desta Lei, inclusive os
+“Art. 10. As despesas decorrentes da execução desta Lei, inclusive os
 encargos patronais legalmente incidentes, correrão à conta de
 dotações orçamentárias próprias, que serão suplementadas ou objeto
 dos créditos adicionais legalmente cabíveis, se necessário, observadas
-as normas de direito financeiro e responsabilidade fiscal.‖
+as normas de direito financeiro e responsabilidade fiscal.”
 Art. 8º As alterações promovidas por esta Lei aplicam-se:
 
 VI – base correspondente aos 50% (cinquenta por cento) dos juros
@@ -236,10 +236,10 @@ posteriormente recebidas.
 
 IX – valores remanescentes de titularidade municipal.
 § 3º Os órgãos de controle interno e externo terão acesso integral às
-memórias e documentos necessários à fiscalização.‖
+memórias e documentos necessários à fiscalização.”
 Art. 6º O art. 7º da Lei Municipal nº 1.766, de 04 de maio de 2026,
 passa a vigorar com a seguinte redação:
-―Art. 7º Após o julgamento das impugnações, o Poder Executivo
+“Art. 7º Após o julgamento das impugnações, o Poder Executivo
 publicará a Lista Final de Beneficiários Homologada e procederá ao
 pagamento dos valores correspondentes às parcelas do precatório
 efetivamente recebidas pelo Município.

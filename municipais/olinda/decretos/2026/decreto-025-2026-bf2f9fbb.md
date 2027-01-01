@@ -45,7 +45,7 @@ Marcolino da Silva, inscrito no CPF nº 881.406.794-53.
 A PREFEITA DO MUNICÍPIO DE OLINDA, no uso das
 atribuições legais que lhes são conferidas pelo art. 66, VI da Lei
 Orgânica do Município de Olinda, com supedâneo no que dispõe os
-arts. 3.º, §2.º, 12, ―V‖ e 18.º da Lei Municipal n.º 5.585/2007;
+arts. 3.º, §2.º, 12, “V” e 18.º da Lei Municipal n.º 5.585/2007;
 
 Art. 3º Esta Portaria entra em vigor na data de sua publicação.
 

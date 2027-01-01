@@ -123,7 +123,7 @@ congêneres.
 Art. 2º Fica revogado o art. 77 e alterado o parágrafo único do art. 76
 do Código Tributário Municipal, o qual passa a vigorar com a
 seguinte redação:
-―Art. 76 Não se inclui na base de cálculo do Imposto sobre Serviços
+“Art. 76 Não se inclui na base de cálculo do Imposto sobre Serviços
 de Qualquer Natureza o valor dos materiais fornecidos pelo
 prestador dos serviços previstos nos itens 7.02 e 7.05 da lista
 constante do art. 66 deste Código Tributário.

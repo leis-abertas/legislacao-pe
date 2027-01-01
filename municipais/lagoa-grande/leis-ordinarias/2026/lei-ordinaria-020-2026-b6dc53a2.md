@@ -38,7 +38,7 @@ CAPÍTULO I
 DISPOSIÇÕES PRELIMINARES
 Art. 1º - A Lei nº 003, de 15 de maio de 2003 passará a vigorar com a
 seguinte redação:
-―Art. 1º - Esta Lei dispõe sobre a reestruturação e consolidação,
+“Art. 1º - Esta Lei dispõe sobre a reestruturação e consolidação,
 composição e funcionamento do Conselho Municipal dos Direitos da
 Pessoa Idosa (CMDPI) e do Fundo Municipal dos Direitos da Pessoa
 Idosa (FMDPI), adequando as disposições da Lei Municipal no 003 de
@@ -190,7 +190,7 @@ prazo máximo de 60 (sessenta) dias após a posse de seus conselheiros.
 (NR)
 Art. 13 - O Poder Executivo Municipal garantirá ao CMDPI o apoio
 técnico, administrativo, orçamentário e logístico necessários ao seu
-(NR)‖
+(NR)”
 Art. 2º - Esta Lei entra em vigor na data de sua publicação,
 revogando-se as disposições em contrário.
 Lagoa Grande - Pernambuco, 17 de agosto 2026.

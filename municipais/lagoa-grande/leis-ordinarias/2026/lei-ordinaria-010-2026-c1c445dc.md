@@ -171,7 +171,7 @@ ao mercado de trabalho;
 à assistência social.
 Parágrafo único. Em casos de comprovada necessidade, a pessoa
 com Transtorno do Espectro Autista incluída nas classes comuns de
-ensino regular, nos termos da alínea ―a‖ do inciso IV do caput, terá
+ensino regular, nos termos da alínea “a” do inciso IV do caput, terá
 direito a acompanhante especializado.
 Art. 6º A pessoa com Transtorno do Espectro Autista não será
 submetida a tratamento desumano ou degradante, não será privada de

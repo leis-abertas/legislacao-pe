@@ -22,7 +22,7 @@ n° 1.080, de 28 de fevereiro de 2023, que dispõe
 sobre a autorização para consignação em folha de
 pagamento dos agentes públicos da câmara de
 Vereadores de São Jo9ão/PE, e dá outras
-providências‖.
+providências”.
 O PREFEITO DO MUNICÍPIO DE SÃO JOÃO, Estado de
 Pernambuco, no exercício das competências que lhe são conferidas
 pela Constituição Federal, Constituição Estadual e Lei Orgânica
@@ -30,10 +30,10 @@ Municipal, faz saber que a Câmara Municipal votou e aprovou e eu
 sanciono a seguinte lei:
 Art. 1° O artigo 3º da Lei Municipal n° 1.080, de 28 de fevereiro de
 2023, passa a vigorar com a seguinte redação:
-―Art. 3º Subtraído o montante referente ao total das consignações
+“Art. 3º Subtraído o montante referente ao total das consignações
 compulsórias, a soma das consignações facultativas em folha de
 pagamento terá como teto 40% (quarenta por cento) dos rendimentos
-brutos fixos mensais do consignado‖. (NR)
+brutos fixos mensais do consignado”. (NR)
 Art. 2º Esta lei entra em vigor na data de sua publicação, revogandose as disposições em contrário.
 Palácio Municipal João de Assis Moreno.
 São João – PE, Gabinete do Prefeito, 03 de março de 2026.

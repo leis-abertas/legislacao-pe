@@ -79,7 +79,7 @@ por um único ponto de acesso, previamente definido pelo Município.
 A Mesa Diretora da Câmara Municipal de Brejo da Madre de Deus,
 estado de Pernambuco, no uso das suas atribuições legais e
 regimentais definidas pelo art. 31, da Lei Orgânica Municipal, bem
-como os arts. artigos 41 - V ―d‖, 1011 – II, 106 e 166, do Regimento
+como os arts. artigos 41 - V “d”, 1011 – II, 106 e 166, do Regimento
 Interno, o douto plenário aprovou seguinte Decreto Legislativo:
 Art. 1º Fica concedida ao Prefeito Roberto Abraham Abrahamian
 Asfora, licença do exercício do mandato pelo período de 22 (vinte e

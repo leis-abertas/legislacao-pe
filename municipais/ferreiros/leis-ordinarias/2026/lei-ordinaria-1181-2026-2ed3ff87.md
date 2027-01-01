@@ -22,7 +22,7 @@ Ementa: Institui, no âmbito da Rede Municipal de
 Ensino de Ferreiros, o Programa Municipal de
 Reconhecimento e Bonificação de Boas Práticas em
 Alfabetização e Recomposição das Aprendizagens –
-―Trajetórias que Inspiram‖, estabelece critérios para
+“Trajetórias que Inspiram”, estabelece critérios para
 valorização de experiências educacionais e autoriza a
 concessão eventual de bonificação, e dá outras
 providências.
@@ -37,7 +37,7 @@ ANO XVII | Nº 4171
 Art. 1º. Fica instituído, na Rede Municipal de Ensino de Ferreiros, o
 Programa Municipal de Reconhecimento e Bonificação de Boas
 Práticas em Alfabetização e Recomposição das Aprendizagens –
-―Trajetórias que Inspiram‖, como iniciativa permanente destinada a
+“Trajetórias que Inspiram”, como iniciativa permanente destinada a
 identificar, valorizar e difundir experiências pedagógicas e de gestão
 que contribuam para o desenvolvimento das aprendizagens nos anos
 iniciais do Ensino Fundamental.

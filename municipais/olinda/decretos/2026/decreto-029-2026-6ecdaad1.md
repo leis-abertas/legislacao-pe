@@ -102,10 +102,10 @@ Art. 2° Os recursos a serem utilizados para atendimento ao que
 determina o art. 1° deste Decreto, no valor total de R$ 10.679.670,66
 (dez milhões, seiscentos e setenta e nove mil, seiscentos e setenta
 reais e sessenta e seis centavos), são provenientes de superávit
-financeiro das fontes de recursos ―1700 - Outras Transferências de
-Convênios ou Instrumentos Congêneres da União‖, ―1701 - Outras
+financeiro das fontes de recursos “1700 - Outras Transferências de
+Convênios ou Instrumentos Congêneres da União”, “1701 - Outras
 Transferências de Convênios ou Instrumentos Congêneres dos
-Estados ― e ―1706 - Transferência Especial da União‖, demonstrado
+Estados “ e “1706 - Transferência Especial da União”, demonstrado
 no Balanço Patrimonial de 2025, nos termos do art. 43, § 1°, inciso I e
 § 2°, da Lei Federal N° 4.320, de 17 de março de 1964, conforme as
 especificações a seguir:

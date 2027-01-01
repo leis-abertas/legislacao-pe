@@ -121,7 +121,7 @@ encaminhamentos realizados.
 CAPÍTULO VIII
 DA DENOMINAÇÃO
 Art. 9º O Centro Especializado de Atendimento à Mulher receberá a
-denominação de ―Quitéria Celestino Pontes‖, em homenagem à
+denominação de “Quitéria Celestino Pontes”, em homenagem à
 cidadã que contribuiu para a promoção dos direitos das mulheres no
 Município de Agrestina, conforme oficializado pela Lei Municipal nº
 1.620, de 16 de maio de 2024.

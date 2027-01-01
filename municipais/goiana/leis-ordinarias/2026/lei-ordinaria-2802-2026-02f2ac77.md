@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI Nº 2.802/2026
 
 LEI Nº 2.802/2026
-Institui o ―Dia do Músico‖ no Calendário Oficial de
+Institui o “Dia do Músico” no Calendário Oficial de
 Festividades Tradicionais do Município de Goiana e
 dá outras providências.
 No uso das minhas atribuições legais, e ainda amparado na Lei

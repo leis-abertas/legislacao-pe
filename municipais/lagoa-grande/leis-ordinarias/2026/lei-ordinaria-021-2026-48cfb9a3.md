@@ -18,19 +18,19 @@ baixado_em: 2026-10-15
 
 LEI Nº 021, DE 17 DE AGOSTO DE 2026
 LEI Nº 021/2026.
-: ―
+: “
 M
 7
 setembro de 2007 que criou o Conselho Municipal da
 Pessoa com Deficiência de Lagoa Grande/PE e dá
-‘‘
+’’
 A PREFEITA DO MUNICÍPIO DE LAGOA GRANDE,
 ESTADO DE PERNAMBUCO, no uso de suas atribuições legais,
 faço saber que o Poder Legislativo aprovou e eu sanciono a seguinte
 Lei:
 Art. 1º - A Lei Nº 027, de 25 de setembro de 2027 passará a ter a
 seguinte redação:
-―Art. 1ºFica instituído o Conselho Municipal da Pessoa com
+“Art. 1ºFica instituído o Conselho Municipal da Pessoa com
 Deficiência de Lagoa Grande – CMPD-LG/PE, vinculado à Secretaria
 de Assistência Social e Combate à Fome e Políticas sobre Drogas SAS, instância superior de deliberação colegiada, de natureza
 permanente, de composição bipartite, para o controle social e de
@@ -177,7 +177,7 @@ Assistência Social, sob deliberação e fiscalização do Conselho
 Municipal dos Direitos da Pessoa com Deficiência – CMDPD. (AC)
 III- (Recursos)- Constituem recursos do Fundo: dotações
 orçamentárias próprias, transferências federais/estaduais, doações, e
-( )‖
+( )”
 Art. 2ºEsta Lei entrará em vigor na data de sua publicação,
 mantendo-se o que não conflitar com a presente.
 Lagoa Grande - Pernambuco, 17 de agosto 2026.

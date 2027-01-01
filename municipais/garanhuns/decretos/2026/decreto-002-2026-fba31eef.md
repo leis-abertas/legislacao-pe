@@ -32,7 +32,7 @@ O PRESIDENTE DA CÂMARA DOS VEREADORES DO
 MUNICÍPIO DE GARANHUNS, no uso de suas atribuições que lhe
 são conferidas, pela Lei Orgânica do Município, e, sobretudo pelo
 Regimento Interno da Câmara Municipal, e em face do feriado da
-―Sexta-Feira Santa‖, dia 03 de abril de 2026.
+“Sexta-Feira Santa”, dia 03 de abril de 2026.
 
 Art. 3°- Revogam-se as disposições em contrário.
 D E C R E T A:

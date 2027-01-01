@@ -18,9 +18,9 @@ baixado_em: 2026-10-15
 
 LEI COMPLEMENTAR Nº 004 DE 10 DE NOVEMBRO DE
 2025.
-EMENTA: ―DISPÕE SOBRE A CRIAÇÃO DO
+EMENTA: “DISPÕE SOBRE A CRIAÇÃO DO
 CENTRO DE ATENDIMENTO EDUCACIONAL
-ESPECIALIZADO – CAEE – ―CASA AZUL‖ E DÁ
+ESPECIALIZADO – CAEE – “CASA AZUL” E DÁ
 OUTRAS PROVIDÊNCIAS.
 A CÂMARA MUNICIPAL, no uso das atribuições que lhe confere a
 Lei Orgânica Municipal, faz saber que a aprovou e o PREFEITO DO
@@ -41,8 +41,8 @@ denominado CAEEA
 CENTRO
 DE
 ATENDIMENTO
-EDUCACIONAL ESPECIALIZADO DE ANGELIM - ―CASA
-AZUL‖ e funcionará com sua sede na Rua Francisco Bezerra dos
+EDUCACIONAL ESPECIALIZADO DE ANGELIM - “CASA
+AZUL” e funcionará com sua sede na Rua Francisco Bezerra dos
 Santos, nº: S/N, Bairro Centro, Angelim – PE, CEP: 55.430-000.
 Art. 3º - O Centro de Atendimento Educacional Especializado
 (CAEE) é uma unidade de atendimento especializado para os alunos

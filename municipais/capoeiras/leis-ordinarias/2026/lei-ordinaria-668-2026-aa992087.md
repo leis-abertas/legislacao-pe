@@ -451,7 +451,7 @@ institucional, funcional e programática, detalhando os programas
 segundo projetos, atividades e operações especiais, e especificando as
 dotações por grupo de natureza da despesa, modalidade de aplicação,
 elemento de despesa e fonte de recursos.
-Art. 27. Em cumprimento ao disposto no caput e na alínea ―e‖ do
+Art. 27. Em cumprimento ao disposto no caput e na alínea “e” do
 inciso I do art. 4º da Lei Complementar Federal nº 101/2000, a
 alocação dos recursos na lei orçamentária será feita de forma a
 propiciar o controle de custos das ações e a avaliação dos resultados
@@ -1126,7 +1126,7 @@ Da Geração e do Contingenciamento de Despesa
 Art. 91. O Demonstrativo da Estimativa do Impacto Orçamentário e
 Financeiro relativo à geração de despesa nova, para atendimento dos
 artigos 15 e 16 da Lei Complementar nº 101/2000, deverá ser
-elaborado e publicado da forma definida na alínea ―b‖ do inciso ―I‖ do
+elaborado e publicado da forma definida na alínea “b” do inciso “I” do
 art. 97 da Constituição do Estado de Pernambuco.
 Art. 92. Para efeito do disposto no § 3˚ do art. 16 da Lei
 Complementar n˚ 101/2000, são consideradas despesas irrelevantes
@@ -1160,7 +1160,7 @@ básicos.
 § 3º. No caso de restabelecimento da receita prevista, ainda que
 parcial, a recomposição das dotações cujos empenhos foram limitados
 dar-se-á de forma proporcional às reduções efetivadas.
-§ 4º. Em caso de ocorrência da previsão contida no ―caput‖ deste
+§ 4º. Em caso de ocorrência da previsão contida no “caput” deste
 artigo, fica o Poder Executivo autorizado a contingenciar o
 orçamento.
 § 5.º Serão consideradas legais as despesas com multas e juros pelo
@@ -1201,7 +1201,7 @@ instituidoras serão gerenciados pelo Prefeito do Município, até que
 exista ordenador de despesas formalmente designado.
 
 Parágrafo único. Para atender às disposições do art. 38, inciso IV,
-alínea ―b‖ da Lei Complementar nº 101/2000, fica vedada a realização
+alínea “b” da Lei Complementar nº 101/2000, fica vedada a realização
 de operação de crédito por antecipação de receita no último ano de
 mandato do Chefe do Poder Executivo.
 

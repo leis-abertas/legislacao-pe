@@ -17,16 +17,16 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 677, DE 29 DE MAIO DE 2026
 
 LEI MUNICIPAL Nº 677, DE 29 DE MAIO DE 2026
-Dispõe sobre a denominação de Escola como ―Centro
-de Educação Infantil Vereador José Áureo Avelino‖ e
+Dispõe sobre a denominação de Escola como “Centro
+de Educação Infantil Vereador José Áureo Avelino” e
 dá outras providências.
 O PREFEITO DO MUNICÍPIO DE TUPANATINGA, Estado de
 Pernambuco, no uso das atribuições que lhe são conferidas pelo
 disposto no artigo 66, inciso III, da Lei Orgânica Municipal, faço
 saber que a Câmara Municipal aprovou e eu sanciono a seguinte
 Lei:
-Art. 1º Fica denominada ―Centro de Educação Infantil Vereador José
-Áureo Avelino‖ a unidade de ensino, localizada na Rua Projetada, no
+Art. 1º Fica denominada “Centro de Educação Infantil Vereador José
+Áureo Avelino” a unidade de ensino, localizada na Rua Projetada, no
 bairro Alto da Boa Vista, no Município de Tupanatinga.
 
 § 2º A eleição dos membros representantes dos segmentos ocorrerá

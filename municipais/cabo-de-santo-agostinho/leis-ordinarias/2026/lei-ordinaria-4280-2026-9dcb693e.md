@@ -98,7 +98,7 @@ FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
 Lei decorrente do Projeto de Lei – PLS nº 114/2026, de autoria do
 Vereador Naelson Valério de Oliveira do Município Cabo de Santo
-Agostinho‖.
+Agostinho”.
 
 Palácio Conde da Boa Vista, 03 de setembro 2026
 Publicado por:

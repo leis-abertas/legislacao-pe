@@ -552,7 +552,7 @@ disposto pela legislação municipal em vigor, além da obediência dos
 limites estabelecidos pelo inciso III, do art. 19, da Lei Complementar
 n°. 101/2000.
 § 1º A repartição do limite global não poderá exceder os percentuais
-estabelecidos pelas alíneas ―a‖ e ―b‖, do inciso III, do art. 20, da Lei
+estabelecidos pelas alíneas “a” e “b”, do inciso III, do art. 20, da Lei
 Complementar n°. 101/2000.
 § 2° - Na verificação do cumprimento dos limites definidos pelo
 inciso III, do art. 19, da Lei de Responsabilidade Fiscal, serão
@@ -694,7 +694,7 @@ empenho e movimentação financeira para atingir as metas fiscais
 previstas.
 § 1º A limitação que trata o caput será feita de forma proporcional ao
 montante dos recursos alocados para o atendimento das despesas em
-―outras despesas correntes‖, ―investimentos‖ e ―inversões financeiras‖
+“outras despesas correntes”, “investimentos” e “inversões financeiras”
 de cada Poder.
 § 2º Não estarão sujeitos à limitação de empenho as seguintes
 despesas:

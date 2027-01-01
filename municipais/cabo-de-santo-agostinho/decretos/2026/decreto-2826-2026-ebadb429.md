@@ -24,7 +24,7 @@ suas atribuições legais, tendo em vista o disposto no inciso V, do
 artigo 55, da Lei Orgânica do Município;
 Art. 1º O inciso V do Art. 1º do Decreto nº 2.460, de 31 de janeiro de
 2024, passa a vigorar com a seguinte redação:
-―Art. 1º....................................
+“Art. 1º....................................
 V – 1 (um) membro indicado pelo Sindicato dos Professores Públicos
 do Município do Cabo de Santo Agostinho:
 Nome

@@ -97,7 +97,7 @@ Art. 5º A permuta objeto da presente lei é precedida de justificativa do
 interesse público e Laudos de Avaliação Prévia (Laudos nº 179/2025 e
 180/2025), devendo efetivar-se mediante escritura pública.
 Art. 6º A alienação por permuta dar-se-á com dispensa de licitação,
-fundamentada no Art. 76, inciso I, alínea ―c‖ da Lei Federal nº
+fundamentada no Art. 76, inciso I, alínea “c” da Lei Federal nº
 14.133/2021 (Nova Lei de Licitações).
 Art. 7º Esta Lei entra em vigor na data de sua publicação.
 

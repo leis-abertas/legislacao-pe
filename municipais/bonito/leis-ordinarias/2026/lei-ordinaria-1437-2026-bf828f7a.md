@@ -51,7 +51,7 @@ www.diariomunicipal.com.br/amupe
 21
 
 Pernambuco , 22 de Setembro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4187
-Palácio ―José Abelardo Câncio de Godoy‖, em 17 de setembro de
+Palácio “José Abelardo Câncio de Godoy”, em 17 de setembro de
 2026.
 RUY BARBOSA
 Prefeito

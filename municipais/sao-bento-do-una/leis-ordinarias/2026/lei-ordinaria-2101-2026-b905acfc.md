@@ -30,7 +30,7 @@ são conferidas pela Lei Orgânica Municipal, faz saber que o Poder
 Legislativo Municipal aprovou e eu sanciono a seguinte Lei:
 Art. 1º O art. 5º da Lei Municipal nº 2.184, de 17 de setembro de
 2025, passa a vigorar com a seguinte redação:
-―Art. 5º Compete à Secretaria Municipal de Relações Institucionais,
+“Art. 5º Compete à Secretaria Municipal de Relações Institucionais,
 no âmbito da gestão do Fundo Municipal dos Direitos da Pessoa Idosa
 – FMDPI:
 I – coordenar e executar, em conjunto com o Conselho Municipal dos
@@ -55,12 +55,12 @@ VIII – encaminhar ao CMDPI os demonstrativos de gestão financeira
 elaborados pela Célula de Gestão Financeira da Secretaria Municipal
 de Finanças, tanto mensal quanto anualmente;
 IX – prestar apoio técnico, administrativo e logístico às atividades do
-Conselho Municipal dos Direitos da Pessoa Idosa.‖
+Conselho Municipal dos Direitos da Pessoa Idosa.”
 Art. 2º O inciso IV do art. 6º da Lei Municipal nº 2.184, de 17 de
 setembro de 2025, passa a vigorar com a seguinte redação:
-―IV – Emitir parecer sobre a prestação de contas anual e sobre os
+“IV – Emitir parecer sobre a prestação de contas anual e sobre os
 demonstrativos mensais apresentados pela Secretaria Municipal de
-Relações Institucionais.‖
+Relações Institucionais.”
 
 AVISO DE LICITAÇÃO FRACASSADA
 www.diariomunicipal.com.br/amupe

@@ -24,7 +24,7 @@ DISPUTA Nº PMSJB-DE-004/2026 - REPUBLICAÇÃO
 
 Determina ponto facultativo no período de Carnaval e
 altera o horário de expediente na quarta feira de
-―Ci z s‖
+“Ci z s”
 mi istr çã P b i
 Mu i í i
 São Caetano-PE e dá outras providências.

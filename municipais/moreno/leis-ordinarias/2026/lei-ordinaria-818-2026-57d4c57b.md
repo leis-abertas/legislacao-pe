@@ -59,7 +59,7 @@ Valor
 SECRETARIA MUNICIPAL DE GOVERNO
 33909300 – INDENIZAÇÕES E RESTITUIÇÕES
 
-INSTITUI O PROGRAMA „‟LAZER INCLUSIVO‟‟
+INSTITUI O PROGRAMA ‘’LAZER INCLUSIVO’’
 NO MUNICÍPO DE MORENO, VOLTADO À
 PROMOÇÃO DE ATIVIDADES DE LAZER,
 CULTURA,
@@ -76,7 +76,7 @@ Art. 1º Fica instituído, no âmbito do Município de Moreno, o
 Programa "LAZER INCLUSIVO" com o objetivo de garantir às
 pessoas com deficiência o acesso pleno e seguro a atividades de lazer,
 cultura, esporte e recreação, promovendo a inclusão social e o bemestar dessas pessoas.
-Art º O Programa „‟La er Inclusivo‟‟ tem por o jetivos:
+Art º O Programa ‘’La er Inclusivo’’ tem por o jetivos:
 I – Garantir a acessibilidade em espaços públicos e eventos de lazer
 promovidos ou apoiados pelo Poder Público Municipal;
 II – Desenvolver e apoiar ações culturais, esportivas e recreativas

@@ -26,7 +26,7 @@ atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei.
 Art. 1º O artigo 2º da Lei Municipal nº 3.551, de 2023, passa a ter a
 seguinte redação:
-―Art. 2º A presente doação busca regularizar a permuta de área dos
+“Art. 2º A presente doação busca regularizar a permuta de área dos
 quiosques situados na área da Praça Desembargador João Paes e Praga
 Amélia Soares Paes pela área destinada na referida Praça de
 Alimentação e possui como contemplados:
@@ -46,7 +46,7 @@ Maria do Carmo de Oliveira — CPF N° 421.241.824-04
 Maria Arinete da Silva Gomes — CPF N° 090.018.928-25
 Adeilson Ferreira da Silva — CPF N° 011.617.934-10
 Severino Clemente de Melo — CPF N° 211.988.454-49
-Itamar Figueira de Barros Correia - CPF Nº 104.807.304-15‖
+Itamar Figueira de Barros Correia - CPF Nº 104.807.304-15”
 Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas
 as disposições em contrário.
 Belo Jardim (PE), 30 de dezembro de 2025.

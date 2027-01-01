@@ -50,8 +50,8 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 275/2025, de autoria da
+“Lei decorrente do Projeto de Lei nº 275/2025, de autoria da
 vereadora Laura Karoline Monteiro da Silva (Karol), do Município
-Cabo de Santo Agostinho‖.
+Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

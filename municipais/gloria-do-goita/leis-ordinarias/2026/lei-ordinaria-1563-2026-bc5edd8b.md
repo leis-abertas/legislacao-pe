@@ -17,14 +17,14 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.563, DE 13 DE MAIO DE 2026.
 
 LEI MUNICIPAL Nº 1.563, DE 13 DE MAIO DE 2026.
-EMENTA: ―Fica instituído o Programa “Tendas
+EMENTA: “Fica instituído o Programa “Tendas
 Violetas” nos eventos culturais e de grande porte
 realizados em espaços Públicos no âmbito do
 Município de Glória do Goitá que tenham previsão
 de público superior a duas mil pessoas e dá outras
 providências.”
 
-Art. 6º - São ações do Programa ―Tendas Violetas‖:
+Art. 6º - São ações do Programa “Tendas Violetas”:
 I – O acolhimento das vítimas, mediante a oferta de acompanhamento
 até o carro, outro meio de transporte e/ou comunicação à polícia, além
 de outros recursos que estiverem ao alcance;
@@ -33,7 +33,7 @@ do local informando a existência das tendas para o auxílio da pessoa
 que se sinta em situação de risco ou vulnerabilidade.
 Art. 7º - São princípio desta lei:
 I – Engajamento capaz de assegurar a proatividade na implementação
-do Programa ―Tenda Violeta‖ no âmbito do Município de Glória do
+do Programa “Tenda Violeta” no âmbito do Município de Glória do
 Goitá/PE;
 
 O PREFEITO DO MUNICÍPIO DE GLÓRIA DO GOITÁ, no uso
@@ -44,7 +44,7 @@ II – Capacitação de gestores e colaboradores sobre como proceder em
 caso ou suspeita de abuso sexual, assédio sexual e importunação
 sexual nos eventos que trata essa lei;
 
-Art. 1º - Fica instituído o Programa ―Tendas Violetas‖ contra
+Art. 1º - Fica instituído o Programa “Tendas Violetas” contra
 violência sexual ocorrido em eventos culturais realizados em espaços
 públicos no âmbito do Município de Glória do Goitá que tenham
 previsão de públicos em número superior a duas mil pessoas.
@@ -55,7 +55,7 @@ elementos probatórios possíveis, garantindo através dos órgãos
 competentes aplicação de punição aos violadores/agressores.
 
 Parágrafo Único – O Programa de que trata esta Lei consiste na
-instalação de ―Tenda Violeta‖ em eventos culturais, festivos e de
+instalação de “Tenda Violeta” em eventos culturais, festivos e de
 
 www.diariomunicipal.com.br/amupe
 
@@ -64,7 +64,7 @@ www.diariomunicipal.com.br/amupe
 Pernambuco , 14 de Maio de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4095
 Art. 8º - O Poder Executivo poderá realizar convênios com outros
 órgãos públicos e universidades com o objetivo de viabilizar o
-oferecimento de orientação jurídica nas ―Tendas Violetas‖.
+oferecimento de orientação jurídica nas “Tendas Violetas”.
 
 Parágrafo Único – O Poder Executivo deve colocar a placa
 denominativa de que trata o caput, no início e término da via.
@@ -72,7 +72,7 @@ Art. 2° - Está Lei entra em vigor na data de sua publicação.
 
 Art. 9º - O órgão do Poder Executivo que emitir o alvará do evento
 comunicará aos órgãos públicos municipais sua ocorrência, para que
-articulem a organização das ―Tendas Violetas‖, com atendimento que
+articulem a organização das “Tendas Violetas”, com atendimento que
 incorporará, no mínimo, ações de saúde, assistência social e segurança
 pública.
 Art. 10 – As despesas decorrentes da execução desta Lei correrão por

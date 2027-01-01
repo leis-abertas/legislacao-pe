@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 DECRETO Nº 14 DE 09 DE JUNHO DE 2026.
 EMENTA: Declara situação anormal caracterizada
-como ―SITUAÇÃO DE EMERGÊNCIA‖, em todo o
+como “SITUAÇÃO DE EMERGÊNCIA”, em todo o
 município de Terra Nova afetada pela Estiagem.
 O PREFEITO DO MUNICÍPIO DE TERRA NOVA, ESTADO
 DE PERNAMBUCO, no uso das atribuições legais conferidas pelo

@@ -20,8 +20,8 @@ LEI Nº 5.442/2026
 Autoria: Chefe do Poder Executivo Municipal
 EMENTA: Institui e disciplina a concessão de
 benefício eventual, de natureza transitória e
-excepcional, denominado ―Auxílio Municipal
-Emergencial – AME‖, destinado às famílias que
+excepcional, denominado “Auxílio Municipal
+Emergencial – AME”, destinado às famílias que
 tiveram seus imóveis atingidos, com danos materiais
 
 Art. 4°. A concessão do benefício de que trata esta lei será

@@ -44,7 +44,7 @@ Art. 4º - A Feira de Alto Bonito terá como local oficial de realização
 na Rua Capitão Antônio Lourenco e rua Quirino Rodrigues, no
 Distrito de Alto Bonito, ficando vedada a mudança permanente de
 local sem autorização legislativa específica.
-Art. 5º - Fica instituído o ―Dia Municipal do Feirante‖, a ser
+Art. 5º - Fica instituído o “Dia Municipal do Feirante”, a ser
 comemorado anualmente no dia 25 de agosto, em homenagem aos
 trabalhadores e comerciantes que contribuem para o fortalecimento da
 feira livre e da economia local.
@@ -64,7 +64,7 @@ Art. 7º - As despesas decorrentes da execução desta Lei correrão por
 conta das dotações orçamentárias próprias, suplementadas se
 necessário.
 Art. 8º - Esta Lei entra em vigor na data de sua publicação.
-Palácio ―José Abelardo Câncio de Godoy‖, em 01 de julho de 2026.
+Palácio “José Abelardo Câncio de Godoy”, em 01 de julho de 2026.
 RUY BARBOSA
 Prefeito
 Publicado por:

@@ -25,9 +25,9 @@ No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
 Art. 1°. O art. 3°, da Lei Municipal n° 2.346, de 04 de junho de 2018,
-que ―Dispõe sobre a criação do Conselho Municipal de Segurança –
+que “Dispõe sobre a criação do Conselho Municipal de Segurança –
 CONSEG – no Município de Goiana, Estado de Pernambuco, e dá
-outras providências‖, passa a vigorar com a seguinte redação:
+outras providências”, passa a vigorar com a seguinte redação:
 "Art. 3° O Conselho Municipal de Segurança – CONSEG possui a
 seguinte composição:
 

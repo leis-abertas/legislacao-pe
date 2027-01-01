@@ -40,10 +40,10 @@ Proteção e Defesa Civil relatando a ocorrência deste desastre é
 favorável a declaração de SITUAÇÃO DE EMERGÊNCIA, por
 estiagem COBRADE 1.4.1.1.0.
 CONSIDERANDO a portaria MDR nº 260 de 02 de fevereiro de
-2022 que ―Estabelece procedimentos e critérios para a declaração de
+2022 que “Estabelece procedimentos e critérios para a declaração de
 situação de Emergência ou estado de calamidade pública pelos
 Municípios, Estados e Distrito Federal e para o reconhecimento
-federal‖;
+federal”;
 CONSIDERANDO competir ao Estado a preservação do bem-estar
 da população e das atividades socioeconômicas das regiões atingidas
 por eventos adversos, bem como a adoção imediata das medidas que

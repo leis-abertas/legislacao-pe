@@ -546,7 +546,7 @@ preservação do sigilo
 Área temática
 
 diante de situação de ameaça ou violação de direitos de crianças e
-adolescentes no Município‖.
+adolescentes no Município”.
 § 1º A redação deverá apresentar tese, desenvolvimento e conclusão,
 demonstrando compreensão da função do Conselho Tutelar, dos
 limites de sua atuação, da articulação com a rede de proteção, da
@@ -617,7 +617,7 @@ recurso ao COMDICA no prazo de três dias úteis, facultada
 reavaliação por profissional ou junta revisora diversa, quando
 possível.
 
-Art. 34. O tema obrigatório da redação será: ―Proteção integral,
+Art. 34. O tema obrigatório da redação será: “Proteção integral,
 prioridade absoluta e atuação em rede: o papel do Conselho Tutelar
 www.diariomunicipal.com.br/amupe
 

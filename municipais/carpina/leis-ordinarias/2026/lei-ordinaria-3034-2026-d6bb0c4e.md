@@ -39,7 +39,7 @@ CNM: 074807.2.0009003-74) no Cartório do 1º Ofício de Registro de
 Imóveis da Comarca de Carpina - PE.
 Art. 2º A parcela do terreno objeto da doação descrita no Art. 1º
 possui as dimensões de 30 metros X 41 metros e está localizada sob as
-coordenadas geográficas 7°47’43‖S/35°19’32‖W, limitando-se e
+coordenadas geográficas 7°47’43”S/35°19’32”W, limitando-se e
 confrontando-se na forma do memorial descritivo e planta técnica a
 serem apresentados no ato da escritura pública.
 Art. 3º O recebimento da presente doação fica vinculado ao encargo

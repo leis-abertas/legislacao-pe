@@ -28,8 +28,8 @@ RESOLVE:
 Art. 1º Conceder APOSENTADORIA VOLUNTÁRIA POR
 TEMPO DE CONTRIBUIÇÃO com proventos integrais a servidora,
 ROSENILDA MARIA DA SILVA CAVALCANTE, matrícula
-0.00020386, no cargo de ‗AGENTE COMUNITÁRIO DE SAÚDE‘
-‗nível único‘, lotada na Secretaria Municipal de Saúde do município
+0.00020386, no cargo de ‘AGENTE COMUNITÁRIO DE SAÚDE’
+‘nível único’, lotada na Secretaria Municipal de Saúde do município
 de Belo Jardim/PE, esta portaria foi deferida em atenção às
 disposições que trata o Artigo 6° da Emenda Constitucional 41/2003.
 Art. 2º Esta Portaria entra em vigor na data de sua publicação,

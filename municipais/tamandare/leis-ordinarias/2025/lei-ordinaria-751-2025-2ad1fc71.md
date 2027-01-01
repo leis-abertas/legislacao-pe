@@ -85,7 +85,7 @@ Art. 14º - A cor dos veículos será opcional, devendo o permissionário
 manter obrigatoriamente:
 I – adesivo lateral com número do alvará;
 II – brasão oficial do Município;
-III – inscrição ―TÁXI TAMANDARÉ‖;
+III – inscrição “TÁXI TAMANDARÉ”;
 IV – demais elementos definidos pelo Poder Executivo.
 CAPÍTULO VIII – TARIFAS E TAXÍMETRO
 

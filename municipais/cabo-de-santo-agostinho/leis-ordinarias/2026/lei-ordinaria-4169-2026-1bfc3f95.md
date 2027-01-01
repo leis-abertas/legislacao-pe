@@ -75,8 +75,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 257/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 257/2025, de autoria do vereador
 José Rodrigues da Silva (Rodrigo Neto) do Município Cabo de Santo
-Agostinho‖.
+Agostinho”.
 Publicado por:
 Ester Martins da Silva

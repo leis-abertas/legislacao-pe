@@ -37,15 +37,15 @@ Municipal de Vereadores aprovou e eu sanciono a seguinte LEI
 MUNICIPAL:
 Art. 1º O parágrafo único do art. 5º da Lei Municipal 159/2003 passa
 a vigorar com a seguinte redação:
-―Parágrafo único. Fica atribuída à concessionária de serviço público
+“Parágrafo único. Fica atribuída à concessionária de serviço público
 de distribuição de energia elétrica a responsabilidade tributária pela
 arrecadação da CIP - Contribuição para Custeio da Iluminação
 Pública - a ser lançada para pagamento juntamente com a fatura
 mensal de consumo de energia elétrica dos usuários, nos termos desta
-Lei.‖ (NR)
+Lei.” (NR)
 Art. 2º A Lei Municipal 159/2003 passa a vigorar acrescida dos
 seguintes dispositivos:
-―Art. 5º-A. Compete à Secretaria Municipal de Finanças a
+“Art. 5º-A. Compete à Secretaria Municipal de Finanças a
 administração e fiscalização da contribuição que trata esta Lei.
 § 1º O repasse dos valores arrecadados pela concessionária de energia
 elétrica deverá ocorrer até o quinto dia útil do mês subsequente ao da
@@ -70,7 +70,7 @@ da ANEEL.
 Art. 5º-B. A concessionária deverá manter cadastro atualizado das
 unidades consumidoras e contribuintes adimplentes e inadimplentes,
 fornecendo à Secretaria Municipal de Finanças os respectivos dados,
-inclusive por meio eletrônico, nos prazos regulamentares.‖ (NR)
+inclusive por meio eletrônico, nos prazos regulamentares.” (NR)
 Art. 3º Esta Lei entra em vigor na data de sua publicação, revogam-se
 as disposições em contrário.
 Carnaubeira da Penha-PE, Gabinete do Prefeito, 20 de agosto de
@@ -203,7 +203,7 @@ elaborada pela Procuradoria do Município, incorporando as alterações
 da Lei Municipal nº 297, de 13 de janeiro de 2015, e da Lei Municipal
 nº 579-A, de 20 de agosto de 2025.
 A Lei Municipal nº 297, de 13 de janeiro de 2015, refere-se à tabela
-como constante do ―Anexo Único‖ da Lei nº 159/2003; todavia, a Lei
+como constante do “Anexo Único” da Lei nº 159/2003; todavia, a Lei
 nº 159/2003 não possui anexo, veiculando as tabelas no próprio art.
 4º, incisos I e II, onde o reajuste foi incorporado.
 Publicado por:

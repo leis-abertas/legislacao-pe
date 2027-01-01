@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N° 405/2026, DE 10 DE FEVEREIRO DE 2026
 
 LEI MUNICIPAL N° 405/2026, DE 10 DE FEVEREIRO DE 2026
-Inclui o inciso ―IV‖ ao Art. 5º da Lei Municipal nº
+Inclui o inciso “IV” ao Art. 5º da Lei Municipal nº
 396 de 09 de outubro de 2025, que dispõe sobre a
 elaboração do Plano Plurianual para o quadriênio
 2026-2029 e dá outras providências.
@@ -28,7 +28,7 @@ faço saber que a Câmara Municipal de Vereadores deste Município
 aprovou e eu sanciono a presente Lei Municipal:
 Art. 1º O Art. 5º da Lei nº 396 de 09 de outubro de 2025, passa a
 vigorar com as seguintes alterações:
-―Art. 5º Para cumprimento das legislações que disciplinam o Plano
+“Art. 5º Para cumprimento das legislações que disciplinam o Plano
 Plurianual e para efeito desta Lei, entende-se por:
 (...)
 
@@ -93,8 +93,8 @@ em regime de acompanhamento educacional contínuo dos estudantes
 surdos, não se organizando por número fixo de aulas, tampouco por
 lógica de jornada docente.
 DO ESCLARECIMENTO JURÍDICO
-A menção anterior à distribuição da carga horária em ―aulas de 50
-minutos‖ e à previsão de ―planejamento quinzenal‖ não corresponde
+A menção anterior à distribuição da carga horária em “aulas de 50
+minutos” e à previsão de “planejamento quinzenal” não corresponde
 à natureza jurídica e funcional do cargo de Tradutor e Intérprete
 de Libras, configurando erro material, passível de correção pela
 Administração Pública, sem geração de direito adquirido, conforme

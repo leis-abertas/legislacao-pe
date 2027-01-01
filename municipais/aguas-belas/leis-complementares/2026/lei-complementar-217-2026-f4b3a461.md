@@ -32,13 +32,13 @@ Orgânica Municipal, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e eu sanciono a seguinte Lei Complementar:
 Art. 1º. O artigo 2º da Lei Complementar n. 207/2025 passa a vigorar
 da seguinte forma:
-‖Art. 2º - A remuneração do cargo de Secretário Executivo
+”Art. 2º - A remuneração do cargo de Secretário Executivo
 Previdenciário, Símbolo CC-1, criado pela Lei Complementar nº 105,
 de 22 de junho de 2015, fica equiparada à dos Secretários da
 Administração Municipal Direta.
 § 1º A remuneração dos demais cargos componentes do Instituto de
 Previdência de Águas Belas – PE, passa a vigorar em conformidade
-com o anexo I desta lei‖
+com o anexo I desta lei”
 Art. 2º. Esta Lei entrara em vigor com data retroativa a 01 de maio de
 2026.
 Art. 3°. Ficam revogadas as disposições em contrário.

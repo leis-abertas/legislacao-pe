@@ -24,8 +24,8 @@ primeiro sacerdote a exercer o ministério católico na cidadede
 Tamandaré, Padre Paulo Punt, reconhecendo sua relevância histórica e
 espiritual para a comunidade local.
 
-EMENTA: Institui o ―Dia Municipal do
-Influenciador Digital‖ no Município de Tamandaré e
+EMENTA: Institui o “Dia Municipal do
+Influenciador Digital” no Município de Tamandaré e
 o inclui no Calendário Oficial de Eventos Culturais
 do Município.
 
@@ -38,11 +38,11 @@ O PREFEITO DO MUNICÍPIO DE TAMANDARÉ, Estado de
 Pernambuco, no uso de suas atribuições legais que lhes são conferidas
 pela Lei Orgânica Municipal, FAZ SABER que a Câmara Municipal
 de Tamandaré aprovou e EU sanciono a seguinte lei:
-Art. 1º Fica instituído, no âmbito do Município de Tamandaré, o ―Dia
-Municipal do Influenciador Digital‖, a ser comemorado anualmente
+Art. 1º Fica instituído, no âmbito do Município de Tamandaré, o “Dia
+Municipal do Influenciador Digital”, a ser comemorado anualmente
 em 30 de novembro, integrando o Calendário Oficial de Eventos
 Culturais do Município.
-Art. 2º O ―Dia Municipal do Influenciador Digital‖ tem por objetivo
+Art. 2º O “Dia Municipal do Influenciador Digital” tem por objetivo
 reconhecer, valorizar e promover a atuação dos criadores de conteúdo
 digital que contribuem para a difusão da cultura, do turismo, da
 informação e da identidade local de Tamandaré.

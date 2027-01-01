@@ -321,7 +321,7 @@ fundamental;
 •
 Ampliar o acesso às consultas e exames especializados, com
 otimização do sistema de regulação municipal, potencializando o
-monitoramento das OCI‘s;
+monitoramento das OCI’s;
 •
 Reduzir o tempo de espera para procedimentos de média
 complexidade, conforme parâmetros pactuados na Programação
@@ -761,7 +761,7 @@ central, conforme normas oficiais;
 Implementar sistema de rastreabilidade por lote e validade,
 especialmente dos materiais de gênero alimentício (café e açúcar);
 •
-Implantar ―oficina‖ para a recuperação de bens móveis, com o
+Implantar “oficina” para a recuperação de bens móveis, com o
 objetivo de promover a redução de custos para os cofres públicos do
 município;
 
@@ -1310,7 +1310,7 @@ referente ao orçamento fiscal;
 Informações complementares;
 •
 Dados consolidados do Orçamento da Criança e do Adolescente.
-§3º - Em cumprimento ao disposto no caput e na alínea ―e‖ do inciso
+§3º - Em cumprimento ao disposto no caput e na alínea “e” do inciso
 I, do artigo 4o da Lei Complementar Federal no101 de 2000, a
 alocação na Lei Orçamentária será feita de forma a propiciar o
 controle de custos das ações e a avaliação dos resultados dos
@@ -1555,8 +1555,8 @@ obedecerão aos limites estabelecidos no Art. 73 da Lei Federal nº
 Art. 28 – No caso do comprometimento das metas de resultado
 primário e nominal, estabelecidas no Anexo de Metas Fiscais da
 presente lei, por uma insuficiente realização da receita, os Poderes
-Legislativo e Executivo, nos termos do artigo 4°, inciso I, alíneas ―a‖
-e ―b‖, e do artigo 9º da Lei Complementar Federal n° 101, de 04 de
+Legislativo e Executivo, nos termos do artigo 4°, inciso I, alíneas “a”
+e “b”, e do artigo 9º da Lei Complementar Federal n° 101, de 04 de
 Maio de 2000, promoverão limitações ao empenhamento da despesa e
 movimentação financeira, por atos próprios e nos montantes
 necessários.
@@ -1665,8 +1665,8 @@ CAPÍTULO VI
 DAS DESPESAS COM PESSOAL E ENCARGOS SOCIAIS E
 BENEFÍCIOS
 Art. 35 – A política de pessoal, abrangendo servidores ativos e
-inativos do município, será objeto de negociação com ―as entidades
-classistas e sindicais‖, formalizada por atos e instrumentos normativos
+inativos do município, será objeto de negociação com “as entidades
+classistas e sindicais”, formalizada por atos e instrumentos normativos
 próprios, submetidos à deliberação da Câmara Municipal de Gravatá,
 nos termos da legislação vigente.
 §1º - A negociação de que trata o caput dar-se-á por meio de mesa
@@ -1894,8 +1894,8 @@ fortalecimento de vínculos, prevenção de vulnerabilidades, apoio ao
 desenvolvimento integral na primeira infância e articulação com o
 PAIF, os CRAS, a vigilância socioassistencial e a rede intersetorial.
 Art. 52 - Das Políticas de Segurança na Primeira Infância:
-§1º Será instituído, no âmbito do Município, o Programa ―Primeira
-Infância Segura: Proteção e Cuidado desde os Primeiros Anos‖, com a
+§1º Será instituído, no âmbito do Município, o Programa “Primeira
+Infância Segura: Proteção e Cuidado desde os Primeiros Anos”, com a
 finalidade de promover ações integradas de prevenção à violência,
 proteção social em parceria com a Guarda Civil Municipal;
 §2º Implementar o Programa Guarda Amiga da Criança – Guarda

@@ -216,7 +216,7 @@ adquiridos ou remidos;
 II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos
 devidos até a data da partilha ou adjudicação, limitada esta
 responsabilidade ao montante do quinhão, do legado ou da meação;
-III - o espólio, pelos tributos devidos pelo ―de cujus‖ até a data da
+III - o espólio, pelos tributos devidos pelo “de cujus” até a data da
 abertura da sucessão.
 Art. 29. A pessoa jurídica de direito privado que resultar da fusão,
 transformação ou incorporação de outra é responsável pelos tributos
@@ -695,7 +695,7 @@ sendo o valor das parcelas corrigidas monetariamente, condicionandose a eficáci
 
 I - pelo fisco, nos casos de:
 
-§1º. O parcelamento a ser concedido, nos termos do ―caput‖ deste
+§1º. O parcelamento a ser concedido, nos termos do “caput” deste
 artigo, estará condicionado ao valor mínimo de cada parcela,
 conforme os seguintes critérios:
 
@@ -1432,7 +1432,7 @@ apresentação de forma inexata ou incompleta;
 m) R$ 500,00 (quinhentos reais) pela não apresentação, na forma e
 prazo estabelecidos na legislação tributária, de quaisquer declarações
 previstas na legislação tributária deste município e não relacionada
-nas alíneas ―a‖ a ―l‖ do inciso IX deste artigo.
+nas alíneas “a” a “l” do inciso IX deste artigo.
 X – R$ 800,00 (oitocentos reais) por recusar, independentemente de
 cargo, ofício ou função, ministério, atividade ou profissão, a exibição
 de livros ou documentos fiscais, embaraçar, iludir, dificultar ou
@@ -1675,25 +1675,25 @@ c) templos de qualquer culto;
 d) livros, jornais, periódicos e o papel destinado à sua impressão;
 VII - estabelecer diferença tributária entre bens e serviços de qualquer
 natureza em razão de sua procedência ou destino.
-§1°. A vedação do inciso VI, ―a‖, é extensiva às autarquias e às
+§1°. A vedação do inciso VI, “a”, é extensiva às autarquias e às
 fundações instituídas e mantidas pelo Poder Público, no que se refere
 ao patrimônio e aos serviços, vinculados às suas finalidades essenciais
 ou às delas decorrentes.
-§2°. As vedações do inciso VI, ―a‖, e do parágrafo anterior não se
+§2°. As vedações do inciso VI, “a”, e do parágrafo anterior não se
 aplicam ao patrimônio e aos serviços relacionados com a exploração
 de atividades econômicas regidas pelas normas aplicáveis a
 empreendimentos privados, ou em que haja contraprestação ou
 pagamento de preço ou tarifa pelo usuário, nem exoneram o
 promitente comprador da obrigação de pagar imposto relativamente
 ao bem imóvel.
-§3°. A vedação expressa no inciso VI, alíneas ―b‖ e ―c‖,
+§3°. A vedação expressa no inciso VI, alíneas “b” e “c”,
 compreendem somente o patrimônio e os serviços relacionados com
 as finalidades essenciais das entidades nelas mencionadas.
 §4°. O disposto no inciso VI não exclui a atribuição por lei, às
 entidades nele referidas, da condição substituto tributário e não as
 dispensa da prática de atos previstos em lei, assecuratórias do
 cumprimento de obrigações tributárias por terceiros.
-§5°. O disposto na alínea ―b‖ do inciso VI é subordinado à
+§5°. O disposto na alínea “b” do inciso VI é subordinado à
 observância, pelas entidades nele referidas, dos requisitos seguintes:
 I - não distribuírem qualquer parcela de seu patrimônio ou de suas
 rendas, a qualquer título;
@@ -2686,7 +2686,7 @@ a) guarda e vigilância;
 b) limpeza e conservação;
 c) laboratórios de análises, de patologia e de eletricidade médica e
 assemelhados, quando a assistência a seus pacientes se fizerem sem
-intervenção das atividades referidas na alínea ―i‖, inciso I, deste
+intervenção das atividades referidas na alínea “i”, inciso I, deste
 artigo;
 d) bancos de sangue, de pele, de olhos, de sêmen e congêneres, bem
 como por prestadores de serviços que executem remoção de pacientes,
@@ -2807,7 +2807,7 @@ registrados no local do domicílio do tomador do serviço.
 §6º. Compete as administradoras de cartão de crédito e débito
 providenciar o registro a que se refere o §5° deste artigo, na forma do
 regulamento.
-§7º. O sujeito passivo a que refere o ―caput‖ deste artigo deverá
+§7º. O sujeito passivo a que refere o “caput” deste artigo deverá
 declarar as operações fiscais referentes aos serviços elencados, na
 forma e prazos a ser regulamentado por ato do Chefe do Poder
 Executivo.
@@ -2876,7 +2876,7 @@ prestador do serviço, quando o tomador haja procedido à retenção na
 fonte, comprovado mediante instrumentos dotados de requisitos
 mínimos, estipulados em regulamento.
 
-§2º. Para efeito do disposto no ―caput‖ deste artigo, não são
+§2º. Para efeito do disposto no “caput” deste artigo, não são
 dedutíveis do preço dos serviços:
 
 §3º. A elisão de que trata o inciso I deste artigo, far-se-á aplicando-se
@@ -2980,7 +2980,7 @@ Estado de Pernambuco – SINDUSCON – PE, suas classificações e
 valores, no caso da prestação dos serviços referentes aos itens 7.02 e
 7.05 da lista de serviços constante do Art. 120 desta Lei
 Complementar e, em especial, quando se tratar do arbitramento a que
-se refere o art. 191 alínea ―d‖ desta Lei;
+se refere o art. 191 alínea “d” desta Lei;
 VIII – informações, dados e estatísticas de controle e
 acompanhamento de setores econômicos fornecidos por órgãos e
 entidades oficiais.
@@ -3128,7 +3128,7 @@ estimado e o montante efetivamente devido serão:
 V - quando se tratar de contribuinte pessoa física.
 
 I - recolhidas no prazo de até 30 (trinta) dias, contados da data da
-notificação referida no ―caput‖ deste artigo;
+notificação referida no “caput” deste artigo;
 
 VI - quando se tratar de prestadores de serviços de diversões públicas,
 não estabelecidos neste Município ou que não possuam inscrição no
@@ -3375,7 +3375,7 @@ Auto de Infração cabível.
 Art. 163. Os livros fiscais, que observarão modelos próprios e serão
 impressos com folhas tipograficamente numeradas, só poderão ser
 usados, depois de visados pela repartição fazendária competente,
-mediante ―termo de abertura‖.
+mediante “termo de abertura”.
 §1°. Os livros novos somente serão autenticados pela Fazenda
 Municipal, mediante apresentação dos livros correspondentes, prestes
 a serem encerrados, ressalvadas as hipóteses de início de atividade e
@@ -3392,7 +3392,7 @@ disposições legais, excludentes ou limitativas dos direitos do Fisco, de
 examinar livros, arquivos, documentos, papéis e feitos comerciais e
 fiscais.
 §4º. Os livros fiscais e comerciais, notas fiscais e documentos citados
-no ―caput‖ deste artigo poderão ser examinados, pelos agentes do
+no “caput” deste artigo poderão ser examinados, pelos agentes do
 fisco municipal, fora do estabelecimento do sujeito passivo, desde que
 lavrado termo escrito de retenção pela autoridade fiscal, em que se
 especifiquem a quantidade, espécie, natureza e condições dos livros e
@@ -3431,7 +3431,7 @@ serviços, pessoa física ou empresa, não as possuam e necessitem
 emiti-las, cabendo ao regulamento disciplinar sua operação.
 §1°. O regulamento poderá dispensar a emissão de nota fiscal, para
 estabelecimentos que utilizem sistema de controle do seu movimento
-diário, baseado em máquinas registradoras, que expeçam ―cupons‖
+diário, baseado em máquinas registradoras, que expeçam “cupons”
 numerados sequencialmente, para cada operação, e disponham de
 totalizadores.
 §2°. A Fazenda Municipal poderá exigir a autenticação das fitas, bem
@@ -3634,12 +3634,12 @@ IMPOSTO
 Art. 181. Considera-se ocorrido o fato gerador em 1º de janeiro do
 ano a que corresponda o lançamento, ressalvadas as edificações
 construídas durante o exercício, cujo fato gerador ocorrerá,
-inicialmente, na data da concessão do ―habite-se‖, ou quando do
-cadastramento ―ex-offício‖, sendo o imposto referente a edificação
+inicialmente, na data da concessão do “habite-se”, ou quando do
+cadastramento “ex-offício”, sendo o imposto referente a edificação
 calculado de modo proporcional a quantidade de meses restantes para
 o término do ano fiscal, não se considerando fração de mês e
-incluindo-se o mês da concessão do ―habite-se‖ ou cadastramento
-―ex-offício‖.
+incluindo-se o mês da concessão do “habite-se” ou cadastramento
+“ex-offício”.
 Art. 182. A notificação do lançamento de que trata o art. 180 desta
 Lei Complementar será realizada pela publicação do calendário de
 pagamento em Diário Oficial ou em outro meio de comunicação em
@@ -3768,7 +3768,7 @@ II - poderá ser dividido em até 10 (dez) parcelas iguais, a critério da
 Secretaria Municipal de Finanças, desde que o valor de cada parcela
 não seja inferior a R$ 50,00 (cinquenta) reais.
 §1º. Todas as expedições de alvarás de desmembramento,
-loteamentos, remembramentos e bem assim atestados de ―habite-se‖
+loteamentos, remembramentos e bem assim atestados de “habite-se”
 para edifícios somente serão liberados quando:
 a) alvarás de desmembramentos e loteamentos - quando da quitação
 plena do IPTU da área a ser fracionada;
@@ -3790,7 +3790,7 @@ II - Tratando-se de terreno, corresponderá ao resultado da
 multiplicação de sua área pelo valor básico do metro quadrado por
 zona, conforme o mapa da Planta Genérica de Valores, multiplicandose pelo fator de valorização ou depreciação do terreno.
 
-d) no processo de expedição do ―habite-se‖, constatando-se a falta de
+d) no processo de expedição do “habite-se”, constatando-se a falta de
 recolhimento do ISS relativo à execução das atividades prestacionais,
 o proprietário da obra será responsável pelo pagamento de referido
 imposto.
@@ -4248,7 +4248,7 @@ as seguintes informações:
 d) licença para o exercício de atividades econômicas em áreas
 públicas;
 e) licença para abate de animais;
-f) licença para execução de obras, loteamentos e ―habite-se‖;
+f) licença para execução de obras, loteamentos e “habite-se”;
 g) licença para ocupação de áreas em praças, vias e logradouros
 públicos;
 h) licença ambiental;
@@ -4553,7 +4553,7 @@ da Prefeitura.
 SEÇÃO VI
 DA TAXA DE LICENÇA PARA EXECUÇÃO DE OBRAS
 Art. 251. A Taxa de Licença para execução de obras particulares,
-arruamentos, loteamentos e ―habite-se‖ é devida em todos os casos de
+arruamentos, loteamentos e “habite-se” é devida em todos os casos de
 construção, reconstrução, reforma, acréscimo, reparação, demolição
 de prédios, muros, calçadas e quaisquer tapumes.
 Art. 252. A taxa será devida pela análise, aprovação do projeto e
@@ -4621,9 +4621,9 @@ loteamentos;
 IV - obrigações do loteador ou arruador com referência a obras de
 terraplanagem e urbanização.
 Art. 255. As novas edificações só poderão ser ocupadas após a
-expedição do respectivo ―Habite-se‖, mediante vistoria procedida por
+expedição do respectivo “Habite-se”, mediante vistoria procedida por
 técnicos da Prefeitura.
-§1º. Nenhum atestado de ―habite-se" será fornecido para imóveis
+§1º. Nenhum atestado de “habite-se" será fornecido para imóveis
 construídos em terrenos que não estejam devidamente legalizados
 com matrícula próprias no ofício de registro de imóveis.
 §2º. A ocupação do prédio antes da concessão do "habite-se" sujeitará
@@ -4930,7 +4930,7 @@ IV - serviços e obras de abastecimento de água potável, esgotos,
 instalações de redes elétricas, telefônicas, de transportes e
 comunicações em geral ou de suprimento de gás;
 V - proteção contra secas, inundações, erosões e de saneamento e
-drenagem em geral, retificação e regularização de cursos d‘água e
+drenagem em geral, retificação e regularização de cursos d’água e
 irrigação;
 VI - construção, pavimentação e melhoramento de estradas de
 rodagem;
@@ -6055,7 +6055,7 @@ b) na data de confirmação do recebimento no endereço eletrônico
 indicado pelo sujeito passivo;
 c) na data em que o sujeito passivo efetuar consulta ao endereço
 eletrônico a ele atribuído pela administração tributária, se ocorrida
-antes do prazo previsto na alínea ―a‖ deste inciso.
+antes do prazo previsto na alínea “a” deste inciso.
 IV - se por tomada de conhecimento, na data em que a parte tiver
 vista do processo ou nele se manifestar;
 V - 15 (quinze) dias após a publicação do edital, se este for o meio

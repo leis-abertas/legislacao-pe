@@ -17,15 +17,15 @@ baixado_em: 2026-10-15
 # LEI Nº 4.207, DE 27 DE ABRIL DE 2026
 
 LEI Nº 4.207, DE 27 DE ABRIL DE 2026
-INSTITUI O ―DIA DE PREVENÇÃO AO
+INSTITUI O “DIA DE PREVENÇÃO AO
 SUICÍDIO DE ADOLESCENTES ATRAVÉS DA
-PRÁTICA DE ESPORTES‖, A SER CELEBRADO
+PRÁTICA DE ESPORTES”, A SER CELEBRADO
 ANUALMENTE NO DIA 10 DE SETEMBRO
 O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:
-Art. 1º Institui o ―Dia de Prevenção ao Suicídio de Adolescentes
-através da Prática de Esportes‖, no município do Cabo de Santo
+Art. 1º Institui o “Dia de Prevenção ao Suicídio de Adolescentes
+através da Prática de Esportes”, no município do Cabo de Santo
 Agostinho, a ser celebrado anualmente no dia 10 de setembro.
 Art. 2º Esta Lei tem como objetivos:
 
@@ -68,9 +68,9 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 LUIZ CABRAL DE OLIVEIRA FILHO
 -Prefeito –
 
-―Lei decorrente do Projeto de Lei nº 023/2026, de autoria do Vereador
+“Lei decorrente do Projeto de Lei nº 023/2026, de autoria do Vereador
 Mário Anderson da Silva Barreto (Anderson Bocão), do Município
-Cabo de Santo Agostinho‖.
+Cabo de Santo Agostinho”.
 
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA

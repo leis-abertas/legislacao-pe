@@ -46,7 +46,7 @@ consignações de descontos e outras operações em folha de pagamento
 por meio da internet.
 
 Art. 4°. Esta Lei entra em vigor na data de sua publicação.
-Palácio ―José Abelardo Câncio de Godoy‖, em 03 de julho de 2026.
+Palácio “José Abelardo Câncio de Godoy”, em 03 de julho de 2026.
 RUY BARBOSA
 Prefeito
 Publicado por:

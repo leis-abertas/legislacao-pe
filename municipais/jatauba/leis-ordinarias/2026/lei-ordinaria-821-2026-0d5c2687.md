@@ -271,13 +271,13 @@ as providências a serem tomadas, caso os riscos se concretizem,
 integra esta Lei por meio do ANEXO III.
 Art. 12. Os recursos de reserva de contingência serão destinados ao
 atendimento de passivos contingentes e outros riscos e eventos fiscais
-imprevistos, consoante disposições da alínea ―b‖ do inciso III, do art.
+imprevistos, consoante disposições da alínea “b” do inciso III, do art.
 5º da Lei Complementar nº 101/2000.
 § 1º Serão destinados no orçamento recursos exclusivamente do
 orçamento fiscal para a reserva de contingência de pelo menos 2%
 (dois por cento) da receita corrente líquida estimada.
 § 2º Na hipótese de não utilização da reserva de contingência nos fins
-previstos no art. 5º, inciso III, alínea ―b‖ da Lei Complementar nº 101,
+previstos no art. 5º, inciso III, alínea “b” da Lei Complementar nº 101,
 de 2000, a reserva poderá ser usada como recursos orçamentários para
 abertura de créditos adicionais em 2027, nos termos do inciso III, do §
 1º do art. 43 da Lei Federal nº 4.320, de 1964.
@@ -563,7 +563,7 @@ Metas Fiscais desta Lei Complementar.
 coordenado pelo órgão de planejamento do município em parceria
 com o órgão de finanças.
 Art. 38. As despesas e as receitas serão demonstradas de forma
-sintética e agregada, evidenciado o ―superávit‖ corrente, no orçamento
+sintética e agregada, evidenciado o “superávit” corrente, no orçamento
 anual.
 Art. 39. A Modalidade de Aplicação com dígitos 99 será utilizada
 para classificação orçamentária de reserva de contingência.
@@ -597,7 +597,7 @@ forem incluídas ou alteradas.
 constantes na proposta orçamentária destinadas a investimentos
 referentes a obras em andamento, para servir de recursos para
 emendas destinadas a novos investimentos e as destinadas às despesas
-de que tratam as alíneas ―a‖ a ―c‖ do inciso II, do § 3º, do art. 166 da
+de que tratam as alíneas “a” a “c” do inciso II, do § 3º, do art. 166 da
 Constituição Federal.
 Art. 43. As emendas feitas ao projeto de lei orçamentária e seus
 anexos, consideradas inconstitucionais ou contrárias ao interesse
@@ -839,7 +839,7 @@ de empenho, liquidação e pagamento, nos termos do disposto na Lei
 nº 4.320, de 17 de março de 1964, utilizando-se a modalidade de
 aplicação 91.
 § 4º É vedada a execução orçamentária de programação que utilize a
-designação ―a definir‖ ou outra que não permita a sua identificação
+designação “a definir” ou outra que não permita a sua identificação
 precisa.
 Art. 66. As despesas serão vinculadas às fontes de receita destinadas a
 seu pagamento, desde a dotação orçamentária respectiva, que conterá

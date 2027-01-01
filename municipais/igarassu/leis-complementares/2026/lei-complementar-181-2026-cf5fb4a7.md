@@ -585,7 +585,7 @@ ENQUANDRAMENTO FUNCIONAL
 No mínimo 03 (três) anos da Classe Especial.
 Subinspetor da Guarda Civil Municipal.
 A promoção à Classe Subinspetor fica condicionada à disponibilidade de vagas dentro do percentual de
-12% (doze por cento) do efetivo da corporação, previsto no art. 10, IV, ―b‖ bem como os critérios de
+12% (doze por cento) do efetivo da corporação, previsto no art. 10, IV, “b” bem como os critérios de
 promoção por merecimento e antiguidade previstos no art. 17, inexistindo promoção automática após o
 decurso de 03 (três) anos na Classe Guarda Civil Municipal Especial.
 
@@ -595,7 +595,7 @@ SITUAÇÃO ATUAL
 SITUAÇÃO APÓS ENQUADRAMENTO
 No mínimo 03 (três) anos na Classe Subinspetor Inspetor da Guarda Civil Municipal.
 A promoção à Classe Inspetor fica condicionada à disponibilidade de vagas dentro do percentual de 8%
-(oito por cento) do efetivo da corporação, previsto no art. 10, IV, ―b‖ bem como os critérios de promoção
+(oito por cento) do efetivo da corporação, previsto no art. 10, IV, “b” bem como os critérios de promoção
 por merecimento e antiguidade previstos no art. 17, inexistindo promoção automática após o decurso de
 03 (três) anos na Classe Subinspetor da Guarda Civil Municipal.
 

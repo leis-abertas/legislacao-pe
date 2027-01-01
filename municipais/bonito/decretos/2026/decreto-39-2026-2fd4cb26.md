@@ -29,11 +29,11 @@ D E C R E T A:
 Art. 1º - Fica instituído Ponto Facultativo nas repartições públicas da
 Administração Direta e Indireta do Município do Bonito, nos dias 23 e
 24 de junho de 2026 (terça-feira e quarta-feira).
-Parágrafo único - O disposto no ―caput‖ deste artigo não se aplica
+Parágrafo único - O disposto no “caput” deste artigo não se aplica
 às unidades de saúde, segurança urbana, além de outras unidades cujas
 atividades não possam sofrer solução de continuidade.
 Art. 3º - Este Decreto entrará em vigor na data de sua publicação.
-Palácio ―José Abelardo Câncio de Godoy‖, em 19 de junho de 2026.
+Palácio “José Abelardo Câncio de Godoy”, em 19 de junho de 2026.
 
 cães e gatos, prevenção de zoonoses, acolhimento, tratamento e bemestar animal.
 Parágrafo único. Para a consecução dos objetivos previstos nesta
@@ -68,7 +68,7 @@ conta das dotações orçamentárias próprias consignadas ao Fundo
 Municipal de Saúde do Bonito, no exercício financeiro de 2026,
 podendo ser suplementadas se necessário.
 Art. 7º. Esta Lei entra em vigor na data de sua publicação.
-Palácio ―José Abelardo Câncio de Godoy‖, em 16 de junho de 2026.
+Palácio “José Abelardo Câncio de Godoy”, em 16 de junho de 2026.
 RUY BARBOSA
 Prefeito
 

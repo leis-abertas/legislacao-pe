@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI Nº 823 DE 04 DE FEVEREIRO DE 2026.
 
 LEI Nº 823 DE 04 DE FEVEREIRO DE 2026.
-EMENTA: ―Dispõe sobre a ampliação do
+EMENTA: “Dispõe sobre a ampliação do
 quantitativo do cargo de Agente Administrativo na
 Estrutura Administrativa do Poder Legislativo do
 Município de Angelim, cria gratificação específica

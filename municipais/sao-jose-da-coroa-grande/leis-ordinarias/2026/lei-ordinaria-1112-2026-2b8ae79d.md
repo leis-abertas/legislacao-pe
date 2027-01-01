@@ -312,7 +312,7 @@ imprevistos, consoante disposições da alínea "b" do inciso III, do art.
 orçamento fiscal para a reserva de contingência de pelo menos 1,00%
 (um por cento) da receita corrente liquida estimada.
 § 2º Na hipótese de não utilização da reserva de contingência nos fins
-previstos no art. 50, inciso III, alínea ―b" da Lei Complementar no
+previstos no art. 50, inciso III, alínea “b" da Lei Complementar no
 101/2000, a reserva poderá ser usada como recursos orçamentários
 para abertura de créditos adicionais a partir de julho de 2027, nos
 termos do inciso III, do § 1º do art. 43 da Lei Federal no 4.320, de
@@ -631,7 +631,7 @@ Art. 48. Não poderão ser anuladas, total ou parcialmente, dotações
 constantes na proposta orçamentária destinadas a investimentos
 referentes a obras em andamento, para servir de recursos para
 emendas destinadas a novos investimentos e as destinadas as despesas
-de que tratam as alíneas ―a" a "c" do inciso II, do § 3º, do art. 166 da
+de que tratam as alíneas “a" a "c" do inciso II, do § 3º, do art. 166 da
 Constituição Federal.
 Art. 49. As emendas feitas ao projeto de lei orçamentária e seus
 anexos, consideradas inconstitucionais ou contrárias ao interesse

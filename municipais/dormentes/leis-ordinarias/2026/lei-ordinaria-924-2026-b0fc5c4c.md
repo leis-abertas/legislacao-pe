@@ -34,7 +34,7 @@ FEDERAISVINCULADOS
 700 000 Outras Transf. Conven/Inst.Cong. União
 
 Ementa: Abre créditos adicionais especial junto ao
-Orçamento Municipal e dá outras providências‖.
+Orçamento Municipal e dá outras providências”.
 www.diariomunicipal.com.br/amupe
 
 45

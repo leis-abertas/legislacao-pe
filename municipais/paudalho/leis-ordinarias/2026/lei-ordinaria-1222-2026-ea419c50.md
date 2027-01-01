@@ -29,7 +29,7 @@ Art. 1º Fica estabelecido que as bandas marciais, fanfarras e demais
 corporações musicais participantes do desfile cívico oficial de
 Paudalho deverão executar ao menos um dobrado, prioritariamente,
 durante suas apresentações.
-Art. 2º Para os fins desta Lei consideram-se ―dobrados‖ as
+Art. 2º Para os fins desta Lei consideram-se “dobrados” as
 composições musicais de caráter marcial, tradicionalmente utilizadas
 em desfiles e solenidades cívicas, reconhecidas por seu ritmo binário e
 andamento marcado.

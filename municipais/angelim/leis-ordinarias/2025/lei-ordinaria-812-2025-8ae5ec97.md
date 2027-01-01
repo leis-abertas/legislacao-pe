@@ -31,7 +31,7 @@ para elaboração e execução do orçamento do Município de Angelim
 para o exercício financeiro de 2026, em cumprimento ao disposto no
 art. 165, § 2º da Constituição Federal, art. 4º da Lei Complementar nº
 101, de 04 de maio de 2000, art. 124 § 1º da Constituição do Estado
-de Pernambuco e art. 4º inciso I, alínea ―b‖ da Lei Orgânica
+de Pernambuco e art. 4º inciso I, alínea “b” da Lei Orgânica
 Municipal observadas as normas financeiras estabelecidas pela
 Legislação Federal.
 
@@ -504,7 +504,7 @@ do Tesouro Nacional.
 § 2º. A despesa obedecerá à classificação funcional programática,
 introduzida pela Portaria nº 42, de 14 de abril de 1999, e todas as
 alterações posteriores.
-§ 3º. A função ―Encargos Especiais‖ engloba as despesas
+§ 3º. A função “Encargos Especiais” engloba as despesas
 orçamentárias em relação às quais não se pode associar um bem ou
 serviço a ser gerado no processo produtivo corrente, representando
 uma agregação neutra, tais como: I - dívidas, II - ressarcimentos, III indenizações; e IV - outras afins.
@@ -1085,7 +1085,7 @@ créditos adicionais para realização de despesas não previstas ou
 insuficientemente dotadas.
 § 4º. Para fins de utilização dos recursos a que se refere o caput,
 considera-se como eventos fiscais imprevistos, a que se refere a alínea
-―b‖ do inciso III do caput do art. 5º da Lei nº 101 de 04 de maio de
+“b” do inciso III do caput do art. 5º da Lei nº 101 de 04 de maio de
 2000, Lei de Responsabilidade Fiscal, a abertura de créditos
 adicionais para o atendimento de despesas não previstas ou
 insuficientemente dotadas na Lei Orçamentária de 2026.
@@ -1266,7 +1266,7 @@ créditos adicionais para realização de despesas não previstas ou
 insuficientemente dotadas.
 § 4º. Para fins de utilização dos recursos a que se refere o caput,
 considera-se como eventos fiscais imprevistos, a que se refere a alínea
-―b‖ do inciso III do caput do art. 5º da Lei nº 101, de 04 de maio de
+“b” do inciso III do caput do art. 5º da Lei nº 101, de 04 de maio de
 
 Art. 70. O Orçamento Fiscal do Município de Angelim para o
 exercício de 2026 compreende o Orçamento dos Poderes Legislativo e
@@ -1279,8 +1279,8 @@ programa, o projeto ou a atividade, ainda que de operações especiais,
 o grupo de natureza de despesa, a modalidade de aplicação e os
 elementos de despesa detalhados ao menor nível possível.
 § 1º. A esfera orçamentária tem por finalidade identificar se o
-orçamento é fiscal, representado pela letra ‗F‘, ou da seguridade
-social, representado pela letra ‗S‘.
+orçamento é fiscal, representado pela letra ‘F’, ou da seguridade
+social, representado pela letra ‘S’.
 § 2º. Os grupos de natureza de despesa (GND) constituem agregação
 de elementos de despesa com as mesmas características quanto ao
 objeto de gastos a seguir discriminados:
@@ -1336,7 +1336,7 @@ serão realizadas, obrigatoriamente, por meio de empenho, liquidação e
 pagamento, nos termos da Lei 4.320/64, na modalidade de aplicação
 91.
 § 7º. O empenho da despesa não poderá ser realizado com a
-modalidade de aplicação ―a definir‖ (MA 99).
+modalidade de aplicação “a definir” (MA 99).
 DO ORÇAMENTO DA SEGURIDADE SOCIAL
 Art. 73. O Orçamento da Seguridade Social compreenderá as
 dotações destinadas a atender às ações de saúde, previdência e
@@ -3007,7 +3007,7 @@ GESTÃO AMBIENTAL
 para a preservação do meio ambiente;
 - Manter as ações de preservação dos Sítios Históricos;
 - Manter ações de preservação dos mananciais hídricos;
-- Preservar as margens dos cursos d‘água com implantação de matas
+- Preservar as margens dos cursos d’água com implantação de matas
 ciliares, nativas e exóticas;
 - Desenvolver ações para o reflorestamento das áreas devastadas não
 utilizáveis.

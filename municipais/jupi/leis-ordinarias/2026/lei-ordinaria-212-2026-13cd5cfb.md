@@ -24,8 +24,8 @@ O PREFEITO DO MUNICÍPIO DA JUREMA, Estado de
 Pernambuco, no uso das atribuições constitucionais e legais, faz saber
 que a Câmara Municipal de Vereadores aprovou e eu sanciono a
 seguinte Lei:
-Art. 1º.Fica denominado de Ginásio de Esportes ―JOSÉ FREDERICO
-CORREIA E SÁ - O CORREIÃO‖, localizado na Avenida Tomé
+Art. 1º.Fica denominado de Ginásio de Esportes “JOSÉ FREDERICO
+CORREIA E SÁ - O CORREIÃO”, localizado na Avenida Tomé
 Bezerra de Melo, S/N, Centro, no Município de Jurema – PE.
 Art. 2º.Fica ainda o Poder Executivo Municipal autorizado a mandar
 confeccionar a placa alusiva à nova denominação de que trata esta

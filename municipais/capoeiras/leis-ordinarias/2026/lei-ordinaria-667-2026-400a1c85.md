@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI Nº 667/2026.
 
 LEI Nº 667/2026.
-―Institui a bolsa auxílio permanência para estudantes da modalidade EJA – Educação de Jovens e Adultos da rede municipal de
-ensino de Capoeiras/PE e dá outras providências.‖
+“Institui a bolsa auxílio permanência para estudantes da modalidade EJA – Educação de Jovens e Adultos da rede municipal de
+ensino de Capoeiras/PE e dá outras providências.”
 O Prefeito do Município de Capoeiras, Estado de Pernambuco, no uso de suas atribuições legais, definidas na Lei Orgânica Municipal, faço saber
 que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:
 Art. 1º Fica instituída a Bolsa Auxílio Permanência, destinada à concessão de auxílio financeiro a estudantes com 15 anos ou mais, regularmente

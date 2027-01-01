@@ -23,8 +23,8 @@ O PREFEITO DO MUNICÍPIO DE MORENO, Estado de
 Pernambuco, no uso de suas atribuições legais, faço saber que a
 Câmara Municipal de Vereadores aprovou e eu sanciono a seguinte
 Lei:
-Art. 1º Fica oficialmente denominado o Campo de Futebol ―Manoel
-Lamparina‖, que fica localizado entre as Ruas Diniz Pessoa e Antônio
+Art. 1º Fica oficialmente denominado o Campo de Futebol “Manoel
+Lamparina”, que fica localizado entre as Ruas Diniz Pessoa e Antônio
 de Lemos, no bairro Nossa Senhora de Fátima, nesta cidade.
 Art. 2º Esta Lei entra em vigor na data de sua publicação.
 Moreno-PE, 08 de junho de 2026.

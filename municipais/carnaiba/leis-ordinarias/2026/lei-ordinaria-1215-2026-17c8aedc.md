@@ -24,7 +24,7 @@ consultório
 Odontológico do posto de saúde UBS João Alves dos
 Reis, sala de Serviço de Especialidades em Saúde
 Bucal (SESB) passará a ser oficialmente denominado
-―Dr. Aloísio Arruda‖.
+“Dr. Aloísio Arruda”.
 O Prefeito do Município de Carnaíba, WAMBERG ANTÔNIO
 GOMES AMARAL, Estado de Pernambuco, no uso de suas
 atribuições que lhes são conferidas por Lei Orgânica Municipal, faz

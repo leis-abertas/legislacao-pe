@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.561, DE 29 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 1.561, DE 29 DE ABRIL DE 2026.
-EMENTA: ―Dispõe sobre a concessão de diárias
+EMENTA: “Dispõe sobre a concessão de diárias
 para os Vereadores e Servidores da Câmara
 Municipal de Glória do Goitá, para custear
 despesas, durante as viagens oficiais e dá outras
@@ -152,7 +152,7 @@ a realização de eventos, bem como promover o acolhimento às
 vítimas dessas violências.
 Art. 2° - Fica assegurado a toda pessoa, independentemente do
 gênero, classe, raça, etnia, sexualidade e idade, o acolhimento através
-das ―Tendas Violetas‖.
+das “Tendas Violetas”.
 Art. 3º - São formas de violência sexual, entre outras, tipificadas pelo
 Código Penal brasileiro:
 

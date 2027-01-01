@@ -62,8 +62,8 @@ ITEM
 Art. 1º Ficam alterados o item 7 do artigo 2º da Lei Complementar
 001/2017, para modificar apenas a denominação da Secretaria de
 Educação e Desportos, na estrutura do Poder Executivo Municipal,
-passando a ser designada apenas ―SECRETARIA DE
-EDUCAÇÃO‖.
+passando a ser designada apenas “SECRETARIA DE
+EDUCAÇÃO”.
 
 DESCRITIVO DE CUSTO – BATATEIRA
 QTDE

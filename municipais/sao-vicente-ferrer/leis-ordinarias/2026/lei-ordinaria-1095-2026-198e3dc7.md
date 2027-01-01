@@ -397,7 +397,7 @@ processo de renovação ou de alteração do nível de certificação; e
 investimentos do RPPS, contemplando, entre outros, gastos referentes a:
 preparação, obtenção e renovação da certificação; e
 capacitação e atualização dos gestores e membros dos conselhos e comitê.
-§1º Exclusivamente durante o período de vigência e manutenção dos programas previsto nos incisos ―I‖ e ―II‖ deste artigo, a contribuição
+§1º Exclusivamente durante o período de vigência e manutenção dos programas previsto nos incisos “I” e “II” deste artigo, a contribuição
 previdenciária prevista no Art. 1º, de responsabilidade do ente relativa ao custo normal dos benefícios previdenciários e ao custeio das despesas
 correntes e de capital necessárias à organização e funcionamento da unidade gestora do RPPS será de 20,46% (vinte vírgula quarenta e seis por
 cento), sendo o percentual de 2,76% (dois virgula setenta e seis por cento) destinado ao custeio administrativo, para cobertura das despesas

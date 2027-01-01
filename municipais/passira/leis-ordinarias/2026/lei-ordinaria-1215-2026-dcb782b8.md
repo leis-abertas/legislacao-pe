@@ -39,12 +39,12 @@ TERMO DE HOMOLOGAÇÃO - PROCESSO
 ADMINISTRATIVO Nº 040/2025 - CHAMAMENTO PÚBLICO
 Nº 001/2025
 
-―Art. 1º Fica instituído o Serviço de Inspeção Municipal – SIM,
+“Art. 1º Fica instituído o Serviço de Inspeção Municipal – SIM,
 vinculado à Secretaria Municipal de Agricultura, Abastecimento,
 Agropecuária e Pesca, com a finalidade de inspecionar e fiscalizar a
 produção industrial e sanitária dos produtos de origem animal e
 vegetal, na forma da Lei Federal nº 1.283/1950 e do Decreto Federal
-nº 9.013/2017, no âmbito do Município de Paudalho/PE.‖
+nº 9.013/2017, no âmbito do Município de Paudalho/PE.”
 
 PREFEITURA MUNICIPAL DE PAUDALHO/PE
 SECRETARIA DE DESENVOLVIMENTO URBANO E MEIO

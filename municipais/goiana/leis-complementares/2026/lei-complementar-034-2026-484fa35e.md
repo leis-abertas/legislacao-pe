@@ -18,11 +18,11 @@ baixado_em: 2026-10-15
 
 LEI COMPLEMENTAR Nº 034/2026.
 Altera, inclui e revoga dispositivos da Lei
-Complementar n. 028/2023, que ―Dispõe sobre o
+Complementar n. 028/2023, que “Dispõe sobre o
 Código Tributário do Município de Goiana/PE,
 revoga a Lei Municipal 1.973/2005, que o instituiu, e
 todas as suas alterações posteriores, e dá outras
-providências‖.
+providências”.
 
 ANEXO I
 Mês

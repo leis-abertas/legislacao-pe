@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº. 820/2026.
 
 LEI MUNICIPAL Nº. 820/2026.
-EMENTA: ―Dispõe sobre a Política Pública de
+EMENTA: “Dispõe sobre a Política Pública de
 Assistência Social do Município de Correntes e dá
-outras providências. ‖
+outras providências. ”
 O PREFEITO DO MUNICÍPIO DE CORRENTES, ESTADO DE
 PERNAMBUCO, no uso das suas atribuições, conferidas pela Lei
 Orgânica Municipal, faz saber que o povo, através de seus

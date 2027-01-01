@@ -334,8 +334,8 @@ informar qualquer mudança ao IAUPE, através do endereço eletrônico guardalim
 25.7 Para o Exame de Aptidão Física não será permitido o uso de qualquer substância química capaz de alterar o desempenho natural do(a)
 candidato(a), podendo a Comissão Avaliadora a seu critério escolher aleatoriamente qualquer candidato para sujeição a exames laboratoriais. Será
 eliminado do referido Teste o(a) candidato(a) que se negar a fornecer o material para exame, bem como aquele cujo resultado de exame for positivo.
-25.8 Ao(a) candidato(a) contraindicado na avaliação psicológica, que não tenha interposto recurso administrativo, será facultada a ―entrevista de
-devolução‖, cujo objetivo é cientificá-lo do resultado obtido no exame psicológico que determinou o parecer e cujo caráter é meramente informativo
+25.8 Ao(a) candidato(a) contraindicado na avaliação psicológica, que não tenha interposto recurso administrativo, será facultada a “entrevista de
+devolução”, cujo objetivo é cientificá-lo do resultado obtido no exame psicológico que determinou o parecer e cujo caráter é meramente informativo
 e orientador para o(a) candidato(a).
 25.9 Caso o(a) candidato(a) tenha interesse na entrevista de devolução, esta deverá ser solicitada e agendada junto ao IAUPE, pelo(a) candidato(a)
 ou seu procurador, até no máximo 05 (cinco) dias após divulgação do resultado dos recursos dos exames psicológicos.

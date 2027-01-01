@@ -41,7 +41,7 @@ garantindo coerência, integração e articulação com a política nacional
 voltada à primeira infância.
 Art. 2º - Fica incluído no Plano Municipal da Primeira Infância
 (
-I) o ei o tem ti o e omi a o ― ria ça a er e ti a t i ora ia ‖, om a eg i te iretri e gerai :
+I) o ei o tem ti o e omi a o “ ria ça a er e ti a t i ora ia ”, om a eg i te iretri e gerai :
 I – promover a equidade racial na primeira infância, assegurando a
 igualdade de oportunidades às crianças negras, indígenas e
 quilombolas;

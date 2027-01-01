@@ -40,14 +40,14 @@ partir de 1º de janeiro de 2026.
 Art. 2º. O inciso XI do art. 73 da Lei Municipal nº 285/2013, que
 instituiu o Código Tributário do Município de Nazaré da Mata, passa
 a vigorar com a seguinte redação:
-―Art. 73 Extinguem o crédito tributário:
+“Art. 73 Extinguem o crédito tributário:
 ...
 XI - a dação em pagamento, na forma e condições estabelecidas nesta
-Lei.‖
+Lei.”
 Art. 3º. O caput do art. 105 da Lei Municipal nº 285/2013, que
 instituiu o Código Tributário do Município de Nazaré da Mata,
 acrescido dos incisos I e II, passa a vigorar com a seguinte redação:
-―Art. 105 O crédito tributário, inscrito ou não em dívida ativa do
+“Art. 105 O crédito tributário, inscrito ou não em dívida ativa do
 Município, poderá ser extinto, nos termos do inciso XI do caput do
 art. 156 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário
 Nacional, mediante dação em pagamento de bens imóveis, a critério
@@ -64,18 +64,18 @@ criados por lei, assegurando-se ao devedor, em qualquer caso, a
 possibilidade de complementação em dinheiro de eventual diferença
 entre os valores da totalidade da dívida e o valor do bem ou dos bens
 ofertados em dação.
-....‖
+....”
 
-―Art. 105
+“Art. 105
 ..........................................
 § 1º O disposto no caput não se aplica aos créditos tributários
 referentes ao Regime Especial Unificado de Arrecadação de Tributos
 e Contribuições devidos pelas Microempresas e Empresas de Pequeno
-Porte - Simples Nacional.‖
+Porte - Simples Nacional.”
 Art. 5º. Ficam acrescidos ao art. 105 da Lei Municipal nº 285/2013,
 que instituiu o Código Tributário do Município de Nazaré da Mata, os
 §§ 2º, 3º e 4º, com a seguinte redação:
-―Art. 105
+“Art. 105
 .....................................................
 § 2º Caso o crédito que se pretenda extinguir seja objeto de discussão
 judicial, a dação em pagamento somente produzirá efeitos após a
@@ -96,7 +96,7 @@ materiais de construção, equipamentos, produtos, aparelhos e serviços
 de engenharia, com ou sem o fornecimento de materiais, que, a
 critério do Poder Executivo Municipal, possam ser usados na
 construção ou reforma de imóveis públicos pertencentes ao Município
-de Nazaré da Mata.‖
+de Nazaré da Mata.”
 Art. 6º. Fica incluído o Art. 173-A na Lei nº 285, de 16 de dezembro
 de 2013, com a seguinte redação:
 "Art. 173-A. O Imposto Sobre Serviços de Qualquer Natureza
@@ -284,7 +284,7 @@ www.diariomunicipal.com.br/amupe
 95
 
 Pernambuco , 07 de Janeiro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-―Art. 254-A. Em conformidade com as proibições derivadas da
+“Art. 254-A. Em conformidade com as proibições derivadas da
 Emenda Constitucional nº 132, de 20 de dezembro de 2023, e sem
 prejuízo de outras vedações legais, é expressamente proibido ao
 Município de Nazaré da Mata:
@@ -301,10 +301,10 @@ cobrança de ISSQN, salvo nos casos expressamente permitidos pela
 Constituição Federal;
 V - conceder incentivos fiscais, reduções de alíquota ou isenções que
 violem as regras e diretrizes estabelecidas pelo Comitê Gestor do IBS
-ou pela lei complementar federal que o instituir.‖
+ou pela lei complementar federal que o instituir.”
 Art. 15. Fica incluído o Art. 254-B na Lei nº 285, de 16 de dezembro
 de 2013, com a seguinte redação:
-―Art. 254-B. O Poder Executivo Municipal, por meio da Secretaria
+“Art. 254-B. O Poder Executivo Municipal, por meio da Secretaria
 Municipal de Finanças, deverá editar os seguintes atos normativos
 para a plena execução desta Lei:
 I - Decretos regulamentadores, a serem publicados até 31 de março de
@@ -316,7 +316,7 @@ auxiliar na adaptação ao novo regime tributário, priorizando a
 educação fiscal sobre a penalização;
 III - Implementar e divulgar protocolos de atendimento digital para os
 contribuintes, facilitando o cumprimento das obrigações tributárias e o
-acesso a informações.‖
+acesso a informações.”
 Art. 16. Fica incluído o Art. 254-C na Lei nº 285, de 16 de dezembro
 de 2013, com a seguinte redação:
 "Art. 254-C. O Município de Nazaré da Mata fica autorizado a aderir
@@ -355,7 +355,7 @@ ANO XVII | Nº 4007
 
 Art. 18. Fica incluído o Art. 254-E na Lei nº 285, de 16 de dezembro
 de 2013, com a seguinte redação:
-―Art. 254-E. O Município de Nazaré da Mata adotará medidas para a
+“Art. 254-E. O Município de Nazaré da Mata adotará medidas para a
 simplificação radical dos procedimentos fiscais, visando à redução da
 burocracia e ao estímulo ao ambiente de negócios:
 I - Eliminação de procedimentos discricionários na apuração e
@@ -366,13 +366,13 @@ Microempresas (ME) e Empresas de Pequeno Porte (EPP), com
 fiscalização baseada em critérios de risco e indícios de irregularidade;
 III - Adoção de critérios objetivos e transparentes para a fiscalização
 tributária, focando na orientação preferencial sobre a punição,
-especialmente durante o período de transição.‖
+especialmente durante o período de transição.”
 Art. 19. O § 10 do artigo 291, da Lei Complementar nº 285, de 16 de
 dezembro de 2013, passa a vigorar com a alteração na denominação
 passando de Taxa por ocupação de área e estacionamento em terreno
 para Taxa de Fiscalização de Ocupação e de Permanência em Áreas,
 em Vias e em Logradouros Públicos mais as seguintes adições:
-―§10-A. A Taxa de Fiscalização de Ocupação e de Permanência em
+“§10-A. A Taxa de Fiscalização de Ocupação e de Permanência em
 Áreas, em Vias e em Logradouros Públicos tem como fato gerador o
 desempenho, pelo órgão competente, nos limites da lei aplicável e
 com observância do processo legal, da fiscalização exercida sobre a
@@ -459,7 +459,7 @@ LOGRADOUROS PÚBLICOS EM REAL
 6. ANTENAS E CABOS DE INTERNET, POR ANO R$
 15.000,00
 7. ANTENAS E CABOS DE TELEFONIA, POR ANO R$
-15.000,00‖
+15.000,00”
 Art. 20. Ficam alterados os valores referentes aos itens de subclasse
 da CNAE 0810-0/06, 0810-0/07, 0810-0/99, 1011-2/01, 1011-2/03,
 1012-1/01, 1013-9/01, 1092-9/00, 1121-9/01, 1121-6/00, 2330-3/05,
@@ -507,7 +507,7 @@ Relatório Mensal de denúncias recebidas pelo Núcleo;
 Parágrafo único: Após o recebimento da denúncia e verificação da
 veracidade e envio com relatório a Rede de Atendimento à Pessoa
 Idosa Vítima de Violência, a equipe retornará ao endereço da vítima
-para verificar ―in loco‖ se foram adotadas providências resolutivas
+para verificar “in loco” se foram adotadas providências resolutivas
 conforme o caso requer.
 Art. 3º - O Núcleo Vandeciro Cosme da Silva de Enfrentamento a
 Violência contra a pessoa idosa de Nazaré Da Mata, realizará reuniões

@@ -45,7 +45,7 @@ PODER LEGISLATIVO MUNICIPAL APROVOU e este
 SANCIONA a seguinte Lei:
 Art. 1º - Fica alterado o art. 11, incisos, e § 5º, da Lei nº 3.762 de 20
 de dezembro de 2012, que passam a vigorar com a seguinte redação:
-―Art. 11 - O Conselho Gestor do Programa Municipal de Parcerias
+“Art. 11 - O Conselho Gestor do Programa Municipal de Parcerias
 Público-Privadas será integrado pelos seguintes membros:
 I – Prefeito;
 
@@ -73,7 +73,7 @@ de parceria público-privadas, bem como todas as atas das reuniões
 realizadas.
 Art. 2º - Acrescente ao artigo 11 da Lei nº 3.762 de 20 de dezembro
 de 2012, os seguintes parágrafos
-―§ 6°- Os relatórios e atas de reuniões indicados no § 6º devem ser
+“§ 6°- Os relatórios e atas de reuniões indicados no § 6º devem ser
 publicados em sítio eletrônico.
 § 7º - O funcionamento e organização do Conselho Gestor do
 Programa de Parcerias Público-Privadas será estabelecido em seu

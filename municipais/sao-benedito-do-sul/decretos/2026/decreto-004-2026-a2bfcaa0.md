@@ -47,7 +47,7 @@ HOMOLOGA o procedimento da Inexigibilidade de Licitação nº.
 disposições dos artigos 72 e 74, inciso II, e §2º da Lei Federal nº
 14.133/2021, e AUTORIZA a contratação direta da empresa MGIL
 PRODUÇÕES E EVENTOS, inscrita no CNPJ sob o nº
-06.350.303/0001-10, com o fito de ―CONTRATAÇÃO DOS
+06.350.303/0001-10, com o fito de “CONTRATAÇÃO DOS
 SERVIÇOS DE SHOW ARTÍSTICO DA ATRAÇÃO “BANDA
 FORRO VUMBORA”, OBJETIVANDO A APRESENTAÇÃO DO
 MESMO NAS FESTIVIDADES CARNAVALESCA DO

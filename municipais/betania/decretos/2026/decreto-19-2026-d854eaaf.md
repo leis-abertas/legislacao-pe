@@ -22,13 +22,13 @@ PREFEITURA MUNICIPAL DO BOM JARDIM-PE
 RESULTADO DE CREDENCIAMENTO
 
 Decreto nº 19, de 19 de junho de 2026.
-―DECLARA
+“DECLARA
 PONTO
 FACULTATIVO,
 NAS
 REPARTIÇÕES PÚBLICAS MUNICIPAIS, NO
 PRÓXIMO DIA 23 DE JUNHO DE 2026 E DÁ
-OUTRAS PROVIDÊNCIAS.‖
+OUTRAS PROVIDÊNCIAS.”
 ERIVALDO SEVERINO BEZERRA, Prefeito Municipal, no uso
 de suas atribuições legais, de acordo com o artigo 72 da Lei Orgânica
 do Município e demais dispositivos legais em vigor,

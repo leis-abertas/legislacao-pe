@@ -37,8 +37,8 @@ atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei.
 Art. 1º O artigo 1º da Lei Municipal nº 3.751/2025, que dá nova
 redação ao artigo 1º da Lei Municipal nº 3.546/2023, passa a vigorar
-com a seguinte redação: ―Art. 1º Desafeta a área de equipamento
-público 01-A, da Rua Benjamim Constant, da Quadra ―C‖ do
+com a seguinte redação: “Art. 1º Desafeta a área de equipamento
+público 01-A, da Rua Benjamim Constant, da Quadra “C” do
 Loteamento José Ramos II, nesta cidade, apresentando as seguintes
 características.
 

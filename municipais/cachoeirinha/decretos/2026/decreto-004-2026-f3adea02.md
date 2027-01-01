@@ -32,7 +32,7 @@ estabelece a incumbência dos Municípios de organizar, manter e desenvolver os 
 CONSIDERANDOa competência municipal para legislar sobre assuntos de interesse local, suplementando a legislação federal e estadual no que
 couber, conforme Lei Orgânica Municipal;
 CONSIDERANDOa conclusão do processo administrativo para atualização das normas pedagógicas e administrativas da rede municipal, que
-resultou na elaboração do ―Regimento Escolar Unificado da Rede Municipal de Educação de Cachoeirinha‖;
+resultou na elaboração do “Regimento Escolar Unificado da Rede Municipal de Educação de Cachoeirinha”;
 CONSIDERANDOo parecer técnico favorável da Gerência de Normatização do Sistema Educacional (GENSE), emitido no âmbito do Processo
 SEI nº1400005460.000066/2025-40, que atestou a conformidade do Regimento Escolar Unificado da Rede Municipal de Educação de Cachoeirinha
 com a legislação educacional vigente;
@@ -280,7 +280,7 @@ vigentes.
 § 1º. As etapas e modalidades de ensino previstas neste artigo serão implementadas em cada Unidade Escolar conforme a necessidade da demanda
 local, as condições estruturais de funcionamento, as orientações da Secretaria Municipal de Educação e as particularidades da comunidade onde a
 escola está inserida.
-§ 2º. As etapas de ensino constantes no inciso I e na alínea ―a‖ do inciso II poderão ser ofertadas em Unidades Escolares específicas, destinadas ao
+§ 2º. As etapas de ensino constantes no inciso I e na alínea “a” do inciso II poderão ser ofertadas em Unidades Escolares específicas, destinadas ao
 atendimento de populações e áreas geográficas com características peculiares, conforme o planejamento educacional do Município.
 § 3º. AEducação Especial, modalidade prevista nos arts. 58 a 60 daLei Federal nº 9.394/1996, e regulamentada pelaLei Federal nº 13.146/2015(Lei
 Brasileira de Inclusão da Pessoa com Deficiência – LBI), será ofertadade forma inclusiva em todas as Unidades Escolares, garantindo atendimento
@@ -855,12 +855,12 @@ DO PROCESSO DE CLASSIFICAÇÃO E DE RECLASSIFICAÇÃO
 Art. 70 As Unidades Escolares deverão proceder à Classificação e à Reclassificação de estudantes, conforme explicitado nas normas estaduais
 vigentes.
 § 1º. No ato da matrícula de estudantes oriundos de quaisquer estabelecimentos de ensino integrantes do Sistema Municipal de Educação ou de
-outros Sistemas Educacionais do país ou do exterior, deverá ser observado e respeitado o ―Resultado Final‖ emitido pela Escola de origem do(a)
+outros Sistemas Educacionais do país ou do exterior, deverá ser observado e respeitado o “Resultado Final” emitido pela Escola de origem do(a)
 estudante em seu documento de transferência.
 § 2º. Estudantes oriundos de quaisquer estabelecimentos de ensino poderão ser matriculados em Unidades Escolares da Rede Municipal,
 respeitando-se para tal o quantitativo de vagas estabelecidas e a sua situação escolar no ato da transferência.
 § 3º. A Unidade Escolar de destino, após análise da documentação apresentada, deverá respeitar o resultado final, emitido pela Escola de origem,
-como ―Reprovado‖ caso for constatado que o(a) estudante não alcançou resultados satisfatórios em até 03 (três) componentes curriculares.
+como “Reprovado” caso for constatado que o(a) estudante não alcançou resultados satisfatórios em até 03 (três) componentes curriculares.
 § 4º Estudantes serão matriculados em progressão parcial se forem oriundos de estabelecimentos de ensino que adotem o mesmo critério, do
 contrário serão matriculados na condição de reprovados e repetirão o ano, ciclo, fase ou módulo, no(a) qual não obteve êxito.
 Seção I
@@ -1355,7 +1355,7 @@ curso; e
 XXVIII- escolher, em parceria com o Conselho Escolar, 1 (um) servidor(a) para coordenar a execução do Programa Alimentação Escolar no interior
 da Escola, denominado(a) Responsável pela Alimentação Escolar, que deve pertencer ao quadro de Servidores efetivos lotados na Escola.
 Parágrafo único.Dentro das responsabilidades que trata o inciso I deste artigo, consta a inclusão no Projeto Político-Pedagógico da Escola, do tema
-―educação alimentar e nutricional‖, que deve ser vivenciado, de forma interdisciplinar, em parceria com a Equipe de Nutrição responsável pelo
+“educação alimentar e nutricional”, que deve ser vivenciado, de forma interdisciplinar, em parceria com a Equipe de Nutrição responsável pelo
 acompanhamento à Escola.
 Subseção II
 Das Atribuições do Gestor Adjunto
@@ -1577,7 +1577,7 @@ VI- promover qualquer evento envolvendo o nome da Unidade Escolar sem a devida a
 VII- instigar movimentos que provoquem a indisciplina individual ou coletiva no âmbito escolar; e
 VIII - usar aparelhos celulares e equipamentos eletrônicos na Unidade Escolar nas seguintes condições:
 a)nas salas de aula, exceto com prévia autorização para aplicações pedagógicas; e
-b)nos demais espaços, exceto se no ―modo silencioso‖ ou para auxílio pedagógico.
+b)nos demais espaços, exceto se no “modo silencioso” ou para auxílio pedagógico.
 Parágrafo único.Os casos contraditórios ao caput são solucionados em consonância com a legislação vigente, em especial os dispositivos da Lei
 Estadual n° 12.280/2002 e sua alteração.
 Seção II

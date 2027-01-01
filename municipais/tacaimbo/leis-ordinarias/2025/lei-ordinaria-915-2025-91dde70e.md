@@ -187,7 +187,7 @@ II - Orçamento da Seguridade Social: R$ 25.969.300,00 (vinte e cinco milhões, 
 R$ 21.222.300,00 (vinte e um milhões, duzentos e vinte e dois mil e trezentos reais) correspondentes às despesas com saúde;
 R$ 4.747.000,00 (quatro milhões, setecentos e quarenta e sete mil reais) correspondentes às despesas com assistência social;
 não há previsão de despesas previdenciárias, uma vez que o Município não possui Regime Próprio de Previdência Social - RPPS.
-Parágrafo único. Do montante das despesas fixadas nas alíneas ―a‖ e ―b‖ do inciso II do caput deste artigo, a parcela de R$ 10.500.000,00 (dez
+Parágrafo único. Do montante das despesas fixadas nas alíneas “a” e “b” do inciso II do caput deste artigo, a parcela de R$ 10.500.000,00 (dez
 milhões e quinhentos reais mil reais) poderá ser custeada com recursos do Orçamento Fiscal, nos termos do art. 195, §2º, da Constituição Federal.
 Seção III
 Da Distribuição da Despesa por Função, Órgãos e Categorias Econômicas

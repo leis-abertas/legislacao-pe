@@ -68,7 +68,7 @@ Classificado
 Classificada
 
 O PREFEITO DO IPOJUCA, no uso de suas atribuições legais e com
-amparo nas disposições dos artigos 5º, alíneas ―m‖ e ―n‖ e 6º do
+amparo nas disposições dos artigos 5º, alíneas “m” e “n” e 6º do
 Decreto-Lei Federal nº 3.365, de 21 de junho de 1941, c/c artigos 8º,
 inciso XVIII, e 62, inciso XIV, da Lei Orgânica do Município do
 Ipojuca,

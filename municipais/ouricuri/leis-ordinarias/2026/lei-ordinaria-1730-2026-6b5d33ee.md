@@ -179,10 +179,10 @@ Do Anexo de Riscos Fiscais
 Art. 13. O Anexo de Riscos Fiscais, ANEXO III desta Lei, dispõe sobre a avaliação dos passivos contingentes capazes de afetar as contas públicas e
 informa as providências a serem tomadas, caso os riscos se concretizem.
 Art. 14. Os recursos da reserva de contingência serão destinados ao atendimento de passivos contingentes e outros riscos e eventos fiscais
-imprevistos, consoante disposições da alínea ―b‖ do inciso III, do art. 5º da Lei Complementar nº 101/2000.
+imprevistos, consoante disposições da alínea “b” do inciso III, do art. 5º da Lei Complementar nº 101/2000.
 § 1º Serão destinados no orçamento recursos exclusivamente do orçamento fiscal para a reserva de contingência de pelo menos 1,00% (um por
 cento) da receita corrente líquida estimada.
-§ 2º Na hipótese de não utilização da reserva de contingência nos fins previstos no art. 5º, inciso III, alínea ―b‖ da Lei Complementar nº 101/2000, a
+§ 2º Na hipótese de não utilização da reserva de contingência nos fins previstos no art. 5º, inciso III, alínea “b” da Lei Complementar nº 101/2000, a
 reserva poderá ser usada como recursos orçamentários para abertura de créditos adicionais a partir de julho de 2027, nos termos do inciso III, do § 1º
 do art. 43 da Lei Federal nº 4.320, de 1964.
 Seção V
@@ -292,9 +292,9 @@ Art. 37. A composição dos anexos da Lei Orçamentária será feita por meio de
 definidos pela Lei Federal nº 4.320/1964 e outros demonstrativos estabelecidos para atender disposições legais.
 Art. 38. Acompanham a Lei Orçamentária Anual de 2027 os seguintes quadros, demonstrativos e anexos:
 I - Quadro de discriminação da legislação da receita;
-II - Quadro demonstrativo de receitas e despesas do ―Orçamento Criança‖, estabelecido pelo § 1º do art. 137-A da Constituição do Estado de
+II - Quadro demonstrativo de receitas e despesas do “Orçamento Criança”, estabelecido pelo § 1º do art. 137-A da Constituição do Estado de
 Pernambuco, explicitando dotações para a primeira infância;
-III - Quadro demonstrativo de receitas e despesas do ―Orçamento da Juventude‖, estabelecido pelo § 1º do art. 137-B da Constituição do Estado de
+III - Quadro demonstrativo de receitas e despesas do “Orçamento da Juventude”, estabelecido pelo § 1º do art. 137-B da Constituição do Estado de
 Pernambuco, explicitando dotações para o público de 15 a 29 anos;
 IV - Tabelas e demonstrativos:
 Tabela explicativa da evolução da receita arrecadada no exercício de 2025, estimada na LOA/2026 e orçada para 2027;
@@ -326,7 +326,7 @@ I - Análise da conjuntura econômica nacional enfocando os aspectos que influen
 II - Justificativa da estimativa e da fixação de receitas e despesas;
 III - Informações sobre a metodologia de cálculo e justificativa da estimativa da receita e da despesa fixada;
 IV - Situação da dívida do Município, restos a pagar e compromissos financeiros exigíveis.
-V - Informações sobre o ―orçamento criança‖ e o ―orçamento da juventude‖.
+V - Informações sobre o “orçamento criança” e o “orçamento da juventude”.
 Art. 40. Não poderão ser incluídos na Lei orçamentária projetos novos com recursos provenientes da anulação de projetos em andamento.
 Art. 41. No projeto de lei orçamentária, as receitas e as despesas serão orçadas em moeda nacional, segundo os preços correntes vigentes em junho
 de 2026.
@@ -338,7 +338,7 @@ estimados de inflação, considerando, ainda, expansão da estrutura física e a
 projeções constantes no Anexo de Metas Fiscais desta Lei.
 § 4º O processo de elaboração da proposta orçamentária será coordenado pelo órgão de planejamento do município em parceria com o órgão de
 finanças.
-Art. 42. As despesas e as receitas serão demonstradas de forma sintética e agregada, evidenciado o ―superávit‖ corrente, no orçamento anual.
+Art. 42. As despesas e as receitas serão demonstradas de forma sintética e agregada, evidenciado o “superávit” corrente, no orçamento anual.
 Art. 43. Durante a execução orçamentária deverá ser observado superávit corrente.
 Art. 44. Com fundamento no § 8º do art. 165 da Constituição Federal e nos artigos 7º e 43 da Lei Federal nº 4.320, de 17 de março de 1964, a Lei
 Orçamentária conterá autorização para o Poder Executivo proceder, mediante Decreto, à abertura de créditos suplementares até o limite de 40%
@@ -358,7 +358,7 @@ I - Indicação expressa dos órgãos, unidades orçamentárias, funções, subf
 das despesas que serão acrescidas, com as respectivas fontes de recursos;
 II - Indicação expressa e quantificação, quando couber, das ações que forem incluídas ou alteradas.
 Art. 48. Não poderão ser anuladas, total ou parcialmente, dotações constantes na proposta orçamentária destinadas a investimentos referentes a obras
-em andamento, para servir de recursos para emendas destinadas a novos investimentos e as destinadas às despesas de que tratam as alíneas ―a‖ a ―c‖
+em andamento, para servir de recursos para emendas destinadas a novos investimentos e as destinadas às despesas de que tratam as alíneas “a” a “c”
 do inciso II, do § 3º, do art. 166 da Constituição Federal.
 Art. 49. As emendas feitas ao projeto de lei orçamentária e seus anexos, consideradas inconstitucionais ou contrárias ao interesse público, poderão
 ser vetadas pelo Chefe do Poder Executivo, no prazo de 15 (quinze) dias úteis, consoante disposições do § 1º do art. 66 da Constituição da
@@ -500,7 +500,7 @@ execução das políticas públicas de atendimento direto à população.
 execução de obras novas.
 § 3º As operações entre órgãos, fundos e entidades integrantes dos Orçamentos Fiscal e da Seguridade Social, serão executadas por meio de
 empenho, liquidação e pagamento, nos termos do disposto na Lei nº 4.320, de 17 de março de 1964, utilizando-se a modalidade de aplicação 91.
-Art. 79. É vedada a execução orçamentária de programação que utilize a designação ―a definir‖ ou outra que não permita a sua identificação precisa.
+Art. 79. É vedada a execução orçamentária de programação que utilize a designação “a definir” ou outra que não permita a sua identificação precisa.
 Art. 80. As despesas serão vinculadas às fontes de receita destinadas a seu pagamento, desde a dotação orçamentária respectiva, que conterá
 obrigatoriamente a fonte de recursos a qual se vincula, nos termos da classificação orçamentária vigente.
 § 1º Para atendimento ao parágrafo único do art. 8º da Lei complementar nº 101/2000, às disposições do art. 212 da Constituição da República, do
@@ -695,7 +695,7 @@ Art. 112. Em atenção ao princípio da prioridade absoluta previsto no art. 227
 de março de 2016 (Marco Legal da Primeira Infância), constituem prioridade da Administração Municipal, para o exercício de 2027, as políticas
 públicas integradas voltadas ao atendimento dos direitos da criança de 0 (zero) a 6 (seis) anos completos, nas áreas de saúde, educação infantil,
 assistência social, cultura e proteção contra violência.
-Parágrafo único – Constará demonstrativo no orçamento municipal denominado ―Orçamento Criança‖, para atender as disposições do art. 137-A da
+Parágrafo único – Constará demonstrativo no orçamento municipal denominado “Orçamento Criança”, para atender as disposições do art. 137-A da
 Constituição do Estado de Pernambuco.
 Subseção V
 Da Juventude
@@ -703,7 +703,7 @@ Art. 113. Para cumprimento do princípio da prioridade absoluta estabelecido no 
 art. 137-B da Constituição do Estado de Pernambuco, a proposta orçamentária para o exercício de 2027 conterá mecanismos metodológicos que
 assegurem a identificação dos recursos direcionados às políticas públicas de juventude.
 § 1º Para fins do disposto no caput, o projeto de Lei Orçamentária Anual de 2027 conterá demonstrativo consolidado específico, denominado
-―Orçamento da Juventude‖, discriminando os valores destinados ao desenvolvimento de políticas públicas voltadas a jovens com idade de 15
+“Orçamento da Juventude”, discriminando os valores destinados ao desenvolvimento de políticas públicas voltadas a jovens com idade de 15
 (quinze) a 29 (vinte e nove) anos completos.
 § 2º O demonstrativo de que trata o § 1º abrangerá as despesas setoriais de educação, saúde, assistência social, cultura, esporte, bom como as ações
 intersetoriais que tenham a população jovem como beneficiária direta.

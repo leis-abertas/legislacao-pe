@@ -20,8 +20,8 @@ LEI N° 873 - DISPÕE SOBRE A FIXAÇÃO DOS
 VENCIMENTOS DOS CARGOS QUE MENCIONA E DÁ
 OUTRAS PROVIDÊNCIAS
 LEI N° 873, DE 08 DE JUNHO DE 2026.
-―Dispõe sobre a fixação dos vencimentos dos cargos
-que menciona e dá outras providências‖.
+“Dispõe sobre a fixação dos vencimentos dos cargos
+que menciona e dá outras providências”.
 A PREFEITA MUNICIPAL DE JUPI, DO ESTADO DE
 PERNAMBUCO, no uso de suas atribuições conferidas Constituição
 Federal, Constituição Estadual e Lei Orgânica do Município, faz saber

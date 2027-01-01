@@ -50,7 +50,7 @@ administrativos possuem e guardam características próprias, regidas
 pelos princípios basilares da Administração Pública, assegurados no
 art. 37 da Constituição Federal. Sendo revestidos de prerrogativas
 para o seu exercício, dentre eles o poder de rescisão por conveniência
-do interesse público, ou ―in casu‖ pelos fatos e direito expostos.
+do interesse público, ou “in casu” pelos fatos e direito expostos.
 Ante o exposto e amparado no contrato celebrado, que impõe sanções
 pelo não cumprimento do acordo, NOTIFICA a empresa PREMIUM
 DISTRIBUIDORA

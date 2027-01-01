@@ -25,8 +25,8 @@ MUNICIPAL
 DE
 RECONHECIMENTO
 E
-VALORIZAÇÃO EDUCACIONAL ―AVANÇAR E
-TRANSFORMAR‖, NO ÂMBITO DA REDE
+VALORIZAÇÃO EDUCACIONAL “AVANÇAR E
+TRANSFORMAR”, NO ÂMBITO DA REDE
 PÚBLICA MUNICIPAL DE ENSINO DE
 PETROLÂNDIA,
 E
@@ -42,7 +42,7 @@ IV - compartilhar experiências pedagógicas de sucesso, com vistas à
 sua replicação em outras unidades de ensino;
 V - acompanhar e monitorar a execução de programas de
 aprimoramento da proficiência dos estudantes em Língua Portuguesa
-e Matemática, a exemplo do ―Projeto Maratona do SAEB e SAEPE‖.
+e Matemática, a exemplo do “Projeto Maratona do SAEB e SAEPE”.
 CAPÍTULO II
 DAS CATEGORIAS DE PREMIAÇÃO
 Art. 3º O Programa contemplará as seguintes categorias de
@@ -92,7 +92,7 @@ AVALIAÇÃO
 
 Art. 1º Fica instituído, no âmbito da Secretaria Municipal de
 Educação de Petrolândia, o Programa Municipal de Reconhecimento e
-Valorização Educacional ―Avançar e Transformar‖, destinado ao
+Valorização Educacional “Avançar e Transformar”, destinado ao
 reconhecimento e à premiação das escolas públicas municipais que
 apresentem resultados de destaque em indicadores educacionais,
 inovação pedagógica, participação e engajamento da comunidade
@@ -100,7 +100,7 @@ escolar.
 Parágrafo único. O Programa de que trata o caput será executado
 anualmente, de março a dezembro de cada ano letivo, em consonância
 com o calendário escolar da Rede Municipal de Ensino.
-Art. 2º O Programa ―Avançar e Transformar‖ tem por objetivo geral
+Art. 2º O Programa “Avançar e Transformar” tem por objetivo geral
 reconhecer e premiar escolas que apresentem resultados notáveis em
 áreas específicas de desempenho, participação, inovação ou
 sustentabilidade pedagógica, incentivando a comunidade escolar a
@@ -225,8 +225,8 @@ DA DOTAÇÃO ORÇAMENTÁRIA
 Art. 9º Fica o Poder Executivo autorizado a abrir, ao Orçamento de
 2026, aprovado pela Lei nº 1.491 de 01 de dezembro de 2025, um
 Crédito Adicional Especial até o limite de R$ 110.000,00 (Cento e dez
-mil reais), destinado ao custeio do Programa Municipal ―Avançar e
-Transformar Indicadores Educacionais‖, destinado ao reconhecimento
+mil reais), destinado ao custeio do Programa Municipal “Avançar e
+Transformar Indicadores Educacionais”, destinado ao reconhecimento
 e à premiação das escolas públicas municipais que apresentem
 resultados de destaque em indicadores educacionais, inovação
 pedagógica, participação e engajamento da comunidade escolar.

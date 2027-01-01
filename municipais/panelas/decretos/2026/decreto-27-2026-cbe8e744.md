@@ -156,7 +156,7 @@ CAPÍTULO VI – CONTA BANCÁRIA EXCLUSIVA,
 VEDAÇÕES E CONTROLES
 Art. 17. Cada emenda parlamentar deverá possuir conta bancária
 específica e exclusiva, vedadas contas intermediárias, contas de
-passagem e saques em espécie (―boca do caixa‖).
+passagem e saques em espécie (“boca do caixa”).
 § 1º A Secretaria de Finanças e os Fundos Municipais são
 responsáveis pela abertura, movimentação autorizada e conciliação
 bancária mensal da conta vinculada.

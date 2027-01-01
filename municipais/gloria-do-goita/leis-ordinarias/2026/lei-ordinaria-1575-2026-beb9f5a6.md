@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.575, DE 21 DE AGOSTO DE 2026.
 
 LEI MUNICIPAL Nº 1.575, DE 21 DE AGOSTO DE 2026.
-EMENTA: ―Denomina o Ginásio Poliesportivo do
+EMENTA: “Denomina o Ginásio Poliesportivo do
 Sítio Araçá de “Ginásio Poliesportivo Sandro José
 de Oliveira – Sandro de Lico” e dá outras
 providências.”
@@ -25,7 +25,7 @@ O PREFEITO DO MUNICÍPIO DE GLÓRIA DO GOITÁ, no uso
 de suas atribuições legais, faço saber que a Câmara de Vereadores de
 Glória do Goitá/PE aprovou e eu sanciono a seguinte Lei:
 
-EMENTA: ―Dispõe sobre a criação de medidas
+EMENTA: “Dispõe sobre a criação de medidas
 administrativas de prevenção, conscientização e
 punição contra atos de vandalismo praticados contra
 bens públicos municipais no âmbito do Município de
@@ -60,8 +60,8 @@ Art. 5º- A multa administrativa será fixada entre 01 (uma) e 50
 gravidade do dano, da reincidência e da capacidade econômica do
 infrator.
 
-Art.1º - Fica denominado ―Ginásio Poliesportivo Sandro José de
-Oliveira – Sandro de Lico‖ o Ginásio Poliesportivo localizado no
+Art.1º - Fica denominado “Ginásio Poliesportivo Sandro José de
+Oliveira – Sandro de Lico” o Ginásio Poliesportivo localizado no
 Sítio Araçá, zona rural do Município de Glória do Goitá/PE.
 
 § 1° - Em caso de reincidência, a multa poderá ser aplicada em dobro,
@@ -97,8 +97,8 @@ www.diariomunicipal.com.br/amupe
 
 ANO XVII | Nº 4169
 
-Art. 7° - O Poder Executivo poderá instituir o ―Programa Municipal
-de Proteção ao Patrimônio Público‖, com ações integradas entre
+Art. 7° - O Poder Executivo poderá instituir o “Programa Municipal
+de Proteção ao Patrimônio Público”, com ações integradas entre
 secretarias municipais.
 
 Art. 1º - CONCEDER licença-prêmio de 02 (dois) meses ao(à)

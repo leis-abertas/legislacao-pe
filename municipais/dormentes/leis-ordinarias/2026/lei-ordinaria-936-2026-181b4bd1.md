@@ -22,7 +22,7 @@ DANIELLE CHAVES GOMES DA SILVA
 Secretária Municipal de Saúde
 
 Ementa: Abre créditos adicionais especial junto ao
-Orçamento Municipal e dá outras providências‖.
+Orçamento Municipal e dá outras providências”.
 
 Publicado por:
 Edilson Severino da Silva

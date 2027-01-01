@@ -33,7 +33,7 @@ www.diariomunicipal.com.br/amupe
 Declara como de utilidade pública, para fins de
 desapropriação do imóvel que especifica, objetivando
 a construção de um posto de saúde no sítio mimoso,
-com fulcro no art. 5º, alínea ―m‖ do Decreto-Lei nº
+com fulcro no art. 5º, alínea “m” do Decreto-Lei nº
 3365, de 21 de junho de 1941, e dá outras
 providências.
 
@@ -50,7 +50,7 @@ aquisição originária da propriedade por ato administrativo
 discricionário de exclusiva conveniência do Poder Público, visando
 condicionar o seu uso ao bem-estar social e promover o bem comum;
 CONSIDERANDO que o Decreto-Lei nº 3.365, de 21 de junho de
-1941, no artigo 5º, alínea ―m‖, considera caso de utilidade pública a
+1941, no artigo 5º, alínea “m”, considera caso de utilidade pública a
 construção de edifícios públicos, monumentos comemorativos e
 cemitérios;
 CONSIDERANDO que é de interesse social e de utilidade pública

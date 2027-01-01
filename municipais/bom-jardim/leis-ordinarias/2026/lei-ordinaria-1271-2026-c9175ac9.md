@@ -35,7 +35,7 @@ Art. 2º O caput do art. 1º da Lei Municipal nº 1.269, de 22 de abril de
 Art. 2º. As despesas decorrentes desta Lei, correrão por conta das
 dotações orçamentárias do Poder Executivo Municipal.
 
-―Art. 1º Fica o Poder Executivo autorizado a contratar operação
+“Art. 1º Fica o Poder Executivo autorizado a contratar operação
 de crédito junto à Caixa Econômica Federal, através da linha de
 crédito do FINISA – Financiamento à Infraestrutura e ao
 Saneamento, junto ao Banco do Nordeste do Brasil S.A. e junto ao
@@ -45,7 +45,7 @@ milhões de reais), destinado à aplicação em despesas de capital
 visando à execução de obras públicas, inclusive contratação de
 projetos, serviços, aquisição de equipamentos e materiais,
 observadas as disposições legais em vigor, em especial a Lei
-Complementar Federal nº 101, de 4 de maio de 2000.‖
+Complementar Federal nº 101, de 4 de maio de 2000.”
 
 Art. 3º. Esta Lei entra em vigor na data de sua publicação.
 Art. 4º. Revogam-se as disposições em contrário.

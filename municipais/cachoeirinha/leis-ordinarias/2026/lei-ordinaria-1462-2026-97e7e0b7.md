@@ -31,10 +31,10 @@ pela Lei Orgânica Municipal, faz saber que a Câmara de Vereadores
 de Cachoeirinha aprovou o Projeto de Lei nº 013/2026, e ele
 sanciona a seguinte Lei:
 Art. 1º Fica instituído como Patrimônio Cultural Imaterial de
-Cachoeirinha, as ―Celebrações Religiosas do Mês Mariano, com suas
-Tradições Marianas‖.
+Cachoeirinha, as “Celebrações Religiosas do Mês Mariano, com suas
+Tradições Marianas”.
 Parágrafo único. As Celebrações de que tratam o caput também são
-conhecidas como ―Celebrações Religiosas do Mês Mariano‖.
+conhecidas como “Celebrações Religiosas do Mês Mariano”.
 
 CONSIDERANDO o disposto no art. 37, inciso IX, da Constituição
 Federal, que autoriza a contratação por tempo determinado para

@@ -25,9 +25,9 @@ GOIANA-PE, E DÁ OUTRAS PROVIDÊNCIAS.
 No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
-Art. 1º. O §5º do art. 1º, da Lei nº 2.531/2022, que ―Dispõe sobre a
+Art. 1º. O §5º do art. 1º, da Lei nº 2.531/2022, que “Dispõe sobre a
 criação e o funcionamento da ouvidoria-geral do Município de
-Goiana-PE, e dá outras providências‖, passa a vigorar com a seguinte
+Goiana-PE, e dá outras providências”, passa a vigorar com a seguinte
 redação:
 
 PREFEITURA MUNICIPAL DE GOIANA - GABINETE DO

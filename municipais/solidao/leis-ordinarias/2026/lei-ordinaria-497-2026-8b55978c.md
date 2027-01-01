@@ -61,8 +61,8 @@ MAYCO PABLO SANTOS ARAÚJO
 Prefeito
 ANEXO I
 
-Art. 1º - Fica denominado ―Centro de Especialidades Enfermeira
-ANDRIA KAREN NOBRE DO NASCIMENTO‖ o Centro de
+Art. 1º - Fica denominado “Centro de Especialidades Enfermeira
+ANDRIA KAREN NOBRE DO NASCIMENTO” o Centro de
 Especialidades vinculado à Unidade Mista Maria Jesuíno da Silva,
 localizado neste município.
 Art. 2º - A denominação de que trata esta Lei tem por finalidade

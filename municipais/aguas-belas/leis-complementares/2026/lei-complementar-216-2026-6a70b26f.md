@@ -34,16 +34,16 @@ de proteção aos animais e entidades que realizem atendimentos
 veterinários, passa a vigorar com a seguinte alteração:
 I - O parágrafo 2º do artigo 1º da Lei Complementar municipal nº
 197/2023 passa a vigorar com a seguinte redação:
-―§ 2º. O valor mensal disponibilizado pelo Município através do
+“§ 2º. O valor mensal disponibilizado pelo Município através do
 convênio será de R$ 4.999,00 (quatro mil novecentos e noventa e
 nove reais), e os gastos com os animais atendidos mensalmente
 deverão respeitar o valor pactuado no convênio para repasse mensal,
 podendo realizar-se fila de espera para os atendimentos nos meses
-subsequentes ao valor que exceder o repasse mensal.‖
+subsequentes ao valor que exceder o repasse mensal.”
 Art. 2º. Fica o Poder Executivo autorizado a abrir, ao Orçamento de
 2026, aprovado pela Lei nº 1.243 de 24 de outubro de 2025, um
 Crédito Adicional Especial de R$ 50.000,00 (Cinquenta Mil reais),
-destinado ao repasse de recursos a ONG‘s de proteção aos animais e
+destinado ao repasse de recursos a ONG’s de proteção aos animais e
 entidades que realizem atendimento veterinários, conforme dotação
 orçamentária discriminadas abaixo.
 Poder: 02 - Poder Executivo

@@ -537,7 +537,7 @@ boas práticas de que trata o caput serão regulamentados por edital
 
 ANO XVII | Nº 4168
 
-próprio do ―Prêmio Escola Aprendente – Professor Inovador‖ nos
+próprio do “Prêmio Escola Aprendente – Professor Inovador” nos
 termos da Lei Municipal nº 5.120/2023.
 Art. 17. A Política Municipal de Alfabetização (PMA-Aprendentes)
 assegurará a implementação de estratégias pedagógicas específicas

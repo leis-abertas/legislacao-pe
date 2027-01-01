@@ -18,13 +18,13 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº214/2026 DE 03 DE SETEMBRO DE 2026
 Denomina o Posto de Saúde da Comunidade dos
-Cachimbos de ―Posto de Saúde Miguel Serafim Dias‖
+Cachimbos de “Posto de Saúde Miguel Serafim Dias”
 e dá outras providências.
 O PREFEITO DO MUNICÍPIO DA JUREMA, Estado de
 Pernambuco, no uso das atribuições constitucionais e legais, faz saber
 que a Câmara Municipal de Vereadores aprovou e eu sanciono a
 seguinte Lei:
-Art. 1º Fica denominado ―Posto de Saúde Miguel Serafim Dias‖ o
+Art. 1º Fica denominado “Posto de Saúde Miguel Serafim Dias” o
 Posto de Saúde localizado na Comunidade dos Cachimbos, no
 Município de Jurema, Estado de Pernambuco.
 Art. 2º O Poder Executivo Municipal providenciará a afixação de

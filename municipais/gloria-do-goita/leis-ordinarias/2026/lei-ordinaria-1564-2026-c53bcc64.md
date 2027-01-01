@@ -17,14 +17,14 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 1.564, DE 13 DE MAIO DE 2026.
 
 LEI MUNICIPAL Nº 1.564, DE 13 DE MAIO DE 2026.
-EMENTA: ―Denomina logradouro público que
+EMENTA: “Denomina logradouro público que
 específica e dá outras providências.”
 O PREFEITO DO MUNICÍPIO DE GLÓRIA DO GOITÁ, no uso
 de suas atribuições legais, faço saber que a Câmara de Vereadores de
 Glória do Goitá/PE aprovou e eu sanciono a seguinte Lei:
 Art. 1º - Fica denominada de MARIA JOSÉ GOMES DA SILVA, o
-―Centro dos Serviços de Convivência e Fortalecimento de Vínculos –
-SCFV‖, instalado a Avenida Djalma Dutra n° 159 nesta Cidade.
+“Centro dos Serviços de Convivência e Fortalecimento de Vínculos –
+SCFV”, instalado a Avenida Djalma Dutra n° 159 nesta Cidade.
 Parágrafo Único – O Poder Executivo deve colocar a placa
 denominativa de que trata o caput, em local externo de fácil
 visualização.

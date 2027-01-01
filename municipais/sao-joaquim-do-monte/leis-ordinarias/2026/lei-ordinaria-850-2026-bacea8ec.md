@@ -298,13 +298,13 @@ contas públicas e informa as providências a serem tomadas, caso os
 riscos se concretizem.
 Art. 14. Os recursos da reserva de contingência serão destinados ao
 atendimento de passivos contingentes e outros riscos e eventos fiscais
-imprevistos, consoante disposições da alínea ―b‖ do inciso III, do art.
+imprevistos, consoante disposições da alínea “b” do inciso III, do art.
 5º da Lei Complementar nº 101/2000.
 § 1º Serão destinados no orçamento recursos exclusivamente do
 orçamento fiscal para a reserva de contingência de pelo menos 1,00%
 (um por cento) da receita corrente líquida estimada.
 § 2º Na hipótese de não utilização da reserva de contingência nos fins
-previstos no art. 5º, inciso III, alínea ―b‖ da Lei Complementar nº
+previstos no art. 5º, inciso III, alínea “b” da Lei Complementar nº
 101/2000, a reserva poderá ser usada como recursos orçamentários
 para abertura de créditos adicionais a partir de julho de 2027, nos
 termos do inciso III, do § 1º do art. 43 da Lei Federal nº 4.320, de
@@ -483,12 +483,12 @@ demonstrativos estabelecidos para atender disposições legais.
 Art. 38. Acompanham a Lei Orçamentária Anual de 2027 os seguintes
 quadros, demonstrativos e anexos:
 I - Quadro de discriminação da legislação da receita;
-II - Quadro demonstrativo de receitas e despesas do ―Orçamento
-Criança‖, estabelecido pelo § 1º do art. 137-A da Constituição do
+II - Quadro demonstrativo de receitas e despesas do “Orçamento
+Criança”, estabelecido pelo § 1º do art. 137-A da Constituição do
 Estado de Pernambuco, explicitando dotações para a primeira
 infância;
-III - Quadro demonstrativo de receitas e despesas do ―Orçamento da
-Juventude‖, estabelecido pelo § 1º do art. 137-B da Constituição do
+III - Quadro demonstrativo de receitas e despesas do “Orçamento da
+Juventude”, estabelecido pelo § 1º do art. 137-B da Constituição do
 Estado de Pernambuco, explicitando dotações para o público de 15 a
 29 anos;
 IV - Tabelas e demonstrativos:
@@ -537,8 +537,8 @@ III - Informações sobre a metodologia de cálculo e justificativa da
 estimativa da receita e da despesa fixada;
 IV - Situação da dívida do Município, restos a pagar e compromissos
 financeiros exigíveis.
-V - Informações sobre o ―orçamento criança‖ e o ―orçamento da
-juventude‖.
+V - Informações sobre o “orçamento criança” e o “orçamento da
+juventude”.
 Art. 40. Não poderão ser incluídos na Lei orçamentária projetos novos
 com recursos provenientes da anulação de projetos em andamento.
 Art. 41. No projeto de lei orçamentária, as receitas e as despesas serão
@@ -560,7 +560,7 @@ desta Lei.
 coordenado pelo órgão de planejamento do município em parceria
 com o órgão de finanças.
 Art. 42. As despesas e as receitas serão demonstradas de forma
-sintética e agregada, evidenciado o ―superávit‖ corrente, no orçamento
+sintética e agregada, evidenciado o “superávit” corrente, no orçamento
 anual.
 Art. 43. Durante a execução orçamentária deverá ser observado
 superávit corrente.
@@ -604,7 +604,7 @@ Art. 48. Não poderão ser anuladas, total ou parcialmente, dotações
 constantes na proposta orçamentária destinadas a investimentos
 referentes a obras em andamento, para servir de recursos para
 emendas destinadas a novos investimentos e as destinadas às despesas
-de que tratam as alíneas ―a‖ a ―c‖ do inciso II, do § 3º, do art. 166 da
+de que tratam as alíneas “a” a “c” do inciso II, do § 3º, do art. 166 da
 Constituição Federal.
 Art. 49. As emendas feitas ao projeto de lei orçamentária e seus
 anexos, consideradas inconstitucionais ou contrárias ao interesse
@@ -838,7 +838,7 @@ de empenho, liquidação e pagamento, nos termos do disposto na Lei
 nº 4.320, de 17 de março de 1964, utilizando-se a modalidade de
 aplicação 91.
 Art. 75. É vedada a execução orçamentária de programação que utilize
-a designação ―a definir‖ ou outra que não permita a sua identificação
+a designação “a definir” ou outra que não permita a sua identificação
 precisa.
 Art. 76. As despesas serão vinculadas às fontes de receita destinadas a
 seu pagamento, desde a dotação orçamentária respectiva, que conterá
@@ -1161,7 +1161,7 @@ direitos da criança de 0 (zero) a 6 (seis) anos completos, nas áreas de
 saúde, educação infantil, assistência social, cultura e proteção contra
 violência.
 Parágrafo único – Constará demonstrativo no orçamento municipal
-denominado ―Orçamento Criança‖, para atender as disposições do art.
+denominado “Orçamento Criança”, para atender as disposições do art.
 137-A da Constituição do Estado de Pernambuco.
 Subseção IV
 Da Juventude
@@ -1173,7 +1173,7 @@ metodológicos que assegurem a identificação dos recursos
 direcionados às políticas públicas de juventude.
 § 1º Para fins do disposto no caput, o projeto de Lei Orçamentária
 Anual de 2027 conterá demonstrativo consolidado específico,
-denominado ―Orçamento da Juventude‖, discriminando os valores
+denominado “Orçamento da Juventude”, discriminando os valores
 destinados ao desenvolvimento de políticas públicas voltadas a jovens
 com idade de 15 (quinze) a 29 (vinte e nove) anos completos.
 § 2º O demonstrativo de que trata o § 1º abrangerá as despesas

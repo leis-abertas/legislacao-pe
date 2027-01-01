@@ -27,7 +27,7 @@ saber que a Câmara Municipal de Vereadores aprovou e ele sanciona
 a seguinte lei:
 Art. 1º. O art. 3º da Lei Municipal nº 753/2021 passa a vigorar com a
 seguinte redação:
-―Art. 3º. O Regime de Previdência Complementar de que trata esta
+“Art. 3º. O Regime de Previdência Complementar de que trata esta
 Lei terá vigência e será aplicado aos servidores públicos titulares de
 cargos efetivos e membros de quaisquer dos poderes, incluídas suas
 autarquias e fundações, que ingressarem no serviço público a partir da
@@ -37,10 +37,10 @@ Lei Complementar nº 109, de 29 de maio de 2001, do convênio de
 adesão do patrocinador ao plano de benefícios previdenciário
 administrado pela entidade fechada de previdência complementar; ou
 II – início de vigência convencionada no contrato firmado com a
-entidade aberta de previdência complementar‖ (NR)
+entidade aberta de previdência complementar” (NR)
 Art. 2º. Fica acrescido o art. 4º-A à Lei Municipal nº 753/2021, com a
 seguinte redação:
-―Art. 4º-A. Os servidores e membros definidos no parágrafo único do
+“Art. 4º-A. Os servidores e membros definidos no parágrafo único do
 art. 1º desta Lei que tenham ingressado no serviço público até a data
 anterior ao início da vigência do Regime de Previdência
 Complementar poderão, mediante prévia e expressa opção, aderir ao
@@ -49,14 +49,14 @@ oitenta) dias, contado da vigência do Regime de Previdência
 Complementar.
 Parágrafo único. O exercício da opção a que se refere o caput deste
 artigo é irrevogável e irretratável, devendo observar o disposto no art.
-4º desta Lei.‖ (AC)
+4º desta Lei.” (AC)
 Art. 3º. Fica acrescido o art. 4º-B à Lei Municipal nº 753/2021, com a
 seguinte redação:
-―Art. 4º-B. O Regime de Previdência Complementar de que trata o
+“Art. 4º-B. O Regime de Previdência Complementar de que trata o
 art. 1º será oferecido por meio de adesão a plano de benefícios já
 existente ou por meio da criação de plano de benefícios, se
 considerado viável, administrado por entidade fechada de previdência
-complementar ou entidade aberta de previdência complementar.‖
+complementar ou entidade aberta de previdência complementar.”
 (AC)
 
 www.diariomunicipal.com.br/amupe
@@ -66,11 +66,11 @@ www.diariomunicipal.com.br/amupe
 Pernambuco , 11 de Agosto de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4158
 Art. 4º. O art. 9º da Lei Municipal nº 753/2021 passa a vigorar com a
 seguinte redação:
-―Art. 9º Podem se inscrever como participantes do Plano de
-Benefícios os servidores do Município de Itaquitinga.‖ (NR)
+“Art. 9º Podem se inscrever como participantes do Plano de
+Benefícios os servidores do Município de Itaquitinga.” (NR)
 Art. 5º. O art. 13 da Lei Municipal nº 753/2021 passa a vigorar com a
 seguinte redação:
-―Art. 13. O patrocinador somente se responsabilizará por realizar
+“Art. 13. O patrocinador somente se responsabilizará por realizar
 contribuições em contrapartida às contribuições normais dos
 participantes que atendam, concomitantemente, às seguintes
 condições:
@@ -100,7 +100,7 @@ atraso estarão sujeitas à atualização monetária e consectários de mora
 estabelecidos no Convênio, regulamento e plano de custeio do
 respectivo plano de benefícios, ficando o Patrocinador desde já
 autorizado a adotar as providências necessárias para o regular
-adimplemento de suas obrigações junto ao plano de benefícios.‖ (NR)
+adimplemento de suas obrigações junto ao plano de benefícios.” (NR)
 Art. 6º. Esta Lei entra em vigor na data de sua publicação.
 Itaquitinga - PE, 10 de Agosto de 2026
 

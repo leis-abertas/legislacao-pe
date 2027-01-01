@@ -17,20 +17,20 @@ baixado_em: 2026-10-15
 # LEI Nº2.826/2026
 
 LEI Nº2.826/2026
-Altera o art. 3º da Lei n. 2.745/2025, que―Autoriza o
+Altera o art. 3º da Lei n. 2.745/2025, que“Autoriza o
 parcelamento dos valores repassados a maior ao
 Poder Legislativo Municipal, em decorrência de
 inclusão indevida dos valores do FUNDEB na base
-de cálculo do duodécimo, e dá outras providências.‖,
+de cálculo do duodécimo, e dá outras providências.”,
 e dá outras providências.
 No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
-Art. 1º – Fica alterado o art. 3º da Lei n. 2.745/2025, que ―Autoriza o
+Art. 1º – Fica alterado o art. 3º da Lei n. 2.745/2025, que “Autoriza o
 parcelamento dos valores repassados a maior ao Poder Legislativo
 Municipal, em decorrência de inclusão indevida dos valores do
 FUNDEB na base de cálculo do duodécimo, e dá outras
-providências.‖, o qual passa a vigorar com a seguinte redação:
+providências.”, o qual passa a vigorar com a seguinte redação:
 Art. 3º. O valor apurado e de que cuida o art. 2º desta Lei será
 restituído, pelo Poder Legislativo, ao tesouro municipal, em 24
 (vinte e quatro) parcelas mensais e sucessivas, a serem

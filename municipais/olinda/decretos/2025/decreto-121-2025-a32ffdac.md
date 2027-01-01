@@ -129,8 +129,8 @@ Art. 2° Os recursos a serem utilizados para atendimento ao que
 determina o art. 1° deste Decreto, no valor total de R$ 541.399,95
 (quinhentos e quarenta e um mil, trezentos e noventa e nove reais e
 noventa e cinco centavos), são provenientes de superávit financeiro da
-fonte de recursos ―1700 - Outras Transferências de Convênios ou
-Instrumentos Congêneres da União‖, demonstrado no Balanço
+fonte de recursos “1700 - Outras Transferências de Convênios ou
+Instrumentos Congêneres da União”, demonstrado no Balanço
 Patrimonial de 2024, nos termos do art. 43, § 1°, inciso I e § 2°, da Lei
 Federal N° 4.320, de 17 de março de 1964, conforme as
 especificações a seguir:

@@ -48,7 +48,7 @@ Público;
 III – compete ao Conselho Municipal dos Direitos da Criança e do
 Adolescente regulamentar, por resolução própria, o procedimento, os
 critérios, os prazos e as demais disposições necessárias à realização do
-processo suplementar. (NR)‖
+processo suplementar. (NR)”
 Art. 2º Esta Lei entra em vigor na data de sua publicação.
 São Vicente Férrer-PE, 02 de julho de 2026.
 

@@ -18,15 +18,15 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº. 490/2025.
 EMENTA: Denomina o portal de entrada da cidade
-de Solidão como ―Portal José Hildo de Sousa – O
-Homem de Vidro‖ e dá outras providências.
+de Solidão como “Portal José Hildo de Sousa – O
+Homem de Vidro” e dá outras providências.
 O PREFEITO DO MUNICÍPIO DE SOLIDÃO, Estado de
 Pernambuco, no uso das atribuições conferidas pelo art. 165 da
 Constituição Federal e demais diplomas legais, faz saber que a
 Câmara Municipal dos Vereadores APROVOU, e ele SANCIONA a
 seguinte Lei:
-Art. 1º - Fica denominado ―Portal José Hildo de Sousa – O Homem
-de Vidro‖ o portal de entrada da cidade de Solidão, localizado na
+Art. 1º - Fica denominado “Portal José Hildo de Sousa – O Homem
+de Vidro” o portal de entrada da cidade de Solidão, localizado na
 principal via de acesso ao município.
 Art. 2º - A denominação ora instituída tem como objetivo prestar
 justa homenagem póstuma a José Hildo de Sousa, cidadão solidanense
@@ -48,7 +48,7 @@ V – Escolha de espécies arbóreas adequadas ao clima e ao solo do
 município;
 VI – Delimitação dos locais de plantio, como entradas da cidade,
 praças, gruta, entorno do Cristo, pista de cooper e áreas escolares;
-VII – Organização do ―Dia D da Árvore da Família‖, no dia 21 de
+VII – Organização do “Dia D da Árvore da Família”, no dia 21 de
 setembro destinado ao plantio coletivo das mudas;
 VIII – Monitoramento e manutenção das árvores pelas famílias e
 instituições adotantes.

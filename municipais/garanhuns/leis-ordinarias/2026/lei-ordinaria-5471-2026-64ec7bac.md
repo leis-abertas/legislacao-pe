@@ -18,17 +18,17 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.471/2026
 Autoria: Vereador Matheus Santos Martins de Araújo
-EMENTA: Reconhece ―A Vaca do Seu Gonzaga‖
+EMENTA: Reconhece “A Vaca do Seu Gonzaga”
 como Patrimônio Cultural Imaterial do Município de
 Garanhuns e dá outras providências.
 O PREFEITO MUNICIPAL DE GARANHUNS, Estado de
 Pernambuco, no uso das atribuições legais, faço saber que a Câmara
 dos Vereadores aprovou e eu sanciono a seguinte Lei:
 Art. 1º Fica reconhecida como Patrimônio Cultural Imaterial do
-Município de Garanhuns a manifestação cultural denominada ―A
-Vaca do Seu Gonzaga‖, tradicional prévia carnavalesca do
+Município de Garanhuns a manifestação cultural denominada “A
+Vaca do Seu Gonzaga”, tradicional prévia carnavalesca do
 Município.
-Art. 2º ―A Vaca do Seu Gonzaga‖ caracteriza-se como evento cultural
+Art. 2º “A Vaca do Seu Gonzaga” caracteriza-se como evento cultural
 popular, representando expressão artística e cultural de relevância
 para a identidade e memória do povo garanhuense.
 Art. 3º São objetivos desta Lei:

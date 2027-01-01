@@ -41,7 +41,7 @@ Câmara Municipal aprovou e EU sanciono a seguinte lei:
 CAPÍTULO I
 DAS DISPOSIÇÕES PRELIMINARES
 Art. 1º Fica criada, no âmbito da Administração Direta do Poder Executivo Municipal, a Secretaria Municipal de Segurança Pública e
-Defesa Social, doravante denominada ―SDS‖, órgão responsável pela coordenação, planejamento e execução das políticas públicas
+Defesa Social, doravante denominada “SDS”, órgão responsável pela coordenação, planejamento e execução das políticas públicas
 municipais voltadas à promoção da ordem pública, da convivência comunitária e da proteção social preventiva.
 Art. 2º A Secretaria Municipal de Segurança Pública e Defesa Social, subordinada diretamente à Chefe do Poder Executivo Municipal, tem
 por finalidade planejar, implementar, integrar e coordenar políticas municipais de defesa social, observados os limites da competência

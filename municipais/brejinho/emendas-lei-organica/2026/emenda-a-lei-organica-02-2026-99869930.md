@@ -32,7 +32,7 @@ saber que a Câmara de Vereadores votou e ele sanciona a seguinte
 Lei:
 Art 1º - A LEI ORGÂNICA MUNICIPAL passa a vigorar com a
 seguinte redação:
-―Art 85 – O Regime Jurídico dos servidores do Município é
+“Art 85 – O Regime Jurídico dos servidores do Município é
 unicamente o de Direito Público Administrativo, definido nos termos
 do Estatuto dos Servidores Municipais e obedecidos os princípios da
 
@@ -78,16 +78,16 @@ saber que a Câmara de Vereadores votou e ele sanciona a seguinte
 Lei:
 Art. 1º - A Lei Ordinária nº 650, de 25 de fevereiro de 2025, passa a
 vigorar com a seguinte redação:
-―Art. 4º-A Fica estabelecido que as Gratificações de Atividades
-Especiais – GAE‘s, previstas no art. 4º, passam a ter natureza jurídica
+“Art. 4º-A Fica estabelecido que as Gratificações de Atividades
+Especiais – GAE’s, previstas no art. 4º, passam a ter natureza jurídica
 indenizatória, não se incorporando aos vencimentos dos servidores
 para quaisquer efeitos.
-Parágrafo único. Em razão de sua natureza indenizatória, as GAE‘s:
+Parágrafo único. Em razão de sua natureza indenizatória, as GAE’s:
 I – Não integram a base de cálculo para férias, 13º salário ou
 quaisquer outras vantagens;
 II – Não se incorporam aos vencimentos para fins previdenciários;
 III – Não sofrem incidência de encargos sociais e previdenciários;
-IV – Não geram direito adquirido à sua continuidade.‖ (AC)
+IV – Não geram direito adquirido à sua continuidade.” (AC)
 Art. 2º - Esta Lei entra em vigor na data de sua publicação.
 Brejinho, 08 de junho de 2026.
 

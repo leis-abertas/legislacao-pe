@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI Nº 827 DE 13 DE ABRIL DE 2026.
 EMENTA: Institui, no âmbito do Município de
-Angelim–PE, o ―PROGRAMA QR CODE EM
-AÇÃO‖, destinado à identificação dos postes de
+Angelim–PE, o “PROGRAMA QR CODE EM
+AÇÃO”, destinado à identificação dos postes de
 iluminação pública e à comunicação direta de falhas
 pelos munícipes, e dá outras providências.
 A CÂMARA MUNICIPAL, no uso das atribuições que lhe confere a

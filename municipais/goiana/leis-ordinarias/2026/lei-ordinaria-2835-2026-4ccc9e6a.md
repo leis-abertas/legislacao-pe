@@ -18,17 +18,17 @@ baixado_em: 2026-10-15
 
 LEI Nº 2.835/2026
 Altera o art. 3º da Lei Municipal nº 1.251/1972, que
-―Cria a Fundação do Ensino Superior de Goiana, e dá
-outras providências‖.
+“Cria a Fundação do Ensino Superior de Goiana, e dá
+outras providências”.
 No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
-Art. 1º - O art. 3º da Lei Municipal nº 1.251/1972, que ―Cria a
-Fundação do Ensino Superior de Goiana, e dá outras providências‖,
+Art. 1º - O art. 3º da Lei Municipal nº 1.251/1972, que “Cria a
+Fundação do Ensino Superior de Goiana, e dá outras providências”,
 passa a vigorar com a seguinte redação:
-―Art. 3º - O Estatuto da Autarquia Municipal de Ensino Superior de
+“Art. 3º - O Estatuto da Autarquia Municipal de Ensino Superior de
 Goiana será instituído por Decreto regulamentar do Chefe do Poder
-Executivo Municipal de Goiana/PE.‖
+Executivo Municipal de Goiana/PE.”
 
 - Objeto Nat.: Serviços.
 - Objeto Descri.: Contratação de empresa para apresenta do Show,

@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI COMPLEMENTAR Nº 180/2026
 
 LEI COMPLEMENTAR Nº 180/2026
-EMENTA: ―Dispõe sobre a atualização das
+EMENTA: “Dispõe sobre a atualização das
 progressões verticais e horizontais da carreira do
 magistério público municipal, previstas na Lei
 Complementar nº 054/2012, e dá outras

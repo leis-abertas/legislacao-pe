@@ -54,7 +54,7 @@ O PREFEITO DO MUNICÍPIO DE PANELAS, ESTADO DE
 PERNAMBUCO, faz saber que a Câmara Municipal de Panelas
 aprovou e eu sanciono a seguinte Lei:
 Art. 1º Ficam oficialmente denominados os logradouros identificados
-de ―1‖ a ―10‖ no Bairro Maria Tereza, conforme projeto de
+de “1” a “10” no Bairro Maria Tereza, conforme projeto de
 levantamento constante do Anexo I, com os seguintes nomes:
 Logradouro
 1
@@ -81,7 +81,7 @@ Rua Maria Anízia Soares
 Rua Luélcito Cintra
 
 Art. 2º Ficam oficialmente denominados os logradouros identificados
-de ―1‖ a ―8‖ no Bairro Bom Jesus, conforme projeto de levantamento
+de “1” a “8” no Bairro Bom Jesus, conforme projeto de levantamento
 constante do Anexo II, com os seguintes nomes:
 Logradouro
 1

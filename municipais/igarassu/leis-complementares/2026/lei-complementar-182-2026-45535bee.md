@@ -27,7 +27,7 @@ seguinte lei:
 Art. 1º O Anexo Único da Lei Complementar nº 131/2022, passa a
 vigorar com a alteração constante especificamente no que tange ao
 cargo de Assessor de Assunto Jurídico-Previdenciário, previsto na
-alínea ―d‖, inciso III, do Art. 25 da referida Lei:
+alínea “d”, inciso III, do Art. 25 da referida Lei:
 Cargo/Quantidade
 
 Atribuições

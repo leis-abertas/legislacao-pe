@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # DECRETO MUNICIPAL N.º. 336, EM 02 DE JUNHO DE 2026.
 
 DECRETO MUNICIPAL N.º. 336, EM 02 DE JUNHO DE 2026.
-Disp e sobre o Feriado do ―Dia de Corpus Christi‖ e
+Disp e sobre o Feriado do “Dia de Corpus Christi” e
 dá outras providencias.
 
 ITAMBÉ/PE, 21 de agosto de 2025

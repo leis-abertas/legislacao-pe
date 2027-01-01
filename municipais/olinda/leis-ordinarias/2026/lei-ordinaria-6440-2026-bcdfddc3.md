@@ -22,7 +22,7 @@ Olinda, o “Dia Municipal da Corrida de Rua”, a ser
 comemorado anualmente no dia 20 de julho.
 O Prefeito em Exercício do Município de Olinda faz saber que a
 Câmara Municipal decreta a seguinte:
-Art. 1°. Fica instituído o ―Dia Municipal da Corrida de Rua‖, a ser
+Art. 1°. Fica instituído o “Dia Municipal da Corrida de Rua”, a ser
 comemorado anualmente no dia 20 de julho.
 
 Art. 13. Compete aos estagiários:

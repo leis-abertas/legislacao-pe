@@ -61,7 +61,7 @@ a) Instituir a prática de conceber e requalificar os espaços públicos a
 partir da perspectiva de gênero feminino, desenvolvendo e aplicando
 estratégias para prevenir a violência de gênero feminino, como
 expressão das políticas públicas municipais:
-b) Implementar o programa educativo ―Maria da Penha vai à Escola‖,
+b) Implementar o programa educativo “Maria da Penha vai à Escola”,
 com foco na desconstrução das desigualdades a violência de gênero
 feminino, bem como o enfrentamento aos preconceitos de raça, cor,
 

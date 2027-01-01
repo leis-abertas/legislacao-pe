@@ -65,8 +65,8 @@ pautado pela transparência, o Projeto de Lei 262/2025 apresenta
 
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 237/2025, de autoria da
+“Lei decorrente do Projeto de Lei nº 237/2025, de autoria da
 vereadora Sueleide Torres Sousa Honorato (Sueleide de Amaro do
-Sindicato), do Município Cabo de Santo Agostinho‖.
+Sindicato), do Município Cabo de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

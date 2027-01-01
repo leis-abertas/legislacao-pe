@@ -22,7 +22,7 @@ LEI Nº 1.924/2026
 www.diariomunicipal.com.br/amupe
 
 EMENTA:
-―INSTITUI
+“INSTITUI
 PLANO
 DE
 AMORTIZAÇÃO PARA EQUACIONAMENTO
@@ -35,7 +35,7 @@ PELO MUNICÍPIO DE SERTÂNIA, NA FORMA
 Pernambuco , 04 de Março de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco • ANO XVII | Nº 4046
 DE
 ALÍQUOTAS
-PROVIDÊNCIAS.‖
+PROVIDÊNCIAS.”
 
 E
 

@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 3.806/2026
 
 LEI MUNICIPAL Nº 3.806/2026
-Ementa: ―Institui o PROGRAMA TRILHAR Trajetórias de Reconhecimento e Incentivo à
+Ementa: “Institui o PROGRAMA TRILHAR Trajetórias de Reconhecimento e Incentivo à
 Excelência na Educação Municipal, no âmbito do
-Município de Belo Jardim, e dá outras providências‖.
+Município de Belo Jardim, e dá outras providências”.
 O PREFEITO DO MUNICÍPIO DE BELO JARDIM, no uso das
 atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 
@@ -40,19 +40,19 @@ atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei. CAPÍTULO
 I DO CONSELHO MUNICIPAL DE JUVENTUDE - COMJUVE
 Art. 1º O parágrafo único do art. 1º da Lei Municipal nº 3.704/2025
-passa a vigorar com a seguinte redação: ―Parágrafo único. O Conselho
+passa a vigorar com a seguinte redação: “Parágrafo único. O Conselho
 Municipal de Juventude – COMJUVE ficará vinculado à Secretaria
 responsável pelas políticas públicas de juventude em âmbito
-municipal.‖ Art. 2º O art. 10 da Lei Municipal nº 3.704/2025 passa a
-vigorar com a seguinte redação: ―Art. 10. A Diretoria Executiva será
+municipal.” Art. 2º O art. 10 da Lei Municipal nº 3.704/2025 passa a
+vigorar com a seguinte redação: “Art. 10. A Diretoria Executiva será
 composta por: Presidente(a), VicePresidente(a), 1º Secretário(a), 2º
 Secretário(a) e Tesoureiro(a) eleitos pelos membros titulares do
 Conselho para exercer respectivo mandato de 02 (dois) anos,
 impossibilitadas reconduções subsequentes para as respectivas
-funções.‖ Art. 3º O art. 11 da Lei Municipal nº 3.704/2025 passa a
+funções.” Art. 3º O art. 11 da Lei Municipal nº 3.704/2025 passa a
 vigorar com a seguinte redação: Av. Deputado José Mendonça
 Bezerra, n° 220 - Centro de Belo Jardim – PE CEP: 55150-005 Email:
-ouvidoria@belojardim.pe.gov.br Site:www.belojardim.pe.gov.br ―Art.
+ouvidoria@belojardim.pe.gov.br Site:www.belojardim.pe.gov.br “Art.
 11. Compete à Diretoria Executiva do Conselho Municipal de
 Juventude – COMJUVE coordenar as atividades do Conselho,
 organizar o funcionamento administrativo e assegurar a execução das
@@ -95,7 +95,7 @@ financeira do COMJUVE; V – exercer outras atribuições relacionadas
 artigo poderão ser ampliadas ou complementadas por deliberação do
 Plenário do Conselho Municipal de Juventude – COMJUVE,
 mediante inclusão no Regimento Interno, conforme as necessidades
-administrativas e operacionais do órgão.‖
+administrativas e operacionais do órgão.”
 Art. 4º Esta Lei entra em vigor na data de sua publicação.
 Belo Jardim (PE), 25 de junho de 2026.
 

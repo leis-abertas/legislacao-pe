@@ -62,8 +62,8 @@ admitidas em direito.
 sem garantia da União, para garantia do principal e encargos da
 operação de crédito, fica o Poder Executivo autorizado a ceder ou
 vincular em garantia da operação de crédito de que trata esta Lei, em
-caráter irrevogável e irretratável, a modo "pro solvendo‖, as receitas a
-que se referem o artigo 159, inciso I, alíneas "b‖, "d‖, "e‖ e "f‖, da
+caráter irrevogável e irretratável, a modo "pro solvendo”, as receitas a
+que se referem o artigo 159, inciso I, alíneas "b”, "d”, "e” e "f”, da
 Constituição Federal, nos termos da ressalva apresentada pelo art.
 167, inciso IV, da Constituição Federal ou outros recursos que, com
 idêntica finalidade, venham a substituí-los bem como outras garantias

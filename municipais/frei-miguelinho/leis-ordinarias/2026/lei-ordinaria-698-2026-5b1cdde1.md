@@ -166,7 +166,7 @@ DECLARAÇÃO
 Declaro, sob as penas da lei, que os recursos foram aplicados
 exclusivamente nas finalidades previstas no Art. 1º da referida Lei,
 inexistindo gastos com propaganda eleitoral ou de terceiros.
-Frei Miguelinho/PE, _______ de _____________ de _______‖
+Frei Miguelinho/PE, _______ de _____________ de _______”
 _________________________
 REQUERENTE
 

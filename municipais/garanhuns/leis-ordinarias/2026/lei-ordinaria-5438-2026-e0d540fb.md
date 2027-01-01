@@ -18,19 +18,19 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.438/2026
 Autoria: Mesa Diretora do Poder Legislativo Municipal
-EMENTA:Acrescenta cargos ao Art. 22, na Tabela existente no Anexo ―III‖ da Lei Municipal Nº 4.668, de 12 de agosto de 2020, e
+EMENTA:Acrescenta cargos ao Art. 22, na Tabela existente no Anexo “III” da Lei Municipal Nº 4.668, de 12 de agosto de 2020, e
 dá outras providências.
 O PREFEITO MUNICIPAL DE GARANHUNS, Estado de Pernambuco, no uso das atribuições legais, faço saber que a Câmara dos Vereadores
 aprovou e eu sanciono a seguinte Lei:
-Art.1ºFicam criados e acrescentados cargos a Tabela existente no Anexo ―III‖, do Artigo 22, da Lei Municipal N°4.668, de 12 de agosto de 2020, de
+Art.1ºFicam criados e acrescentados cargos a Tabela existente no Anexo “III”, do Artigo 22, da Lei Municipal N°4.668, de 12 de agosto de 2020, de
 livre nomeação e exoneração do Chefe do Poder Legislativo Municipal, e dá outras providências, que discrimina os Cargos Comissionados do Poder
 Legislativo, passando a mesma a vigorar, com uma nova redação, conforme especificada no Anexo I, desta Lei, inclusive o seu quantitativo.
-Parágrafo único. As atribuições dos Cargos de ―Chefe de Gab. Leg. da Presidência‖, ―Chefe de Gab. Leg. da Vice-Presidência‖, ―Chefe de Gab.
-Leg. da 1ª Secretaria‖, ―Chefe de Gab. Leg. da 2ª Secretaria‖, e de ―Assessor Especial de Comissão Permanente‖ estão especifi cadas no Anexo II,
+Parágrafo único. As atribuições dos Cargos de “Chefe de Gab. Leg. da Presidência”, “Chefe de Gab. Leg. da Vice-Presidência”, “Chefe de Gab.
+Leg. da 1ª Secretaria”, “Chefe de Gab. Leg. da 2ª Secretaria”, e de “Assessor Especial de Comissão Permanente” estão especifi cadas no Anexo II,
 desta Lei.
-Art.2ºFica acrescentado um Anexo ―VI – Atribuições dos Cargos Comissionados do Poder Legislativo‖, à Lei Municipal N°3.915 de 19 de junho de
+Art.2ºFica acrescentado um Anexo “VI – Atribuições dos Cargos Comissionados do Poder Legislativo”, à Lei Municipal N°3.915 de 19 de junho de
 2013, e dá outras providências.
-Parágrafo único.O Anexo ―VI‖ citado no caput desse artigo, está discriminado no anexo III desta Lei.
+Parágrafo único.O Anexo “VI” citado no caput desse artigo, está discriminado no anexo III desta Lei.
 Art. 3º Fica instituído o regime de trabalho remoto, que será regulamentado em norma específica, podendo as atividades e funções dos servidores
 serem exercidas em ambientes externos, através das modalidades de teletrabalho ou de home-office.
 Art. 4º Os cargos dos Níveis CC8 e CC9, do Anexo III da Lei Municipal nº 4.668/2020, passam a ser Nível CC7, conforme especificado no Anexo I,

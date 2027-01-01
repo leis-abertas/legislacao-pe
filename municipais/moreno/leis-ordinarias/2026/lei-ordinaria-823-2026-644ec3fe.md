@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI Nº 823 DE 08 DE JANEIRO DE 2026
 AUTORIZA A INSTITUIR O PROGRAMA "VER
-BEM PARA APRENDER'‟ NO MUNICÍPIO DE
+BEM PARA APRENDER'’ NO MUNICÍPIO DE
 MORENO, QUE GARANTE EXAMES ANUAIS
 DE ACUIDADE VISUAL E A DOAÇÃO
 GRATUITA DE ÓCULOS AOS ESTUDANTES DA
@@ -29,7 +29,7 @@ Pernambuco, no uso de suas atribuições legais, faço saber que a
 Câmara Municipal de Vereadores aprovou e eu sanciono a seguinte
 Lei:
 Art. 1º Fica autorizado instituir no âmbito do Município de Moreno, o
-Programa „‟Ver Bem para Aprender‟‟, que assegura:
+Programa ‘’Ver Bem para Aprender’’, que assegura:
 I – A realização anual de exames de acuidade visual em todos os
 estudantes matriculados na rede pública municipal de ensino;
 II – A doação gratuita de óculos aos estudantes que apresentarem

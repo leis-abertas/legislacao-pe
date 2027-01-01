@@ -504,7 +504,7 @@ municipais;
 Eixo 4 – Saúde Integral e Bem-Estar
 A saúde terá foco no acesso e qualidade, com informatização das
 unidades, distribuição de medicamentos e programas como
-―Medicação em Casa‖ e ―Farma Móvel‖. Estão previstas
+“Medicação em Casa” e “Farma Móvel”. Estão previstas
 
 www.diariomunicipal.com.br/amupe
 
@@ -609,7 +609,7 @@ municipal e intermunicipais;
 19.Garantia da oferta de fardamento e Kit Escolar aos estudantes da
 rede municipal;
 20.Investir na reforma, manutenção e revitalização da estrutura física
-e equipamentos das escolas e CMEI‘s;
+e equipamentos das escolas e CMEI’s;
 21.Assegurar a disponibilidade de materiais didáticos, equipamentos
 de laboratórios e recursos tecnológicos básicos em todas as escolas;
 22.Ampliar a oferta do transporte escolar na rede municipal de ensino;
@@ -618,7 +618,7 @@ competições acadêmicas e projetos extracurriculares como as
 olimpíadas;
 24.Estimular a participação e fortalecer a parceria família, escola e
 comunidade;
-25.Ampliação de vagas nas creches e CMEI‘s com a requalificação e
+25.Ampliação de vagas nas creches e CMEI’s com a requalificação e
 construção de mais unidades de ensino;
 26.Ampliação da oferta de equipamentos tecnológicos e de internet de
 alta velocidade nas escolas;

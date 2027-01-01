@@ -105,7 +105,7 @@ normas de segurança, acessibilidade e mobilidade urbana.
 §3º O descumprimento deste artigo sujeitará o infrator às penalidades
 administrativas previstas em regulamento, sem prejuízo das medidas
 de remoção imediata da estrutura irregular.
-Art. 10. Fica instituído o Programa Municipal ―Calçadas Seguras‖,
+Art. 10. Fica instituído o Programa Municipal “Calçadas Seguras”,
 com o objetivo de promover a requalificação, padronização e
 ampliação da acessibilidade nas calçadas e passeios públicos do
 Município de Nazaré da Mata.
@@ -130,7 +130,7 @@ termos de compromisso, incentivos ou parcerias.
 § 3º O Poder Executivo poderá firmar convênios com órgãos
 estaduais, federais e instituições de ensino superior para elaboração de
 projetos e captação de recursos destinados à execução do Programa.
-§ 4º As metas e cronogramas do Programa ―Calçadas Seguras‖ serão
+§ 4º As metas e cronogramas do Programa “Calçadas Seguras” serão
 definidos em decreto regulamentador no prazo de até 120 (cento e
 vinte) dias após a publicação desta Lei.
 CAPÍTULO III – TRANSPORTE PÚBLICO COLETIVO,

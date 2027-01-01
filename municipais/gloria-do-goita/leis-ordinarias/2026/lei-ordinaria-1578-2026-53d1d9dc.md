@@ -23,7 +23,7 @@ www.diariomunicipal.com.br/amupe
 102
 
 Pernambuco , 04 de Setembro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
-EMENTA: ―Mantém denominação de logradouro
+EMENTA: “Mantém denominação de logradouro
 público que específica e dá outras providências.”
 
 PREFEITURA MUNICIPAL DE GLÓRIA DO GOITÁ GABINETE DO PREFEITO
@@ -56,7 +56,7 @@ O PREFEITO DO MUNICÍPIO DE GLÓRIA DO GOITÁ, no uso
 de suas atribuições legais, faço saber que a Câmara de Vereadores de
 Glória do Goitá/PE aprovou e eu sanciono a seguinte Lei:
 Art. 1° - Fica instituído e inserido no Anexo Único da Lei Municipal
-nº1.424, de 09 de novembro de 2023, o ―Dia do Bacamarteiro‖, a ser
+nº1.424, de 09 de novembro de 2023, o “Dia do Bacamarteiro”, a ser
 comemorado, anualmente, no segundo domingo do mês de julho,
 passando a integrar o Calendário Oficial de Eventos do Município.
 Art. 2º - A data tem por finalidade:

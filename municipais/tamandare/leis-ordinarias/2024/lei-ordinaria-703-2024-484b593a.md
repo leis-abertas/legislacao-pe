@@ -43,7 +43,7 @@ seguinte redação :
 dos lotes, mediante desmembramento, sem ônus para as famílias bene
 ficiadas."
 ART. 3° - Revoga-se o artigo 6° da lei Municipal Nº 596/2021
-―Art. 6°. – REVOGADO‖
+“Art. 6°. – REVOGADO”
 
 "Art. 13...
 ART. 4° - Esta Lei entra em vigor na data de sua publicação
@@ -51,8 +51,8 @@ IV- Criação de comissões Temáticas, formadas por no mínimo 3
 representantes, sendo um deles o presidente da respectiva Câmara;
 Art. 5° - Altera o artigo 14 da lei n° 582/2021, que passa a ter a
 seguinte redação:
-―art. 14°- as entidades da sociedade civil organizada deverão estar
-como o CNPJ ativo e diretoria vigente de acordo como estatuto‖
+“art. 14°- as entidades da sociedade civil organizada deverão estar
+como o CNPJ ativo e diretoria vigente de acordo como estatuto”
 
 Coesão sanada tardialmente.
 Tamandaré/PE, 02 de dezembro de 2024.

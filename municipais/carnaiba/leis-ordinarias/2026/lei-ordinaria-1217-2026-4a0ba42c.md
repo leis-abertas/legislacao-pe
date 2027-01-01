@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 1.217/2026
 EMENTA: Denomina o Posto Âncora de Saúde do
-Sítio Leitão, de ―Posto José Ferreira Monteiro‖.
+Sítio Leitão, de “Posto José Ferreira Monteiro”.
 O Prefeito do Município de Carnaíba, WAMBERG ANTÔNIO
 GOMES AMARAL, Estado de Pernambuco, no uso de suas
 atribuições que lhes são conferidas por Lei Orgânica Municipal, faz

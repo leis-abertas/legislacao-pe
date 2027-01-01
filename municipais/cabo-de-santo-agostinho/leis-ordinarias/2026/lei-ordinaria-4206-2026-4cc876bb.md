@@ -62,8 +62,8 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 O Prefeito do Município do Cabo de Santo Agostinho,
 Faço saber que a Câmara Municipal aprova e eu sanciono a
 seguinte Lei:
-Art. 1º Institui o ―Dia de Prevenção ao Suicídio de Adolescentes
-através da Prática de Esportes‖, no município do Cabo de Santo
+Art. 1º Institui o “Dia de Prevenção ao Suicídio de Adolescentes
+através da Prática de Esportes”, no município do Cabo de Santo
 Agostinho, a ser celebrado anualmente no dia 10 de setembro.
 Art. 2º Esta Lei tem como objetivos:
 I – a proteção ao bem-estar psicossocial de adolescentes, assegurada a
@@ -84,8 +84,8 @@ LUIZ CABRAL DE OLIVEIRA FILHO
 Chancelas:
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
-―Lei decorrente do Projeto de Lei nº 007/2026, de autoria do Vereador
+“Lei decorrente do Projeto de Lei nº 007/2026, de autoria do Vereador
 Robson Fabelício de Oliveira (Robinho Jogador), do Município Cabo
-de Santo Agostinho‖.
+de Santo Agostinho”.
 Publicado por:
 Ester Martins da Silva

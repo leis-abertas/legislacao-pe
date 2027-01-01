@@ -70,13 +70,13 @@ Secretário Municipal de Assuntos Jurídicos (SMAJ)
 FLAVIO BRUNO DE ALMEIDA SILVA
 Secretário Municipal de Assuntos Jurídicos (SMAJ)
 
-―Lei decorrente do Projeto de Lei nº 203/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 203/2025, de autoria do vereador
 Ricardo Carneiro da Silva (Ricardinho), do Município Cabo de Santo
-Agostinho‖.
+Agostinho”.
 
-―Lei decorrente do Projeto de Lei nº 205/2025, de autoria do vereador
+“Lei decorrente do Projeto de Lei nº 205/2025, de autoria do vereador
 Ricardo Carneiro da Silva (Ricardinho), do Município Cabo de Santo
-Agostinho‖.
+Agostinho”.
 
 Publicado por:
 Ester Martins da Silva

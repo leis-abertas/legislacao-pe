@@ -1193,7 +1193,7 @@ familiar, e trabalhador rural, condições de trabalho e de mercado para
 os produtos, rentabilidade dos empreendimentos e a melhoria do
 padrão de vida da família;
 XI - coordenar programas de desenvolvimento sustentável de bacias
-hidrográficas, e empenhar-se na proteção dos mananciais d‘água;
+hidrográficas, e empenhar-se na proteção dos mananciais d’água;
 XII - promover a política de fomento à economia solidária e ao
 empreendedor, em âmbito rural, nos termos da legislação específica;
 XIII - o processamento de todos os atos referentes à ordenação de

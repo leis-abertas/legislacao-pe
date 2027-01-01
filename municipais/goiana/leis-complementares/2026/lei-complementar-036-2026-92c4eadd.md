@@ -22,8 +22,8 @@ incidência anual, o lançamento e a validade do alvará de funcionamento da Tax
 Funcionamento, e dá outras providências.
 No uso das minhas atribuições legais, e ainda amparado na Lei Orgânica do Município, FAÇO SABER que a Câmara Municipal de Vereadores
 aprovou e sanciono a seguinte lei:
-Art. 1º Os arts. 235 e 236, da Lei Complementar nº 028/2023, que ―Dispõe sobre o Código Tributário do Município de Goiana/PE, revoga a Lei
-Municipal 1.973/2005, que o instituiu, e todas as suas alterações posteriores, e dá outras providências‖, passam a vigorar com a seguinte redação:
+Art. 1º Os arts. 235 e 236, da Lei Complementar nº 028/2023, que “Dispõe sobre o Código Tributário do Município de Goiana/PE, revoga a Lei
+Municipal 1.973/2005, que o instituiu, e todas as suas alterações posteriores, e dá outras providências”, passam a vigorar com a seguinte redação:
 Art. 235. A Taxa de Fiscalização de Localização, de Instalação e de Funcionamento é devida, anualmente, em razão do exercício regular do
 poder de polícia administrativa, sendo devida, integralmente, em cada exercício financeiro, independentemente da data de início das
 atividades, da ocorrência de alterações cadastrais ou da cessação da atividade no curso do exercício financeiro.

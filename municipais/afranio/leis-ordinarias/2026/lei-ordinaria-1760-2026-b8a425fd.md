@@ -29,7 +29,7 @@ CAPÍTULO I
 DAS DISPOSIÇÕES PRELIMINARES
 Art. 1º Esta Lei institui o Programa de Incentivo à Regularização
 Fiscal com a Fazenda Pública do Município de Agrestina,
-denominado ―REFIS Agrestina 2026‖, e dá outras providências.
+denominado “REFIS Agrestina 2026”, e dá outras providências.
 CAPÍTULO II
 DO PROGRAMA DE INCENTIVO À REGULARIZAÇÃO
 FISCAL COM A FAZENDA PÚBLICA DO MUNICÍPIO DE

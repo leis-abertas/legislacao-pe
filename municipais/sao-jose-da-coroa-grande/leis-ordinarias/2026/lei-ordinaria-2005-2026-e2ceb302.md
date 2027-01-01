@@ -103,7 +103,7 @@ Secretário Municipal de Esportes – Símbolo CC-1;
 II — Diretoria de Esportes;
 Diretor de Esportes – Símbolo CC-3
 III — Coordenação de Eventos Esportivos.
-Coordenador de Eventos Esportivos – Símbolo CC-4.‖
+Coordenador de Eventos Esportivos – Símbolo CC-4.”
 Art. 4º O art. 4º da Lei Municipal nº 1.047, de 2023, passa a vigorar
 com a seguinte redação:
 "Art. 4º Compete à Secretaria Municipal de Cultura e Juventude:
@@ -201,7 +201,7 @@ documento equivalente capaz de comprovar indubitavelmente a
 hipossuficiência financeira.
 § 5º Aplica-se, no que couber, o disposto na Lei Federal nº 8.906, de 4
 de julho de 1994 (Estatuto da Advocacia e da OAB), ao exercício
-profissional dos advogados lotados na ―Secretaria de Assistência
+profissional dos advogados lotados na “Secretaria de Assistência
 Jurídica Municipal."
 Art. 8º Fica o Chefe do Poder Executivo Municipal autorizado a:
 I — abrir créditos adicionais suplementares para atender às despesas
@@ -210,10 +210,10 @@ Municipal e da Secretaria Municipal de Esportes;
 Art. 9º Fica alterado o ANEXO III da Lei Municipal n.º 1.001/2021 de
 27 de dezembro de 2021 acrescido dos cargos de Provimento em
 Comissão e Funções Gratificadas criadas por esta lei.
-Art. 10º Fica revogada a alínea ―e‖, do art. 2º, §1º da Lei n.º
+Art. 10º Fica revogada a alínea “e”, do art. 2º, §1º da Lei n.º
 1.000/2001, de 27 de dezembro de 2021, excluindo-se do ANEXO III
-―DISTRIBUIÇÃO DOS CARGOS E FUNÇÕES GRATIFICADAS‖
-o cargo de ―Diretor de Departamento da Assistência Judiciária‖.
+“DISTRIBUIÇÃO DOS CARGOS E FUNÇÕES GRATIFICADAS”
+o cargo de “Diretor de Departamento da Assistência Judiciária”.
 
 II — realizar o atendimento, a triagem e o encaminhamento das
 demandas de assistência judiciária;

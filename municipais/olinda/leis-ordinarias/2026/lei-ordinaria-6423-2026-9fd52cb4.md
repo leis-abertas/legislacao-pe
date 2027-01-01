@@ -41,7 +41,7 @@ as orquestras, conjuntos de frevo, bandas, agremiações em geral,
 músicos e demais profissionais da música contratados pelo Município
 de Olinda para apresentações exclusivamente no período carnavalesco
 deverão apresentar os documentos exigidos na legislação específica e
-no respectivo instrumento contratual.‖
+no respectivo instrumento contratual.”
 Art. 2º. Esta Lei entrará em vigor na data de sua publicação.
 Palácio dos Governadores, Gabinete do Prefeito, Olinda 09 de
 março de 2026.

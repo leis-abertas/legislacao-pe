@@ -61,7 +61,7 @@ congêneres celebrados com a União ou com o Estado de Pernambuco
 submeter-se-á às normas legais, regulamentares e procedimentais
 estabelecidas pelo respectivo ente concedente.
 § 2º A execução dos planos de trabalho referentes às transferências
-especiais recebidas, comumente denominadas ―emendas PIX‖,
+especiais recebidas, comumente denominadas “emendas PIX”,
 observará as diretrizes, exigências e regulamentações editadas pelos
 entes responsáveis pelo repasse dos recursos.
 CAPÍTULO II

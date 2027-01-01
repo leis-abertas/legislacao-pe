@@ -22,7 +22,7 @@ de Previdência Social dos Servidores do Município
 de Goiana e fixa alíquota suplementar para o
 equacionamento do déficit atuarial, conforme
 avaliação atuarial anual e as determinações dos arts.
-13, 14, ―X‖, da Lei Municipal nº 2.514/2022.
+13, 14, “X”, da Lei Municipal nº 2.514/2022.
 No uso das minhas atribuições legais, e ainda amparado na Lei
 Orgânica do Município, FAÇO SABER que a Câmara Municipal de
 Vereadores aprovou e sanciono a seguinte lei:
@@ -30,7 +30,7 @@ Art. 1º Fica alterada a redação do § 2º do artigo 15, da Lei 2.514, de
 16 de março de 2022, o qual passa a vigorar com a seguinte redação:
 
 Parágrafo Único. Exclusivamente, durante o período de vigência e
-manutenção dos programas previstos nos incisos ―I‖ e ―II‖ deste
+manutenção dos programas previstos nos incisos “I” e “II” deste
 artigo, a contribuição previdenciária prevista no inciso I, do art. 14, da
 Lei 2514/2022, de responsabilidade do ente relativa ao custo normal
 dos benefícios previdenciários e ao custeio das despesas correntes e de

@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 # LEI Nº 634/2025
 
 LEI Nº 634/2025
-EMENTA: ―PRORROGA A VIGÊNCIA DO
+EMENTA: “PRORROGA A VIGÊNCIA DO
 PLANO MUNICIPAL DE EDUCAÇÃO (PME)
 APROVADO PELA LEI MUNICIPAL Nº 406/2015,
 DE 29 DE MAIO DE 2015, E DÁ OUTRAS
-PROVIDÊNCIAS‖.
+PROVIDÊNCIAS”.
 O PREFEITO CONSTITUCIONAL DO MUNICÍPIO DE
 LAGOA DO CARRO NO ESTADO DE PERNAMBUCO, no uso
 de suas atribuições que lhes são conferidas pela Constituição Federal e
@@ -40,9 +40,9 @@ Lagoa do Carro /PE, 11 de novembro de 2025.
 JOSÉ LUIZ ALVES DE AMORIM
 Prefeito Municipal
 
-Ementa: ―Autoriza o Poder Executivo Municipal a
+Ementa: “Autoriza o Poder Executivo Municipal a
 transformar o Cargo de Auxiliar de Enfermagem em
-Técnico em Enfermagem e dá outras providências‖.
+Técnico em Enfermagem e dá outras providências”.
 O PREFEITO CONSTITUCIONAL DO MUNICÍPIO DE
 LAGOA DO CARRO NO ESTADO DE PERNAMBUCO, no uso
 de suas atribuições legais, submete à apreciação da Câmara de

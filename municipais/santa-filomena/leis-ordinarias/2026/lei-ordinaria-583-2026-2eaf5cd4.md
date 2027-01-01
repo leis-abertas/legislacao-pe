@@ -159,7 +159,7 @@ Vigia
 05
 
 Ensino Fundamental I +
-CNH Categoria ―D‖ +
+CNH Categoria “D” +
 Curso de Transporte Escolar
 Ensino Fundamental I
 Ensino Fundamental I
@@ -200,7 +200,7 @@ Ensino Fundamental I
 40 Hs/S
 Ensino Fundamental I
 40 Hs/S
-Ensino Fundamental I + CNH Cat. ―B‖
+Ensino Fundamental I + CNH Cat. “B”
 40 Hs/S
 Ensino Superior em Fisioterapia + Inscrição no
 30 Hs/S
@@ -210,7 +210,7 @@ Ensino Superior (Terapia Ocupacional) + Inscrição no
 Conselho de Classe
 Ensino Fundamental I +
 40 Hs/S
-CNH Categoria ―D‖ +
+CNH Categoria “D” +
 
 www.diariomunicipal.com.br/amupe
 

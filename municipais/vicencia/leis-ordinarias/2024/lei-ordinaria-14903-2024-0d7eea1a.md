@@ -351,7 +351,7 @@ www.diariomunicipal.com.br/amupe
 ANO XVII | Nº 4169
 
 As pessoas abaixo listadas, integrantes do grupo artístico [NOME DO GRUPO OU COLETIVO], elegem a pessoa indicada no campo
-―REPRESENTANTE‖ como único representante neste edital, conferindo-lhe poderes para cumprir todos os procedimentos exigidos nas etapas do
+“REPRESENTANTE” como único representante neste edital, conferindo-lhe poderes para cumprir todos os procedimentos exigidos nas etapas do
 edital, inclusive assinatura do Termo de Execução Cultura, troca de comunicações, podendo assumir compromissos, obrigações, receber pagamentos
 e dar quitação, renunciar direitos e qualquer outro ato relacionado ao referido edital.
 Os declarantes informam que não incorrem em quaisquer das vedações do item de participação previstas no edital.
@@ -398,10 +398,10 @@ Na falta de documentos para comprovação de residência em meu próprio nome, D
 domiciliado (a) no endereço:____ _____.
 Declaro ainda, estar ciente de que a falsidade da presente declaração pode implicar na sanção penal prevista no Art. 299 do Código Penal, conforme
 transcrição abaixo:
-―Art. 299 - Omitir, em documento público ou particular, declaração que nele devia constar, ou nele inserir ou fazer inserir Declaração falsa ou
+“Art. 299 - Omitir, em documento público ou particular, declaração que nele devia constar, ou nele inserir ou fazer inserir Declaração falsa ou
 diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.
 Pena: reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, de quinhentos mil réis a cinco contos
-de réis, se o documento é particular. ‖
+de réis, se o documento é particular. ”
 Obs.: Juntamente a esta declaração é obrigatório o envio de um comprovante de residência no mesmo endereço citado acima em nome de terceiro.
 Local _________, de ______ de _____.
 ________

@@ -303,7 +303,7 @@ acessórias e/ou de subsídio cruzado intrassetorial previamente
 modelado, devendo constar do edital e do contrato a forma de
 compensação econômico-financeira, quando couber.
 § 3º. As obrigações sociais previstas neste artigo serão consideradas
-no cálculo tarifário e nos mecanismos de reequilíbrio econômicofinanceiro.‖
+no cálculo tarifário e nos mecanismos de reequilíbrio econômicofinanceiro.”
 CAPÍTULO
 DA FISCALIZAÇÃO, INFRAÇÕES E SANÇÕES
 Art. 21. A fiscalização caberá aos órgãos municipais competentes, à

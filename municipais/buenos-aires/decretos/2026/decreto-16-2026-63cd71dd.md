@@ -102,7 +102,7 @@ azimute de 41°1'42" por uma distância de 9,42m até o vértice P-12, de
 coordenadas N 9.142.056,51m e E 237.223,27m; deste segue, com
 azimute 35°19'26" por uma distância de 28,29m até o vértice P-01,
 ponto inicial da descrição deste perímetro dá outras providências, nos
-termos do art.5º, alínea ―m‖ do Decreto-lei nº 3.365, de 21 de junho
+termos do art.5º, alínea “m” do Decreto-lei nº 3.365, de 21 de junho
 de 1941.
 
 as providências para o depósito judicial do valor da avaliação do bem
@@ -143,7 +143,7 @@ azimute de 41°1'42" por uma distância de 9,42m até o vértice P-12, de
 coordenadas N 9.142.056,51m e E 237.223,27m; deste segue, com
 azimute 35°19'26" por uma distância de 28,29m até o vértice P-01,
 ponto inicial da descrição deste perímetro dá outras providências, nos
-termos do art.5º, alínea ―m‖ do Decreto-lei nº 3.365, de 21 de junho
+termos do art.5º, alínea “m” do Decreto-lei nº 3.365, de 21 de junho
 de 1941.
 
 ART.9º- O presente decreto entra em vigor na data de sua publicação.

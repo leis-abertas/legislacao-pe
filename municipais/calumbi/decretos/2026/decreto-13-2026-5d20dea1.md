@@ -143,7 +143,7 @@ estava marcado para o dia 23/04/2026, Local: Site
 https://bnccompras.com/ Limite para acolhimento: 08/05/2026 às
 07:00h. Início da sessão de disputa: 11/05/2026 às 13:00h.
 COMUNICA aos interessados que está SUSPENSA a presente
-licitação ―SINE DIE‖ para revisão das especificações técnicas
+licitação “SINE DIE” para revisão das especificações técnicas
 essenciais, visando a aquisição do objeto do Edital em referência, o
 qual poderá ter seus anexos ou termo de referência atualizado e que
 poderá repercutir na alteração dos valores totais estimados. Mais

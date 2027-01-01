@@ -186,7 +186,7 @@ CAPÍTULO VI
 DA ADEQUAÇÃO DA LEI MUNICIPAL Nº 245/2005
 Art. 12. Fica acrescido à Lei Municipal nº 245, de 16 de dezembro de
 2005, o art. 82-A, com a seguinte redação:
-―Art. 82-A. Excepcionalmente, os débitos previdenciários do
+“Art. 82-A. Excepcionalmente, os débitos previdenciários do
 Município e Câmara Municipal perante o Regime Próprio de
 Previdência Social – RPPS/FUNPREVI abrangidos pela Emenda
 Constitucional nº 136, de 2025, poderão ser objeto de parcelamento
@@ -208,7 +208,7 @@ recolhimento regular das contribuições previdenciárias correntes nem
 o dever de manutenção do equilíbrio financeiro e atuarial do RPPS.
 § 4º A eficácia do parcelamento ficará condicionada à validação,
 homologação e operacionalização pelos sistemas oficiais do
-Ministério da Previdência Social.‖
+Ministério da Previdência Social.”
 Art. 13. As disposições do art. 82-A da Lei Municipal nº 245/2005
 possuem
 natureza

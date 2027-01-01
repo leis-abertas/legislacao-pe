@@ -72,7 +72,7 @@ Prefeito
 PREFEITURA MUNICIPAL DE GRANITO-PE
 Matéria publicada no mural de avisos da sede da Prefeitura Municipal
 de Granito (PE), no dia 01/06/2026, atendendo as disposições do Art.
-97, I, ―b‖ da CE/PE.
+97, I, “b” da CE/PE.
 Dou fé,
 Publicado por:
 Mikaelly Ramos Barros

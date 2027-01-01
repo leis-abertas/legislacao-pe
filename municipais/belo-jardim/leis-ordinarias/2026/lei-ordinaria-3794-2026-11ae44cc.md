@@ -30,7 +30,7 @@ O PREFEITO DO MUNICÍPIO DE BELO JARDIM, no uso das
 atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei. Art. 1º - O
 artigo 3º, inciso I da Lei Municipal nº 3.764 de 30 de dezembro de
-2025, passam a vigora com a seguintes alterações: ―Art. 3º Os
+2025, passam a vigora com a seguintes alterações: “Art. 3º Os
 incentivos fiscais de que trata esta Lei serão concedidos aos
 loteamentos que estejam nas condições descritas no caput dos art. 2º
 ou 3º, observados os seguintes critérios: I – remissão parcial de
@@ -47,7 +47,7 @@ posteamento em pleno funcionamento; c) pavimentação (asfáltica ou
 em blocos intertravados/paralelepípedos) conforme normas técnicas;
 d) sistema completo de drenagem de águas pluviais; e) rede de
 abastecimento de água e esgotamento sanitário interligada à rede
-pública.‖ Art. 2º - Esta Lei entra em vigor na data da sua publicação,
+pública.” Art. 2º - Esta Lei entra em vigor na data da sua publicação,
 revogando as disposições em contrario. Belo Jardim (PE), 09 de abril
 de 2026.
 GILVANDRO ESTRELA DE OLIVEIRA

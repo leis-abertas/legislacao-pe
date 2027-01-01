@@ -46,11 +46,11 @@ observada a legislação vigente, em especial as disposições da Lei
 Complementar nº 101, de 04 de maio de 2000.
 Art. 2º - Fica o Poder Executivo autorizado a vincular, como
 contragarantia à garantia da União, à operação de crédito de que trata
-esta lei, em caráter irrevogável e irretratável, a modo ―pro solvendo‖,
+esta lei, em caráter irrevogável e irretratável, a modo “pro solvendo”,
 as receitas discriminadas no § 4º do art. 167 da Constituição Federal,
 no que couber, bem como outras garantias admitidas em direito.
 
-Art. 2º Fica conferido à ―Dona Margarida‖, in memoriam, o título de
+Art. 2º Fica conferido à “Dona Margarida”, in memoriam, o título de
 Mestra Perpétua da Culinária de Itaíba, como forma de
 reconhecimento público ao seu legado cultural.
 Art. 3º O Poder Executivo Municipal adotará as providências

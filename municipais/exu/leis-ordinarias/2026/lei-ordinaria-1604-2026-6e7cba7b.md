@@ -31,8 +31,8 @@ PROMULGO a seguinte lei:
 Art. 1º - Fica declarada de Utilidade Pública Municipal, para os fins e
 nos termos da Lei Municipal nº 1.556/2025, a entidade civil sem fins
 lucrativos ASSOCIACAO SOCIOCULTURAL E TURISTICA DE
-EXU, o ―CENTRO SOCIOCULTURAL MESTRE LUIZINHO DOS
-COUROS‖, inscrita no CNPJ sob o nº 57.530.390/0001-29, com sede
+EXU, o “CENTRO SOCIOCULTURAL MESTRE LUIZINHO DOS
+COUROS”, inscrita no CNPJ sob o nº 57.530.390/0001-29, com sede
 na Fazenda Batentes, S/N, Zona Rural, Exu/PE, CEP 56.230-000.
 Art. 2º A declaração de utilidade pública de que trata esta Lei não
 implica concessão automática de isenção fiscal, nem dispensa a

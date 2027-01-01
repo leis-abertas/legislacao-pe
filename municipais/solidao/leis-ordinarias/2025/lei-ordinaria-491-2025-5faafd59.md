@@ -23,7 +23,7 @@ PREFEITO
 LEI MUNICIPAL Nº. 492/2025.
 
 EMENTA: Dispõe sobre a criação do Projeto
-―Árvore da Família‖ no município de Solidão/PE, e
+“Árvore da Família” no município de Solidão/PE, e
 dá outras providências.
 
 EMENTA: Institui a Política Municipal de Apoio e
@@ -44,7 +44,7 @@ Câmara Municipal dos Vereadores APROVOU, e ele SANCIONA a
 seguinte Lei:
 
 Art. 1º - Fica criado, no âmbito do Município de Solidão, o Projeto
-―Árvore da Família‖, com o objetivo de promover a conscientização
+“Árvore da Família”, com o objetivo de promover a conscientização
 ambiental, o incentivo à arborização urbana e o envolvimento
 comunitário no cuidado com o meio ambiente.
 
@@ -55,7 +55,7 @@ de Prestação Continuada (BPC), visando à promoção de sua
 autonomia, capacitação profissional e à geração de renda, em
 harmonia com as normativas federais que regem o referido benefício.
 
-Art. 2º - O Projeto ―Árvore da Família‖ consistirá na adoção
+Art. 2º - O Projeto “Árvore da Família” consistirá na adoção
 voluntária de mudas de árvores por famílias, estudantes e instituições
 locais, para plantio e cuidado contínuo em espaços públicos definidos.
 Art. 3º - São objetivos do Projeto:

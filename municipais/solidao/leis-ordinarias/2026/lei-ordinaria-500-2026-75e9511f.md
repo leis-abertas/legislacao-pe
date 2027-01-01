@@ -34,13 +34,13 @@ em todas as estradas vicinais do território do Município, inclusive nas
 estradas de acesso aos Distritos de Pelo Sinal e São Francisco e até ao
 acesso ao Estado da Paraíba todas dentro do perímetro do Município
 de Solidão - Estado de Pernambuco.
-§ 1º - Considera-se ―animal de pequeno porte‖: os ovinos, caprinos,
+§ 1º - Considera-se “animal de pequeno porte”: os ovinos, caprinos,
 suínos e os que lhe sejam equivalentes em tamanho ou peso;
-§ 2º - Considera-se ―animal de médio porte‖: Jumentos e muares
+§ 2º - Considera-se “animal de médio porte”: Jumentos e muares
 (Mulas e Burros), que lhe sejam equivalentes em tamanho ou peso;
-§ 3º - Considera-se ―animal de grande porte‖: os equinos, bovinos, e
+§ 3º - Considera-se “animal de grande porte”: os equinos, bovinos, e
 os que lhe sejam equivalentes em tamanho ou peso;
-§ 4º - Considera-se ―estado de soltura‖:
+§ 4º - Considera-se “estado de soltura”:
 
 ANO XVII | Nº 4039
 

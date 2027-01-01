@@ -26,7 +26,7 @@ ESTADO DE PERNAMBUCO.
 O Prefeito do Município de Brejão, Estado de Pernambuco, no uso de
 suas atribuições legais, com fulcro no Art.10, inciso XVIII e Art. 65,
 inciso V, ambos da Lei Orgânica do Município e de acordo com o que
-lhe faculta o Art. 5º, alínea ―i‖ do Decreto-Lei Federal nº 3.365, de 21
+lhe faculta o Art. 5º, alínea “i” do Decreto-Lei Federal nº 3.365, de 21
 de junho de 1941, alterada pela Lei Federal nº 9.785, de 29 de janeiro
 de 1999,
 CONSIDERANDO, a necessidade de regularização da área onde está

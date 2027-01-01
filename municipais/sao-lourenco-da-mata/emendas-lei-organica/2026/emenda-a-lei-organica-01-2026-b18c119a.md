@@ -45,7 +45,7 @@ percentual será destinada a ações e serviços públicos de saúde, e as
 emendas de bancadas ao projeto de lei orçamentária serão aprovadas
 no limite de 1% (um por cento) da receita corrente líquida prevista no
 projeto encaminhado pelo Poder Executivo, sendo que a metade deste
-percentual será destinada a ações e serviços públicos de saúde.‖
+percentual será destinada a ações e serviços públicos de saúde.”
 Art. 2º O § 3º do art. 134-A da Lei Orgânica do Município de São
 Lourenço da Mata passa a vigorar com a seguinte redação:
 “Art. 134-A.
@@ -55,7 +55,7 @@ programações a que se refere o § 1º deste artigo em montante
 correspondente a 1,55% (um inteiro e cinquenta e cinco centésimos
 por cento) referente às emendas individuais e 1% (um por cento)
 referente às emendas de bancada, da receita corrente líquida realizada
-no exercício anterior.‖
+no exercício anterior.”
 Art. 3º O inciso III do § 5º do art. 134-A da Lei Orgânica do
 Município de São Lourenço da Mata passa a vigorar com a seguinte
 redação:
@@ -65,7 +65,7 @@ redação:
 (...)
 **III – até 30 de setembro, ou até 30 (trinta) dias após o prazo
 previsto no inciso II, o Poder Executivo encaminhará projeto de lei
-dispondo sobre o remanejamento da programação;‖
+dispondo sobre o remanejamento da programação;”
 Art. 4º Permanecem inalterados os demais dispositivos do art. 134-A
 da Lei Orgânica do Município de São Lourenço da Mata.
 Art. 5º Esta Emenda à Lei Orgânica entra em vigor na data de sua

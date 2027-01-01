@@ -512,7 +512,7 @@ IV – opinião sobre culpa ou inocência;
 V – diagnóstico psicológico não solicitado ou não tecnicamente
 cabível;
 VI – declaração de ausência de risco;
-VII – certificação de que o participante está ―recuperado‖;
+VII – certificação de que o participante está “recuperado”;
 VIII – promessa ou recomendação automática de benefício
 processual.
 Art. 32. A conclusão do Programa não implicará:

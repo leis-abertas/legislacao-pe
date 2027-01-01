@@ -37,7 +37,7 @@ www.diariomunicipal.com.br/amupe
 Pernambuco , 04 de Setembro de 2026 • Diário Oficial dos Municípios do Estado de Pernambuco •
 Faço saber que a Câmara de Igarassu aprovou e eu sanciono a
 seguinte lei:
-Art. 1º Fica denominada de ―Rua Jordy dos Santos Pereira‖ a via
+Art. 1º Fica denominada de “Rua Jordy dos Santos Pereira” a via
 pública localizada em frente à Igreja Água da Vida, situada no
 Loteamento Pastor Euzébio, no distrito de Cruz de Rebouças, neste
 Município de Igarassu.

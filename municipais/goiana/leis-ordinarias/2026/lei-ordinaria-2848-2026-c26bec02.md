@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI Nº 2.848/2026
 
 LEI Nº 2.848/2026
-ispõe sobre a inclusão da festividade ―Forró da
-Estrada de Cima‖ no Calendário Oficial de Eventos
+ispõe sobre a inclusão da festividade “Forró da
+Estrada de Cima” no Calendário Oficial de Eventos
 do Município de Goiana, e dá outras providências.
 
 Goiana, 12 de Junho de 2026.

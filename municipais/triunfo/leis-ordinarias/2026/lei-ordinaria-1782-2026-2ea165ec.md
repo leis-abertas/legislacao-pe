@@ -70,10 +70,10 @@ ao 5º ano e Professor II - Ensino Fundamental do 6º ao 9º ano,
 observado o seu atual posicionamento na carreira, com carga horária
 de 200 (duzentas) horas-aula mensais, poderá perceber.
 
-―I – 22 (vinte e duas) permissões para veículos próprios – Frota
+“I – 22 (vinte e duas) permissões para veículos próprios – Frota
 Oficial do Município;
 II – 65 (sessenta e cinco) permissões para veículos terceirizados –
-Frota Particular.‖
+Frota Particular.”
 Art. 2º As despesas decorrentes desta lei correrão por conta das
 dotações próprias consignadas no orçamento municipal.
 Art. 3° Esta Lei entra em vigor na data de sua publicação, revogadas

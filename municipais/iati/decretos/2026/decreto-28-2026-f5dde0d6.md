@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # DECRETO Nº 28/2026.
 
 DECRETO Nº 28/2026.
-Ementa: ―Dispõe sobre a retenção do Imposto de
+Ementa: “Dispõe sobre a retenção do Imposto de
 Renda nos pagamentos efetuados pelos órgãos da
 administração pública municipal direta, autarquias e
 fundações municipais pelo fornecimento de bens e

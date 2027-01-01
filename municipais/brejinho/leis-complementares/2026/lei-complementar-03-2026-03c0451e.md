@@ -85,8 +85,8 @@ com idade máxima de até 20 (vinte) anos completos de utilização ou
 mais novos.
 § 2º Os veículos com permissão de serem vistoriados pelo
 DETRAN/PE em 2026 compõem 20 (vinte) veículos pertencentes a
-Frota Oficial ―própria‖ do município e 10 (dez) pertencentes a Frota
-Particular ―terceirizada‖.
+Frota Oficial “própria” do município e 10 (dez) pertencentes a Frota
+Particular “terceirizada”.
 § 3º Os proprietários dos veículos pertencentes a Frota Particular que
 prestam o serviço de transporte escolar no município, quando do
 CANCELAMENTO DE PERMISSÃO, deverão requerer ao
@@ -96,7 +96,7 @@ conforme determina o parágrafo único do Art. 4º da Portaria nº
 002/2009 DETRAN/PE.
 § 4º É vedado ao proprietário do veículo, nos termos do art. 137 do
 CTB, ampliar a capacidade de lotação do veículo para fins de
-transporte de escolares.‖
+transporte de escolares.”
 
 Art. 4º - As despesas decorrentes da execução desta Lei correrão à
 conta das dotações orçamentárias próprias do Município e oriundos

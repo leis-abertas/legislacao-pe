@@ -21,7 +21,7 @@ Altera a Lei Municipal nº 285/2013, que dispõe sobre a Taxa de Vigilância San
 A Prefeita Constitucional do Município de Nazaré da Mata, no uso de suas atribuições legais, torna público que a Câmara Municipal de
 Nazaré da Mata aprovou e, por meio deste, sanciono a seguinte lei complementar:
 Art. 1º O §12 do art. 291 da Lei Municipal nº 285/2013 passa a vigorar com a seguinte redação:
-―§12. A taxa de Vigilância Sanitária tem como fato gerador o desempenho, pelo órgão competente, nos limites da lei aplicável e com observância do
+“§12. A taxa de Vigilância Sanitária tem como fato gerador o desempenho, pelo órgão competente, nos limites da lei aplicável e com observância do
 processo legal, da fiscalização exercida sobre a localização, instalação e o funcionamento de estabelecimentos onde são fabricados, produzidos,
 manipulados, acondicionados, conservados, depositados, armazenados, transportados, distribuídos, vendidos ou consumidos alimentos, bem como
 sobre atividades e serviços que possam causar danos à saúde, tais como produtos de higiene pessoal, cosméticos, serviços de estética, clubes
@@ -50,7 +50,7 @@ ANO XVII | Nº 4007
 
 B. 2ª Categoria: Salões/Barbearias que realizem serviço de corte, escova, tintura simples e manicure, possuam estrutura média e/ou utilizem
 materiais cortantes e produtos químicos moderados;
-C. 3ª Categoria: Salões/Barbearias que realizem serviços básicos sem procedimentos complexos, de estrutura pequena e/ou com até 2 profissionais.‖
+C. 3ª Categoria: Salões/Barbearias que realizem serviços básicos sem procedimentos complexos, de estrutura pequena e/ou com até 2 profissionais.”
 Art. 2º O Anexo VIII da Lei Municipal nº 285/2013 passa a vigorar com a seguinte redação:
 “Anexo VIII
 Taxa de Vigilância Sanitária - REAL

@@ -398,7 +398,7 @@ orçadas em moeda nacional, segundo os preços correntes vigentes.
 considerar-se-á a tendência do presente exercício, as perspectivas para
 a arrecadação do exercício seguinte e as disposições desta Lei.
 § 8º. As despesas e as receitas serão demonstradas de forma sintética e
-agregada e evidenciados ―déficit‖ ou ―superávit‖ corrente, no
+agregada e evidenciados “déficit” ou “superávit” corrente, no
 orçamento anual.
 § 9º. O valor da dotação destinada à reserva de contingência, da
 proposta orçamentária, não poderá ser inferior a 1% (um por cento) da
@@ -617,7 +617,7 @@ projeções oficiais disponibilizadas pelo governo federal e pelos órgãos
 de controle, de forma a garantir a prudência e o equilíbrio das contas
 públicas.
 Art. 42°- As leis relativas às alterações na legislação tributária que
-dependam de atendimento das disposições da alínea ―b‖ do inciso III
+dependam de atendimento das disposições da alínea “b” do inciso III
 do art. 150 da Constituição Federal, para vigorar no exercício de 2027
 deverão ser aprovadas e publicadas dentro do exercício de 2026.
 Art. 43°- Constarão dos orçamentos as receitas de transferências
@@ -771,11 +771,11 @@ Das Transferências e das Delegações
 Art. 53°- Para à entrega de recursos a consórcios públicos deverão ser
 observados os procedimentos relativos à delegação ou
 descentralização, da forma estabelecida abaixo:
-I. a utilização da modalidade de aplicação ―71 Transferências a
-Consórcios Públicos‖, quando a transferência de recursos corresponda
+I. a utilização da modalidade de aplicação “71 Transferências a
+Consórcios Públicos”, quando a transferência de recursos corresponda
 ao rateio pela parte do ente ao consórcio;
-II. a utilização da modalidade de aplicação ―72 E ecução
-Orçamentária Delegada a Consórcios Públicos‖, conjugada com o
+II. a utilização da modalidade de aplicação “72 E ecução
+Orçamentária Delegada a Consórcios Públicos”, conjugada com o
 elemento de despesa específico que represente o gasto efetivo, quando
 da delegação de execução.
 § 1º. Transferência, nos termos do art. 12 da Lei Federal nº 4.320, de
@@ -959,7 +959,7 @@ contidas nos artigos 18, 19 e 20 da Lei Complementar n° 101, de
 2000.
 Art. 64°- No caso da despesa de pessoal chegar a ultrapassar o
 percentual de 95% (noventa e cinco por cento) do limite da Receita
-Corrente Líquida, estabelecido no art. 20, inciso III, alínea ―b‖ da Lei
+Corrente Líquida, estabelecido no art. 20, inciso III, alínea “b” da Lei
 Complementar nº 101, de 2000, fica vedada a realização de despesas
 com hora extra, ressalvadas as áreas de saúde e educação, os casos de
 necessidade temporária de excepcional interesse público, ações de
@@ -1261,7 +1261,7 @@ Portaria MOG, nº 42, de 1999 e suas atualizações.
 Art. 115°- O Demonstrativo da Estimativa do Impacto Orçamentário e
 Financeiro relativo à geração de despesa nova, para atendimento dos
 artigos 15 e 16 da Lei Complementar nº 101, de 2000, será publicado
-da forma definida na alínea ―b‖ do inciso ―I‖ do art. 97 da
+da forma definida na alínea “b” do inciso “I” do art. 97 da
 Constituição do Estado de Pernambuco.
 
 Seção X
@@ -1737,7 +1737,7 @@ sociedade, de informações sobre a execução orçamentária e
 financeira, em meio eletrônico de acesso público.
 III. adoção de sistema integrado de administração financeira e
 controle, que atenda a padrão mínimo de qualidade estabelecido pelo
-Poder Executivo da União e ao disposto no art. 48-A.‖ (NR)
+Poder Executivo da União e ao disposto no art. 48-A.” (NR)
 Art. 160º- A população também poderá ter acesso às prestações de
 contas por meio de consulta direta, nos termos do art. 31, § 3º da
 Constituição Federal e no art. 49 da Lei Complementar n˚ 101, de
@@ -1785,7 +1785,7 @@ b. Convocar a audiência com antecedência mínima de 05 (cinco) dias
 úteis e comunicar formalmente ao Poder Executivo;
 
 Art. 167°- A avaliação dos programas de governo, nos termos da
-alínea ―e‖ do inc. I do art. 4º da Lei Complementar nº 101/2000, será
+alínea “e” do inc. I do art. 4º da Lei Complementar nº 101/2000, será
 realizada pela Coordenadoria de Controle Interno até 31 de março de
 cada ano.
 Parágrafo único. O relatório de avaliação dos programas será
@@ -1801,7 +1801,7 @@ Orçamentária (RREO), elaborados nos termos estabelecidos nos
 manuais nacionalmente unificados pela Secretaria do Tesouro
 Nacional;
 c. Quando a audiência pública for realizada no âmbito do Poder
-E ecutivo, seguir o mesmo prazo do Inciso I, alínea ―b‖, deste artigo e
+E ecutivo, seguir o mesmo prazo do Inciso I, alínea “b”, deste artigo e
 comunicar, formalmente, à Câmara de Vereadores e aos Conselhos de
 Controle Social.
 CAPÍTULO XIV
@@ -1844,7 +1844,7 @@ agregar todas as ações governamentais necessárias ao cumprimento
 dos objetivos dos respectivos programas, sendo que as ações
 governamentais que não contribuírem para a realização de um
 programa específico deverão ser agregadas num programa
-denominado ―Apoio Administrativo‖ ou de finalidade semelhante.
+denominado “Apoio Administrativo” ou de finalidade semelhante.
 
 Art. 170°- A transposição a transferência ou o remanejamento não
 poderá resultar em alteração dos valores das programações aprovadas
@@ -2017,9 +2017,9 @@ suplementos alimentares e medicamentos não inclusos no REMUME;
 modernização das pesquisas da Biblioteca Municipal;
 * Fomentar a cultura local;
 
-* Implantação do ―Ambulatório Saúde da
+* Implantação do “Ambulatório Saúde da
 
-ulher‖;
+ulher”;
 
 * Informatização das UBS´s na ESF, para desenvolvimento do sistema
 Horus;

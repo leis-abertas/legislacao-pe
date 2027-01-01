@@ -298,7 +298,7 @@ Recursos Ordinários, em montante equivalente a, no mínimo, 1% (um
 por cento) da receita corrente líquida, estimada nos termos do inciso
 IV do art. 2º da Lei Complementar Federal nº 101, de 04 de maio de
 2000, destinada a atender a passivos contingentes e outros riscos e
-eventos fiscais imprevistos, conforme preconizado na alínea ―b‖, no
+eventos fiscais imprevistos, conforme preconizado na alínea “b”, no
 inciso III do art. 5º, da LRF.
 Parágrafo único - Na hipótese de não utilização da Reserva de
 Contingência nos fins previstos no caput até 30 de setembro do

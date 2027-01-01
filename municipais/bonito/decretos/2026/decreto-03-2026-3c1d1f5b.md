@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # DECRETO Nº 03/2026
 
 DECRETO Nº 03/2026
-Regulamenta o Espaço Institucional ―Lounge Cultura
-e Tradição‖ no âmbito da 210ª Festa de São Sebastião
+Regulamenta o Espaço Institucional “Lounge Cultura
+e Tradição” no âmbito da 210ª Festa de São Sebastião
 de Bonito/PE, e dá outras providências.
 O PREFEITO DO MUNICÍPIO DE BONITO, ESTADO DE
 PERNAMBUCO, no uso das atribuições que lhe são conferidas pela
@@ -26,7 +26,7 @@ Lei Orgânica Municipal;
 CONSIDERANDO a realização da 210ª Festa de São Sebastião,
 evento de notória relevância cultural, religiosa e turística, integrante
 do calendário oficial do Município;
-CONSIDERANDO que o ―Lounge Cultura e Tradição‖ é um espaço
+CONSIDERANDO que o “Lounge Cultura e Tradição” é um espaço
 institucional voltado à recepção de convidados, incluindo autoridades
 municipais, prefeitos de cidades vizinhas, representantes
 institucionais, servidores públicos em representação institucional
@@ -56,7 +56,7 @@ Tradição”, destinado exclusivamente à finalidade de recepção
 institucional, relacionamento com a imprensa e ponto de encontro
 para autoridades e convidados institucionais, representantes de órgãos
 parceiros e imprensa.
-Art. 2º O ―Lounge Cultura e Tradição‖ possui caráter estritamente
+Art. 2º O “Lounge Cultura e Tradição” possui caráter estritamente
 institucional e protocolar, sendo expressamente vedada a cobrança
 de ingressos, taxas de acesso, comercialização de convites ou
 qualquer outra forma de exploração econômica que configure
@@ -66,7 +66,7 @@ de credencial institucional gratuita, pessoal e intransferível, cuja
 distribuição é de competência do Poder Executivo Municipal,
 observados os critérios estabelecidos neste Decreto.
 
-Art. 4º A capacidade máxima do ‗Lounge Cultura e Tradição‘ será
+Art. 4º A capacidade máxima do ‘Lounge Cultura e Tradição’ será
 limitada a 2.500 (duas mil e quinhentas) pessoas, devendo ser
 respeitados rigorosamente os critérios de segurança, acessibilidade e
 controle de público.
@@ -103,7 +103,7 @@ Art. 7º O controle de acesso ao espaço será realizado por meio de
 credenciais nominais, pulseiras de identificação ou outro método
 eletrônico que garanta a identificação inequívoca do usuário e a
 gratuidade do acesso.
-Art. 8º A gestão do ―Lounge Cultura e Tradição‖ deverá observar os
+Art. 8º A gestão do “Lounge Cultura e Tradição” deverá observar os
 princípios da impessoalidade, moralidade e máxima transparência,
 devendo ser mantida lista de convidados, para fins de controle,
 transparência e prestação de contas.

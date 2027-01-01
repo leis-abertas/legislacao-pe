@@ -18,12 +18,12 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 3.820/2026
 Denomina a estrada que dá acesso a Vila Raiz de José
-Joaquim dos Santos ―Zé Correia‖ e dá outras
+Joaquim dos Santos “Zé Correia” e dá outras
 providências.
 O PREFEITO DO MUNICÍPIO DE BELO JARDIM, no uso das
 atribuições conferidas pela Lei Orgânica Municipal, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei. Art. 1º Fica
-denominada de Estrada José Joaquim dos Santos ―Zé Correia‖ a atual
+denominada de Estrada José Joaquim dos Santos “Zé Correia” a atual
 estrada vicinal que interliga a BR-232 à Vila Raiz, situada na zona
 rural deste Município. Art. 2º O Poder Executivo Municipal, por meio
 do órgão competente, providenciará a colocação de placas indicativas

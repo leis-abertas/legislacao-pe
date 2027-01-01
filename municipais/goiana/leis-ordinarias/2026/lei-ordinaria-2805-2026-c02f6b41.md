@@ -53,10 +53,10 @@ normas e regulamentos concernentes às obras particulares;
 V – solicitar à autoridade competente a vistoria de obras que lhe pareçam em desacordo com as normas vigentes;
 VI – elaborar boletins de inspeções;
 VII – fiscalizar logradouros públicos para detectar invasões;
-VIII – apoiar o departamento de análise e fiscalizar ―in loco‖ licença de construção, aprovação de projeto, aprovação de im vel existente, área
+VIII – apoiar o departamento de análise e fiscalizar “in loco” licença de construção, aprovação de projeto, aprovação de im vel existente, área
 urbana e rural, carta de anuência;
 IX – verificar e orientar o cumprimento da regulamentação urbanística concernente às obras particulares;
-X – verificar alinhamentos e cotas indicados nos projetos ―in loco‖ de obras particulares;
+X – verificar alinhamentos e cotas indicados nos projetos “in loco” de obras particulares;
 XI – verificar imóveis recém-construídos ou reformados, inspecionando o funcionamento das instalações sanitárias e o estado de conservação das
 paredes, telhados, portas e janelas, a fim de opinar nos processos de concessão de habite-se;
 www.diariomunicipal.com.br/amupe

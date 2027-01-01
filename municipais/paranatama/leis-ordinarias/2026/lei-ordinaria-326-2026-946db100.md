@@ -27,7 +27,7 @@ votação e aprovação da casa Legislativa, sanciona a seguinte lei:
 Art. 1º O § 3º do art. 18 da Lei Municipal nº 11/2006, com redação
 dada pela Lei Municipal nº 311, de 08 de outubro de 2025, passa a
 vigorar com a seguinte redação e acrescido dos §§ 3º-A a 3º-Q:
-―Art. 18. (...)
+“Art. 18. (...)
 (...)
 § 3º O limite anual de gastos administrativos do IPSEPAR, apurado
 com base no exercício financeiro anterior, será de até 2,3% (dois
@@ -209,7 +209,7 @@ I – será considerada a classificação do RPPS nos grupos de porte do
 ISP-RPPS publicado no penúltimo exercício anterior àquele em que o
 percentual será aplicado; e
 II – na hipótese de o RPPS não constar da classificação do ISP-RPPS,
-será considerado o limite do grupo ―Médio Porte‖, até que seja
+será considerado o limite do grupo “Médio Porte”, até que seja
 promovida a sua inclusão.
 § 3º-P As despesas originadas pelas aplicações dos recursos do RPPS
 em ativos financeiros, inclusive as decorrentes dos tributos incidentes
@@ -221,7 +221,7 @@ inclusive para pagamento de tributos ou de insumos materiais e
 tecnológicos indispensáveis à gestão do Regime, serão aportados
 recursos pelo Município, assegurada a transparência ao custeio
 administrativo do RPPS.
-(...).‖ (NR)
+(...).” (NR)
 Art. 2º O art. 1º da Lei Municipal nº 303, de 23 de abril de 2025,
 passa a vigorar com a seguinte redação:
 "Art. 1º A alíquota de contribuição patronal referente ao custo normal,

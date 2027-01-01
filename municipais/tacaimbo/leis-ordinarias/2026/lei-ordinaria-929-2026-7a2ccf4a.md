@@ -33,10 +33,10 @@ Municipal, faço saber que a Câmara Municipal de Vereadores
 aprovou e eu SANCIONO a seguinte Lei:
 Art. 1º Fica incluído o art. 7º-A à Lei Municipal nº 870/2024, com a
 seguinte redação:
-―Art. 7º-A Fica assegurado ao Vereador o direito ao gozo de férias
+“Art. 7º-A Fica assegurado ao Vereador o direito ao gozo de férias
 remuneradas por um período de 30 (trinta) dias, acrescidas de um
 terço do subsídio mensal, após cada período de 12 (doze) meses,
-preferencialmente concedidas nos períodos de recesso parlamentar.‖
+preferencialmente concedidas nos períodos de recesso parlamentar.”
 Art. 2º As despesas decorrentes da execução desta Lei correrão por
 conta das dotações orçamentárias próprias consignadas na Lei
 Orçamentária vigente, em cada exercício financeiro.

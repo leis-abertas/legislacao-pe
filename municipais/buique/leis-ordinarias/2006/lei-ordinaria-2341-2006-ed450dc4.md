@@ -220,8 +220,8 @@ Matrícula 10031
 Matrícula n° 10036
 OAB/PE 8874
 
-―Lei originária do Projeto de Lei do Executivo n° 006/2006, de
-autoria do Poder Executivo.‖ ( Lei Municipal n° 2.054/03 )
+“Lei originária do Projeto de Lei do Executivo n° 006/2006, de
+autoria do Poder Executivo.” ( Lei Municipal n° 2.054/03 )
 PREFEITURA MUNICIPAL DE CABO DE SANTO
 AGOSTINHO
 SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS

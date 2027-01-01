@@ -27,7 +27,7 @@ Art. 1º O art. 1º da Lei Municipal nº 875/2026 passa a vigorar com a
 seguinte redação:
 “Art. 1º Fica atualizado, a partir de 1º de março de 2026, o
 vencimento base dos Profissionais do Magistério Público Municipal
-de Calumbi-PE, mediante aplicação do índice de 8% (oito por cento).‖
+de Calumbi-PE, mediante aplicação do índice de 8% (oito por cento).”
 Art. 2º Permanecem inalterados os demais dispositivos da Lei
 Municipal nº 875/2026.
 Art. 3º Esta Lei entra em vigor na data de sua publicação, retroagindo

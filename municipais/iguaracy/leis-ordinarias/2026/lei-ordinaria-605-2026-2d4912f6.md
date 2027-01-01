@@ -18,15 +18,15 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 605/2026
 LEI MUNICIPAL Nº 605/2026
-EMENTA: Fica denominada de ―Creche Municipal Iolanda
-Morais de Santana Pereira‖ a creche pública localizada na Fazenda
+EMENTA: Fica denominada de “Creche Municipal Iolanda
+Morais de Santana Pereira” a creche pública localizada na Fazenda
 Municipal, S/N, Centro, Município de Iguaracy/PE, e dá outras
 providências.
 O PREFEITO DO MUNICÍPIO DE IGUARACY, Estado de
 Pernambuco, no uso de suas atribuições legais, faz saber que a
 Câmara Municipal aprovou e eu sanciono a seguinte Lei:
-Art. 1º Fica denominada de ―Creche Municipal Iolanda Morais de
-Santana Pereira‖ a creche pública localizada na Fazenda Municipal,
+Art. 1º Fica denominada de “Creche Municipal Iolanda Morais de
+Santana Pereira” a creche pública localizada na Fazenda Municipal,
 S/N, Centro, Município de Iguaracy/PE.
 Art. 2º O Poder Executivo Municipal adotará as providências
 necessárias para a identificação da unidade, com a devida afixação de
